@@ -1,0 +1,2073 @@
+No,Nama_Pelanggan,Tanggal,Jenis_Pakaian,Jenis_Laundry,Layanan_Tambahan,Berat(kg),Harga(Rp)
+1,Selfi,2026-05-01,Biasa,Reguler,,3.5,24500.0
+2,Ayu,2026-05-01,Satuan,Reguler,,,130000.0
+3,Iva Pandu,2026-05-01,"Biasa, Satuan",Reguler,,3.5,89000.0
+4,Herman,2026-05-01,Biasa,Reguler,,8.6,60000.0
+5,Rifhani,2026-05-01,Biasa,Reguler,,8.2,57000.0
+6,Vira Dolog,2026-05-01,Biasa,Reguler,,5.0,35000.0
+7,Raedy,2026-05-01,Biasa,Reguler,Cuci Lipat,6.2,99000.0
+8,Husni,2026-05-01,"Biasa, Satuan",Reguler,,6.8,76000.0
+9,Febri,2026-05-01,"Biasa, Satuan",Reguler,,9.7,68000.0
+10,Tety,2026-05-01,Biasa,Reguler,,4.6,32000.0
+11,Iin,2026-05-01,Satuan,Reguler,,,35000.0
+12,Kevin,2026-05-01,Biasa,Express,,4.9,49000.0
+13,Abdul,2026-05-01,Biasa,Reguler,,9.0,63000.0
+14,Arum,2026-05-01,"Biasa, Satuan",Reguler,,11.0,97000.0
+15,Mulia,2026-05-01,Biasa,Reguler,,4.0,28000.0
+16,Ewin,2026-05-01,Biasa,Reguler,,3.4,24000.0
+17,Venus,2026-05-01,Biasa,Reguler,,3.0,21000.0
+18,Sari,2026-05-01,"Biasa, Satuan",Reguler,,13.5,120000.0
+19,William,2026-05-01,Biasa,Reguler,,4.0,28000.0
+20,Bona,2026-05-01,"Biasa, Satuan",Reguler,,6.0,90000.0
+21,Iwan Grab,2026-05-02,Biasa,Reguler,,3.0,21000.0
+22,Resti,2026-05-02,Satuan,Reguler,,,55000.0
+23,Resti,2026-05-02,Satuan,Reguler,,,80000.0
+24,Ana,2026-05-02,Biasa,Reguler,Cuci Lengkap,6.0,42000.0
+25,Ana,2026-05-02,Biasa,-,Setrika,7.9,47000.0
+26,Peni,2026-05-02,"Biasa, Satuan",Reguler,,6.3,68000.0
+27,Dimas,2026-05-02,Biasa,Reguler,,7.7,54000.0
+28,Wahyu,2026-05-02,Biasa,Reguler,,4.3,30000.0
+29,Gito,2026-05-02,Biasa,Reguler,,5.7,40000.0
+30,Tania,2026-05-02,Biasa,-,Setrika Express,4.5,36000.0
+31,Tania,2026-05-02,Biasa,-,Setrika,6.6,40000.0
+32,Rere,2026-05-02,"Biasa, Satuan",Reguler,,6.0,65000.0
+33,Prata,2026-05-02,Biasa,Reguler,,3.0,21000.0
+34,Faiz,2026-05-02,Biasa,Reguler,,7.8,55000.0
+35,Rini Agraria,2026-05-02,Biasa,Reguler,,6.7,43500.0
+36,Martin,2026-05-02,"Biasa, Satuan",Reguler,,11.4,109000.0
+37,Iis,2026-05-02,Biasa,Reguler,,5.1,36000.0
+38,Kevin,2026-05-02,Biasa,Express,,3.0,30000.0
+39,Ana,2026-05-03,"Biasa, Satuan",Reguler,,11.1,261000.0
+40,Ana,2026-05-03,Satuan,Reguler,,,100000.0
+41,Andra,2026-05-03,Biasa,Reguler,,6.6,46000.0
+42,Deni,2026-05-03,Biasa,Reguler,,4.0,28000.0
+43,Isni,2026-05-03,Biasa,Reguler,,10.0,60000.0
+44,Silvi Marsita,2026-05-03,Satuan,Reguler,,,48000.0
+45,Rere,2026-05-03,"Biasa, Satuan",Reguler,,3.3,86000.0
+46,Haniva,2026-05-03,Biasa,Reguler,,6.3,44000.0
+47,Adam,2026-05-03,Biasa,Reguler,,12.0,84000.0
+48,Tety,2026-05-03,Biasa,Reguler,,4.2,29000.0
+49,Bellia,2026-05-03,Biasa,Reguler,,4.0,28000.0
+50,Riza,2026-05-03,Biasa,Reguler,,5.0,35000.0
+51,Ibnu,2026-05-03,Biasa,-,Setrika,14.0,84000.0
+52,Riki,2026-05-03,Biasa,Reguler,,8.0,56000.0
+53,Deni,2026-05-03,Biasa,Reguler,,19.2,135000.0
+54,Robby,2026-05-04,Biasa,Reguler,,12.0,78000.0
+55,Rizky,2026-05-04,Biasa,Reguler,,6.3,44000.0
+56,Nisa,2026-05-04,Biasa,Reguler,,8.3,58000.0
+57,Ilham,2026-05-04,Biasa,Reguler,,14.0,98000.0
+58,Febri,2026-05-04,"Biasa, Satuan",Reguler,,5.3,57000.0
+59,Sandra,2026-05-04,"Biasa, Satuan",Reguler,,4.4,43000.0
+60,Dinda,2026-05-04,Biasa,Reguler,,5.7,40000.0
+61,Vani,2026-05-04,Biasa,Reguler,,8.9,62000.0
+62,Yani,2026-05-04,Satuan,Reguler,,,42000.0
+63,Hanif,2026-05-04,"Biasa, Satuan",Reguler,,3.0,56000.0
+64,Fadli,2026-05-04,Biasa,Reguler,,4.7,33000.0
+65,Mila,2026-05-04,Biasa,Reguler,,9.0,63000.0
+66,Husni,2026-05-04,Biasa,Reguler,,7.8,55000.0
+67,Tania,2026-05-04,Biasa,-,Setrika,4.5,27000.0
+68,Hari,2026-05-05,"Biasa, Satuan",Reguler,,11.5,79000.0
+69,Sahrul,2026-05-05,Biasa,Express,,6.8,68000.0
+70,Herman,2026-05-05,"Biasa, Satuan",Reguler,,7.0,88000.0
+71,Ades,2026-05-05,Biasa,Reguler,,8.9,63000.0
+72,Arin,2026-05-05,Biasa,Express,Setrika,3.0,35000.0
+73,Irsyad,2026-05-05,Biasa,Reguler,,5.6,40000.0
+74,Rini Agraria,2026-05-05,Biasa,Reguler,,5.2,36000.0
+75,Rio,2026-05-05,Biasa,-,Setrika,8.8,74000.0
+76,Rere,2026-05-05,Biasa,Reguler,,8.5,90000.0
+77,Iis,2026-05-05,Biasa,Reguler,,4.6,32000.0
+78,Ingo,2026-05-05,Biasa,Express,,5.0,50000.0
+79,Eko,2026-05-05,Satuan,Reguler,,,30000.0
+80,Anton,2026-05-05,"Biasa, Satuan",Reguler,,4.4,181000.0
+81,Shinta,2026-05-05,Biasa,Reguler,,4.3,30000.0
+82,Sasongko,2026-05-06,"Biasa, Satuan",Reguler,,3.0,52000.0
+83,Fajar Agraria,2026-05-06,Biasa,Kilat,,7.0,109000.0
+84,Dimas,2026-05-06,Biasa,Reguler,,6.5,45000.0
+85,Prata,2026-05-06,Biasa,Reguler,,3.0,21000.0
+86,Deni,2026-05-06,Biasa,Reguler,,3.0,21000.0
+87,Sandra,2026-05-06,Satuan,Reguler,,,60000.0
+88,Deni,2026-05-06,Biasa,Reguler,,8.2,107000.0
+89,Tety,2026-05-06,Satuan,Reguler,,,20000.0
+90,Sasongko,2026-05-07,Biasa,-,Setrika,4.7,28000.0
+91,Aulia,2026-05-07,Biasa,Reguler,,3.0,21000.0
+92,Mia,2026-05-07,"Biasa, Satuan",Reguler,,4.2,45000.0
+93,Rere,2026-05-07,Biasa,Reguler,,7.1,50000.0
+94,Citra,2026-05-07,Biasa,Reguler,,6.0,42000.0
+95,Abdul,2026-05-07,Biasa,Reguler,,10.2,71000.0
+96,Fadli,2026-05-07,Biasa,Reguler,,6.7,47000.0
+97,Vera,2026-05-07,Biasa,Reguler,,6.6,46000.0
+98,Iva Pandu,2026-05-07,Satuan,Reguler,,,35000.0
+99,Tri,2026-05-07,Biasa,Reguler,,7.1,50000.0
+100,Iwan Grab,2026-05-07,Biasa,Reguler,,3.0,21000.0
+101,Dahlia,2026-05-07,"Biasa, Satuan",Reguler,,3.0,51000.0
+102,Amar,2026-05-07,Biasa,Reguler,,5.1,36000.0
+103,Nainggolan,2026-05-07,Biasa,-,Setrika,5.6,34000.0
+104,Sasongko,2026-05-08,Biasa,-,Setrika,9.6,37000.0
+105,Rini Agraria,2026-05-08,Biasa,Reguler,,8.0,56000.0
+106,Nisa,2026-05-08,Biasa,Reguler,,7.9,56000.0
+107,Arum,2026-05-08,Biasa,Reguler,,12.3,86000.0
+108,Febri,2026-05-08,Biasa,Reguler,,8.6,60000.0
+109,Ilham,2026-05-08,Biasa,Reguler,,7.3,57000.0
+110,Fajar Wisma,2026-05-08,Biasa,Reguler,,6.6,46000.0
+111,Muhtar,2026-05-08,"Biasa, Satuan",Reguler,,3.0,51000.0
+112,Tania,2026-05-08,Biasa,-,Setrika,6.3,38000.0
+113,Tety,2026-05-08,Biasa,Reguler,,3.6,25000.0
+114,Prata,2026-05-08,"Biasa, Satuan",Reguler,,3.0,41000.0
+115,Dahlia,2026-05-08,Biasa,Reguler,,3.0,21000.0
+116,Eceu,2026-05-08,"Biasa, Satuan",Reguler,,3.2,77000.0
+117,Ibnu,2026-05-08,Biasa,-,Setrika,7.6,45500.0
+118,Husni,2026-05-08,"Biasa, Satuan",Reguler,,8.5,87000.0
+119,Arief,2026-05-08,Biasa,Reguler,,12.8,90000.0
+120,Herman,2026-05-08,"Biasa, Satuan",Reguler,,6.6,66000.0
+121,Wahyu,2026-05-09,Biasa,Reguler,,4.3,30000.0
+122,Bona,2026-05-09,Biasa,Reguler,,6.3,44000.0
+123,Herman,2026-05-09,Satuan,Reguler,,,35000.0
+124,Pamuji,2026-05-09,Biasa,-,Setrika,7.3,43500.0
+125,Arya,2026-05-09,Biasa,Reguler,,6.5,45000.0
+126,Deni,2026-05-09,Biasa,Reguler,,10.6,74000.0
+127,Rini Wisma,2026-05-09,"Biasa, Satuan",Reguler,,6.0,62000.0
+128,Vani,2026-05-09,Biasa,Reguler,,5.6,39000.0
+129,Dewi,2026-05-09,Satuan,Reguler,,,35000.0
+130,Asri,2026-05-09,Satuan,Reguler,,,14000.0
+131,Pak RT,2026-05-09,Biasa,Reguler,Plastik,4.9,43000.0
+132,Faiz,2026-05-09,Biasa,Reguler,,6.2,44000.0
+133,Andra,2026-05-09,Biasa,Reguler,,6.4,44500.0
+134,Mulia,2026-05-09,Biasa,Reguler,,3.4,24000.0
+135,Iis,2026-05-09,Biasa,Reguler,,6.6,46500.0
+136,Taufik,2026-05-09,Biasa,Reguler,,13.8,97000.0
+137,Nur,2026-05-09,"Biasa, Satuan",Reguler,,4.5,65000.0
+138,Rohmat,2026-05-09,Biasa,Reguler,,11.0,77000.0
+139,Raedy,2026-05-09,Biasa,Reguler,,4.7,33000.0
+140,Haniva,2026-05-09,Biasa,Reguler,,7.5,53000.0
+141,Eko,2026-05-09,Biasa,-,Setrika,18.0,108000.0
+142,Anton,2026-05-09,"Biasa, Satuan",Reguler,,4.0,185000.0
+143,Sasongko,2026-05-10,Biasa,Reguler,,5.2,37000.0
+144,Rifhani,2026-05-10,Biasa,Reguler,,7.3,51000.0
+145,Ata,2026-05-10,Biasa,Reguler,,5.7,40000.0
+146,Deni,2026-05-10,"Biasa, Satuan",Reguler,,7.8,74000.0
+147,William,2026-05-10,Biasa,Reguler,,3.4,24000.0
+148,Bellia,2026-05-10,Biasa,Reguler,,3.4,24000.0
+149,Ewin,2026-05-10,"Biasa, Satuan",Reguler,,5.6,74000.0
+150,Mia,2026-05-10,Biasa,Reguler,,3.7,26000.0
+151,Franky,2026-05-10,Biasa,Reguler,,4.3,30000.0
+152,Tety,2026-05-10,Biasa,Reguler,,4.0,28000.0
+153,Hari,2026-05-10,"Biasa, Satuan",Reguler,,11.7,92000.0
+154,Tania,2026-05-10,Biasa,-,Setrika Express,3.0,24000.0
+155,Tania,2026-05-10,Biasa,-,Setrika,4.8,28000.0
+156,Bagus,2026-05-10,Biasa,-,Setrika,12.5,75000.0
+157,Sandra,2026-05-10,Biasa,Reguler,,7.2,50000.0
+158,Rizky,2026-05-10,Biasa,Reguler,,5.4,38000.0
+159,Deni,2026-05-10,Biasa,Reguler,,3.0,21000.0
+160,Deni,2026-05-10,Biasa,Reguler,,7.5,52500.0
+161,Toni,2026-05-10,Satuan,Reguler,,,83000.0
+162,Arin,2026-05-10,Satuan,Reguler,Setrika,,24000.0
+163,Irsyad,2026-05-10,Biasa,Reguler,,4.5,31500.0
+164,Haikal,2026-05-10,Biasa,Reguler,,7.6,53000.0
+165,Ana,2026-05-11,Satuan,Reguler,,,55000.0
+166,Robby,2026-05-11,Biasa,Reguler,,8.7,61000.0
+167,Rere,2026-05-11,Biasa,Reguler,,7.9,55000.0
+168,Dinda,2026-05-11,Biasa,Reguler,,5.4,38000.0
+169,Nisa,2026-05-11,"Biasa, Satuan",Reguler,,6.0,57000.0
+170,Febri,2026-05-11,Biasa,Reguler,,7.1,50000.0
+171,Mila,2026-05-11,Biasa,Reguler,,5.0,35000.0
+172,Yani,2026-05-11,Satuan,Reguler,,,56000.0
+173,Arin,2026-05-11,Biasa,Reguler,,3.0,21000.0
+174,Shinta,2026-05-11,Biasa,Reguler,,3.4,24000.0
+175,Octo,2026-05-11,Biasa,Reguler,,16.0,109000.0
+176,Husni,2026-05-11,"Biasa, Satuan",Reguler,,7.3,65000.0
+177,Tania,2026-05-11,Biasa,-,Setrika,4.8,28500.0
+178,Hanif,2026-05-11,Biasa,Reguler,,3.0,21000.0
+179,Tety,2026-05-11,Biasa,Reguler,,3.8,23000.0
+180,Dimas,2026-05-12,Biasa,Reguler,,6.6,46000.0
+181,Deni,2026-05-12,Biasa,Reguler,,11.4,80000.0
+182,Riki,2026-05-12,Biasa,Reguler,,4.6,32000.0
+183,Rizky,2026-05-12,Satuan,Reguler,,,98000.0
+184,Martin,2026-05-12,"Biasa, Satuan",Reguler,,15.2,164000.0
+185,Sari,2026-05-12,"Biasa, Satuan",Reguler,,9.5,97000.0
+186,Taufik,2026-05-12,Satuan,Reguler,,,75000.0
+187,Anton,2026-05-12,"Biasa, Satuan",Reguler,,3.0,77000.0
+188,Toni,2026-05-12,Satuan,Reguler,,,60000.0
+189,Riza,2026-05-12,Biasa,Express,,6.5,65000.0
+190,Ibnu,2026-05-13,Satuan,Reguler,,,39000.0
+191,Asri,2026-05-13,Satuan,Reguler,,,50000.0
+192,Agung,2026-05-13,Biasa,Reguler,,3.0,21000.0
+193,Raedy,2026-05-13,Biasa,Reguler,,4.1,29000.0
+194,Fajar Wisma,2026-05-13,Biasa,Reguler,,4.0,28000.0
+195,Rio,2026-05-13,Biasa,-,Setrika,8.3,53000.0
+196,Dede Kinderfield,2026-05-13,Satuan,Reguler,,,75000.0
+197,Ingo,2026-05-13,"Biasa, Satuan",Reguler,,5.5,110000.0
+198,Cila,2026-05-13,Satuan,Reguler,,,42000.0
+199,Deni,2026-05-13,Biasa,Reguler,,3.0,21000.0
+200,Siti,2026-05-13,Satuan,Reguler,,,42000.0
+201,Herman,2026-05-13,Biasa,Reguler,,9.0,63000.0
+202,Faiz,2026-05-14,Biasa,Reguler,,4.5,31000.0
+203,Rini Agraria,2026-05-14,Satuan,Reguler,,,97000.0
+204,Wisma Sani,2026-05-14,Satuan,Reguler,,,15000.0
+205,Sasongko,2026-05-14,"Biasa, Satuan",Reguler,,8.0,66000.0
+206,Peni,2026-05-14,Satuan,Reguler,,,110500.0
+207,Cila,2026-05-14,Satuan,Reguler,,,28000.0
+208,Ewin,2026-05-14,Satuan,Reguler,,,43000.0
+209,Rere,2026-05-14,"Biasa, Satuan",Reguler,,8.1,78000.0
+210,Arum,2026-05-14,"Biasa, Satuan",Reguler,,10.4,88000.0
+211,Citra,2026-05-14,Biasa,Reguler,,7.3,65000.0
+212,Haniva,2026-05-14,Biasa,Reguler,,7.8,55000.0
+213,Nisa,2026-05-14,Biasa,Reguler,,5.0,35000.0
+214,Mia,2026-05-14,"Biasa, Satuan",Reguler,,7.7,69000.0
+215,Bona,2026-05-14,Biasa,-,Setrika,4.4,26000.0
+216,Hari,2026-05-14,"Biasa, Satuan",Reguler,,9.2,79000.0
+217,Ibnu,2026-05-14,Biasa,-,Setrika,9.9,59000.0
+218,Bona,2026-05-14,Biasa,Reguler,,5.0,35000.0
+219,Fajar Agraria,2026-05-15,Biasa,Reguler,,9.0,108000.0
+220,Deni,2026-05-15,"Biasa, Satuan",Reguler,,18.5,144000.0
+221,Teza,2026-05-15,"Biasa, Satuan",Reguler,,5.1,81000.0
+222,Fadli,2026-05-15,Biasa,Reguler,,6.3,44000.0
+223,Abdul,2026-05-15,Biasa,Reguler,,9.4,66000.0
+224,Aulia,2026-05-15,Satuan,Reguler,,,50000.0
+225,Rizky,2026-05-15,"Biasa, Satuan",Reguler,,3.0,45000.0
+226,Tety,2026-05-15,Satuan,Reguler,,,60000.0
+227,Irsyad,2026-05-15,Biasa,Reguler,,4.3,30000.0
+228,Taufik,2026-05-15,Satuan,Reguler,,,75000.0
+229,Iis,2026-05-15,Biasa,Reguler,,10.7,75000.0
+230,Thoriq,2026-05-15,Biasa,Kilat,,3.2,37000.0
+231,Ilham,2026-05-15,Biasa,Reguler,,9.3,65000.0
+232,Tania,2026-05-15,"Biasa, Satuan",Reguler,,7.2,117000.0
+233,Nur,2026-05-15,Satuan,Reguler,,,49000.0
+234,Prata,2026-05-15,Satuan,Reguler,,,24000.0
+235,Iwan Grab,2026-05-16,Biasa,Reguler,,3.0,21000.0
+236,Husni,2026-05-16,"Biasa, Satuan",Reguler,,7.1,78000.0
+237,Febri,2026-05-16,Biasa,Reguler,,7.2,50000.0
+238,Wahyu,2026-05-16,Biasa,Reguler,,5.7,40000.0
+239,Resty,2026-05-16,Satuan,Reguler,,,110000.0
+240,Taufik,2026-05-16,"Biasa, Satuan",Reguler,,12.0,99000.0
+241,Arya,2026-05-16,Biasa,Reguler,,3.0,21000.0
+242,Rere,2026-05-16,Biasa,Reguler,,9.0,63000.0
+243,Andra,2026-05-16,Biasa,Reguler,,6.3,44000.0
+244,Tety,2026-05-16,Biasa,Reguler,,4.5,32000.0
+245,Anton,2026-05-16,Satuan,Reguler,,,84000.0
+246,Selfi,2026-05-17,Biasa,Kilat,,3.6,36000.0
+247,Tety,2026-05-17,Biasa,Reguler,,4.4,31000.0
+248,Deni,2026-05-17,Biasa,Express,,3.0,30000.0
+249,Desi,2026-05-17,Biasa,Reguler,,3.0,21000.0
+250,Nisa,2026-05-17,Satuan,Reguler,,,30000.0
+251,Yani,2026-05-17,Satuan,Reguler,,,30000.0
+252,Cila,2026-05-17,Satuan,Reguler,,,60000.0
+253,Ana,2026-05-17,Satuan,Reguler,,,75000.0
+254,Vera,2026-05-17,Biasa,Reguler,,6.0,42000.0
+255,Ibnu,2026-05-17,Biasa,-,Setrika,6.4,38000.0
+256,Ades,2026-05-17,Satuan,Reguler,,,85000.0
+257,Ades,2026-05-17,Satuan,Reguler,,,78000.0
+258,Ades,2026-05-17,Satuan,Reguler,,,30000.0
+259,Tania,2026-05-17,Satuan,Reguler,,,70000.0
+260,Lukman,2026-05-18,"Biasa, Satuan",Reguler,Setrika,6.3,61000.0
+261,Robby,2026-05-18,Biasa,Reguler,,8.3,58000.0
+262,Vani,2026-05-18,"Biasa, Satuan",Reguler,,6.0,52000.0
+263,Tri,2026-05-18,Biasa,Reguler,,6.7,47000.0
+264,Nur,2026-05-18,Biasa,Reguler,,7.4,52000.0
+265,William,2026-05-18,Biasa,Reguler,,4.4,31000.0
+266,Amar,2026-05-18,Biasa,Reguler,,3.4,24000.0
+267,Hari,2026-05-18,Biasa,Reguler,,7.1,50000.0
+268,Budi,2026-05-18,Satuan,Reguler,,,41500.0
+269,Dimas,2026-05-18,"Biasa, Satuan",Reguler,,6.4,59000.0
+270,Sasongko,2026-05-18,"Biasa, Satuan",Reguler,,4.2,39000.0
+271,Mia,2026-05-18,Biasa,Reguler,,7.0,49000.0
+272,Isni,2026-05-18,Biasa,Reguler,,8.0,47000.0
+273,Deni,2026-05-18,Biasa,Reguler,,8.9,62000.0
+274,Febri,2026-05-18,Biasa,Reguler,,5.7,40000.0
+275,Dinda,2026-05-18,"Biasa, Satuan",Reguler,,5.9,62000.0
+276,Raedy,2026-05-18,Biasa,Reguler,,4.7,33000.0
+277,Ewin,2026-05-18,Biasa,Reguler,,8.0,56000.0
+278,Budi Tukang,2026-05-18,Biasa,Reguler,,3.3,23000.0
+279,Iis,2026-05-18,Biasa,Reguler,,7.0,49000.0
+280,Yadi,2026-05-18,Biasa,Reguler,,8.0,56000.0
+281,Tety,2026-05-18,Satuan,Reguler,,,30000.0
+282,Husni,2026-05-18,Biasa,Reguler,,7.1,50000.0
+283,Martin,2026-05-18,Satuan,Reguler,,,107000.0
+284,Rini Agraria,2026-05-18,Satuan,Reguler,,,68000.0
+285,Nisa,2026-05-18,Biasa,Reguler,,12.8,89000.0
+286,Hanif,2026-05-18,Biasa,Reguler,,3.0,21000.0
+287,Riki,2026-05-19,Biasa,Reguler,,3.7,36000.0
+288,Rizky,2026-05-19,Biasa,Reguler,,4.2,30000.0
+289,Sahrul,2026-05-19,Biasa,Express,,7.3,73000.0
+290,Sasongko,2026-05-19,Biasa,Reguler,,4.0,38000.0
+291,Herman,2026-05-19,Biasa,Reguler,,6.2,43000.0
+292,Deni,2026-05-19,Biasa,Reguler,,5.3,37000.0
+293,Arin,2026-05-19,Biasa,Reguler,,3.0,21000.0
+294,Atun,2026-05-19,"Biasa, Satuan",Reguler,,3.0,111000.0
+295,Shinta,2026-05-19,Biasa,Reguler,,3.0,21000.0
+296,Haniva,2026-05-19,"Biasa, Satuan",Reguler,,6.0,72000.0
+297,Rere,2026-05-19,Biasa,Reguler,,7.2,60000.0
+298,Rio,2026-05-19,Biasa,-,Setrika,6.6,40000.0
+299,Hamud,2026-05-19,Satuan,Reguler,,,45000.0
+300,Riza,2026-05-20,"Biasa, Satuan",Kilat,,3.0,61000.0
+301,Bellia,2026-05-20,Biasa,Reguler,,4.6,32000.0
+302,Rifhani,2026-05-20,"Biasa, Satuan",Reguler,,7.6,68000.0
+303,Tety,2026-05-20,Biasa,Reguler,,3.4,24000.0
+304,Yani,2026-05-20,Satuan,Reguler,,,98000.0
+305,Rohmat,2026-05-20,Biasa,Reguler,,9.6,67000.0
+306,Rini,2026-05-20,Satuan,Reguler,,,63000.0
+307,Andra,2026-05-20,Biasa,Express,,3.0,36000.0
+308,Atun,2026-05-20,Biasa,Kilat,,3.1,37000.0
+309,Ana,2026-05-21,"Biasa, Satuan",Reguler,,5.5,133000.0
+310,Tety,2026-05-21,Biasa,Reguler,,3.5,24500.0
+311,Deni,2026-05-21,Biasa,Reguler,,7.0,49000.0
+312,Teza,2026-05-22,Biasa,Kilat,,4.7,51000.0
+313,Andra,2026-05-22,Biasa,Reguler,,5.8,40500.0
+314,Rere,2026-05-22,Biasa,Reguler,,6.0,42000.0
+315,Venus,2026-05-22,Biasa,Reguler,,3.0,21000.0
+316,Citra,2026-05-22,"Biasa, Satuan",Reguler,,7.6,63000.0
+317,Febri,2026-05-22,Biasa,Reguler,,8.4,59000.0
+318,Husni,2026-05-22,"Biasa, Satuan",Reguler,,9.5,108000.0
+319,Rini Agraria,2026-05-22,Biasa,Reguler,,5.2,36000.0
+320,Haniva,2026-05-22,Satuan,Reguler,,,84000.0
+321,Ilham,2026-05-22,Biasa,Reguler,,5.6,39000.0
+322,Rizky,2026-05-22,Biasa,Reguler,,3.0,21000.0
+323,Iis,2026-05-22,Biasa,Reguler,,5.6,39000.0
+324,Gito,2026-05-22,Biasa,Reguler,,5.4,38000.0
+325,Dede Kinderfield,2026-05-22,Satuan,Reguler,,,80000.0
+326,Bagus,2026-05-22,Biasa,-,Setrika,13.7,82000.0
+327,Revan,2026-05-22,Biasa,Reguler,,7.1,50000.0
+328,Iwan Grab,2026-05-22,"Biasa, Satuan",Reguler,,3.0,35000.0
+329,Resty,2026-05-22,Satuan,Reguler,,,95000.0
+330,Bona,2026-05-22,Satuan,-,Setrika,,57000.0
+331,Tety,2026-05-22,Satuan,Reguler,,,20000.0
+332,Selfi,2026-05-23,Biasa,Reguler,,3.0,21000.0
+333,Wahyu,2026-05-23,Biasa,Reguler,,6.0,42000.0
+334,Herman,2026-05-23,Biasa,Reguler,,8.1,113000.0
+335,Hari,2026-05-23,Satuan,Reguler,,,108000.0
+336,Mulia,2026-05-23,Biasa,Reguler,,3.0,21000.0
+337,Fajar Wisma,2026-05-23,Biasa,Reguler,,10.3,72000.0
+338,Abdul,2026-05-23,Biasa,Reguler,,13.0,91000.0
+339,Ewin,2026-05-23,Biasa,Reguler,,6.0,42000.0
+340,Anton,2026-05-23,"Biasa, Satuan",Reguler,,3.2,104000.0
+341,Taufik,2026-05-23,Biasa,Reguler,,14.6,102000.0
+342,Rere,2026-05-23,"Biasa, Satuan",Reguler,,7.3,71000.0
+343,Raedy,2026-05-23,Biasa,Reguler,,5.3,37000.0
+344,Vani,2026-05-23,Biasa,Reguler,,8.9,62000.0
+345,Deni,2026-05-23,"Biasa, Satuan",Reguler,,8.9,72000.0
+346,Kiki,2026-05-23,Biasa,Reguler,,5.9,41500.0
+347,Irsyad,2026-05-23,Biasa,Reguler,,3.0,21000.0
+348,Purba,2026-05-23,Satuan,Reguler,,,30000.0
+349,Adam,2026-05-23,Biasa,Reguler,,13.0,91000.0
+350,Tania,2026-05-23,Biasa,-,Setrika,6.4,38000.0
+351,Bona,2026-05-23,Biasa,Reguler,,4.3,30000.0
+352,Muhtar,2026-05-23,Biasa,Reguler,,4.6,33000.0
+353,Franky,2026-05-23,Biasa,Reguler,,6.9,48000.0
+354,Deni,2026-05-24,"Biasa, Satuan",Reguler,,12.0,110000.0
+355,Peni,2026-05-24,Biasa,Reguler,,6.8,47000.0
+356,Tety,2026-05-24,Biasa,Reguler,,4.3,29500.0
+357,Fadli,2026-05-24,Biasa,Reguler,,6.9,48000.0
+358,Dimas,2026-05-24,Biasa,Reguler,,7.5,52000.0
+359,Faiz,2026-05-24,Biasa,Reguler,,5.5,38500.0
+360,Rini Wisma,2026-05-24,Biasa,Reguler,,6.0,42000.0
+361,Dede,2026-05-24,Biasa,Reguler,,10.0,70000.0
+362,Ades,2026-05-24,Biasa,Reguler,,9.0,63000.0
+363,Ades,2026-05-24,Satuan,Reguler,,,20000.0
+364,William,2026-05-24,Satuan,Reguler,,,31000.0
+365,Fajar Agraria,2026-05-24,Biasa,Express,,8.0,80000.0
+366,Pamuji,2026-05-24,Biasa,Reguler,,5.5,33000.0
+367,Ibnu,2026-05-24,Biasa,-,Setrika,11.5,69000.0
+368,Arya,2026-05-24,Biasa,Reguler,,3.0,21000.0
+369,Cila,2026-05-24,Satuan,Reguler,,,28000.0
+370,Marsita,2026-05-24,Satuan,Reguler,,,60000.0
+371,Agung,2026-05-24,Biasa,Reguler,,4.0,28000.0
+372,Nur,2026-05-24,Satuan,Reguler,,,14000.0
+373,Dinda,2026-05-25,Biasa,Reguler,,4.3,30000.0
+374,Febri,2026-05-25,Biasa,Reguler,,8.8,61500.0
+375,Robby,2026-05-25,Biasa,Reguler,,7.0,70000.0
+376,Tety,2026-05-25,Biasa,Reguler,,4.8,29000.0
+377,Resty,2026-05-25,Biasa,Reguler,,3.0,21000.0
+378,Eni,2026-05-25,Satuan,Express,,,90000.0
+379,Eko,2026-05-25,Biasa,-,Setrika,13.4,80000.0
+380,Hanif,2026-05-25,Biasa,Kilat,,4.0,48000.0
+381,Husni,2026-05-25,"Biasa, Satuan",Reguler,,6.7,72000.0
+382,Desy,2026-05-25,Biasa,Reguler,,5.5,38500.0
+383,Mila,2026-05-25,Biasa,Reguler,,4.3,50000.0
+384,Rizky,2026-05-26,Biasa,Reguler,,3.6,25000.0
+385,Riki,2026-05-26,Biasa,Reguler,,5.8,40000.0
+386,Deni,2026-05-26,Biasa,Reguler,,12.7,89000.0
+387,Tety,2026-05-26,Satuan,Reguler,,,30000.0
+388,Deni,2026-05-26,Biasa,Express,,3.4,34000.0
+389,Iis,2026-05-26,Biasa,Reguler,,5.7,40000.0
+390,Anton,2026-05-26,"Biasa, Satuan",Reguler,,3.0,104000.0
+391,Octo,2026-05-26,Satuan,Reguler,,,148000.0
+392,Tri,2026-05-26,Biasa,Reguler,,8.0,56000.0
+393,Mulia,2026-05-28,Biasa,Express,,3.0,30000.0
+394,Martin,2026-05-28,"Biasa, Satuan",Reguler,,7.7,141000.0
+395,Bellia,2026-05-28,"Biasa, Satuan",Reguler,,4.7,62000.0
+396,Rifhani,2026-05-28,Biasa,Reguler,,7.1,50000.0
+397,Riza,2026-05-28,Biasa,Reguler,,5.8,41000.0
+398,Vera,2026-05-28,Biasa,Reguler,,4.7,33000.0
+399,Vani,2026-05-28,"Biasa, Satuan",Reguler,,4.9,49000.0
+400,Raedy,2026-05-28,Biasa,Reguler,,4.9,34000.0
+401,Nisa,2026-05-28,Biasa,Reguler,,6.0,42000.0
+402,Cila,2026-05-28,Satuan,Reguler,,,28000.0
+403,Rini Agraria,2026-05-28,Biasa,Reguler,,5.7,40000.0
+404,Rere,2026-05-28,Biasa,Reguler,,6.6,56000.0
+405,Ewin,2026-05-28,"Biasa, Satuan",Reguler,,3.2,38000.0
+406,Asri,2026-05-28,Satuan,Reguler,,,25000.0
+407,Herman,2026-05-28,"Biasa, Satuan",Reguler,,7.0,69000.0
+408,Tri,2026-05-28,Satuan,Reguler,,,60000.0
+409,Anton,2026-05-28,Satuan,Kilat,,,85000.0
+410,Iis,2026-05-28,Biasa,Reguler,,5.8,41000.0
+411,Yani,2026-05-28,Satuan,Reguler,,,65000.0
+412,Rohmat,2026-05-29,Biasa,Reguler,,10.6,74000.0
+413,Febri,2026-05-29,Biasa,Reguler,,7.1,50000.0
+414,Ana,2026-05-29,Satuan,Reguler,,,75000.0
+415,Rifhani,2026-05-29,"Biasa, Satuan",Reguler,,4.6,47000.0
+416,Bona,2026-05-29,Biasa,-,Setrika,6.5,39000.0
+417,Tania,2026-05-29,Biasa,-,Setrika,10.3,62000.0
+418,Tety,2026-05-29,Satuan,Reguler,,,28000.0
+419,Citra,2026-05-29,Satuan,Reguler,,,68000.0
+420,Arum,2026-05-29,Biasa,Reguler,,10.6,74000.0
+421,Deni,2026-05-29,Biasa,Reguler,,3.0,21000.0
+422,Husni,2026-05-29,"Biasa, Satuan",Reguler,,7.0,77000.0
+423,Bona,2026-05-29,Biasa,Reguler,,6.0,42000.0
+424,Isni,2026-05-29,Biasa,-,Setrika,8.8,53000.0
+425,Deni,2026-05-29,Biasa,Reguler,,12.0,84000.0
+426,Purba,2026-05-29,Satuan,Reguler,,,28000.0
+427,Arin,2026-05-30,Biasa,Reguler,,3.0,21000.0
+428,Robby,2026-05-30,Biasa,Reguler,,8.4,59000.0
+429,Hanif,2026-05-30,Biasa,Reguler,,3.0,21000.0
+430,Fajar Agraria,2026-05-30,Satuan,Kilat,,,102000.0
+431,Dimas,2026-05-30,Biasa,Reguler,,5.6,40000.0
+432,Euce,2026-05-30,Biasa,Reguler,,6.6,46000.0
+433,Raedy,2026-05-30,Biasa,Reguler,,5.0,35000.0
+434,Martin,2026-05-30,Biasa,-,Setrika,5.0,30000.0
+435,Marsita,2026-05-30,Satuan,Reguler,,,25000.0
+436,Taufik,2026-05-30,Biasa,Reguler,,13.0,91000.0
+437,Teza,2026-05-30,Biasa,Reguler,,3.6,43000.0
+438,Vira,2026-05-30,"Biasa, Satuan",Reguler,,7.2,95000.0
+439,Wahyu,2026-05-31,Biasa,Reguler,,6.0,42000.0
+440,Desy,2026-05-31,Biasa,Reguler,,3.0,21000.0
+441,Ana,2026-05-31,Satuan,Reguler,,,130000.0
+442,Yani,2026-05-31,Satuan,Reguler,,,35000.0
+443,Hari,2026-05-31,Biasa,Reguler,,10.6,74000.0
+444,Tety,2026-05-31,Biasa,Reguler,,4.0,28000.0
+445,Rere,2026-05-31,Biasa,Reguler,,6.0,42000.0
+446,Nisa,2026-05-31,"Biasa, Satuan",Reguler,,8.3,86000.0
+447,Rini Agraria,2026-05-31,Biasa,Reguler,,4.3,30000.0
+448,Riki,2026-05-31,Biasa,Express,,3.0,30000.0
+449,Desi,2026-05-31,Biasa,Reguler,,3.0,21000.0
+450,Tania,2026-05-31,Biasa,-,Setrika,5.8,35000.0
+451,Febri,2026-05-31,Biasa,Reguler,,4.7,33000.0
+452,Rizky,2026-05-31,Biasa,Kilat,,5.8,35000.0
+453,Ibnu,2026-05-31,Biasa,Reguler,,7.5,45000.0
+454,Anton,2026-05-31,Satuan,Reguler,,,171000.0
+455,Ana,2026-06-01,Satuan,Reguler,,,155000.0
+456,Wahyu,2026-06-01,"Biasa, Satuan",Reguler,,6.2,77000.0
+457,Roby,2026-06-01,Biasa,Reguler,,9.6,67000.0
+458,Faiz,2026-06-01,Biasa,Reguler,,6.0,42000.0
+459,Martin,2026-06-01,Biasa,Kilat,,3.0,60000.0
+460,Vira,2026-06-01,Biasa,Reguler,,4.2,29000.0
+461,Tety,2026-06-01,Biasa,Reguler,,4.2,30000.0
+462,Revan,2026-06-01,Biasa,Reguler,,4.2,30000.0
+463,Haniva,2026-06-01,"Biasa, Satuan",Reguler,,7.0,94000.0
+464,Silvi,2026-06-01,Biasa,Express,Setrika,3.4,27000.0
+465,Anton,2026-06-01,"Biasa, Satuan",Reguler,,3.0,127000.0
+466,Vera,2026-06-01,"Biasa, Satuan",Reguler,,4.5,81000.0
+467,Nur,2026-06-01,Biasa,Reguler,,3.0,21000.0
+468,Bagus,2026-06-01,Biasa,-,Setrika,10.8,56000.0
+469,Amar,2026-06-01,Biasa,Reguler,,5.0,35000.0
+470,Anisa,2026-06-01,Biasa,Reguler,,5.1,36000.0
+471,Deni,2026-06-01,Biasa,Reguler,,3.2,22000.0
+472,Dinda,2026-06-02,"Biasa, Satuan",Reguler,,8.7,76000.0
+473,Febri,2026-06-02,Biasa,Reguler,,5.6,39000.0
+474,Yuda,2026-06-02,Biasa,Reguler,,3.7,23000.0
+475,Rifhani,2026-06-02,Biasa,Reguler,,3.0,21000.0
+476,Dimas,2026-06-02,Biasa,Reguler,,6.5,45000.0
+477,Martin,2026-06-02,Biasa,Reguler,,12.6,114000.0
+478,Tety,2026-06-02,Biasa,Reguler,,3.7,26000.0
+479,Husni,2026-06-02,Satuan,Reguler,,,68000.0
+480,Toni,2026-06-02,Satuan,Reguler,,,30000.0
+481,Herman,2026-06-02,Biasa,Reguler,,5.2,37000.0
+482,Riza,2026-06-03,Biasa,Reguler,,4.8,34000.0
+483,Bella,2026-06-03,Satuan,Reguler,,,51000.0
+484,Fajar Agraria,2026-06-03,Biasa,Kilat,,8.5,129000.0
+485,Emil,2026-06-03,Satuan,Reguler,,,15000.0
+486,Yani,2026-06-03,Satuan,Reguler,,,206000.0
+487,Rere,2026-06-03,Satuan,Reguler,,,60000.0
+488,Rini,2026-06-03,"Biasa, Satuan",Reguler,,5.8,55000.0
+489,Octo,2026-06-03,"Biasa, Satuan",Reguler,,14.1,129000.0
+490,Ibnu,2026-06-03,Biasa,-,Setrika,7.9,39500.0
+491,Hamid,2026-06-03,Biasa,Reguler,,4.0,28000.0
+492,Tety,2026-06-03,Biasa,Reguler,,3.6,25000.0
+493,Shinta,2026-06-04,Biasa,Reguler,,3.4,24000.0
+494,Rini Agraria,2026-06-04,Biasa,Reguler,,8.0,56000.0
+495,Nisa,2026-06-04,Biasa,Reguler,,4.7,33000.0
+496,Zulfa,2026-06-04,Biasa,Reguler,,9.7,68000.0
+497,Ades,2026-06-04,Biasa,Reguler,,10.0,70000.0
+498,Ades,2026-06-04,Satuan,Reguler,,,50000.0
+499,Ades,2026-06-04,Satuan,Reguler,,,30000.0
+500,Ades,2026-06-04,Satuan,Reguler,,,65000.0
+501,Ades,2026-06-04,Satuan,Reguler,,,81000.0
+502,Nainggolan,2026-06-04,Biasa,-,Setrika,6.6,33000.0
+503,Isni,2026-06-04,Biasa,-,Setrika,11.0,55000.0
+504,Iis,2026-06-04,Biasa,Reguler,,7.6,53000.0
+505,Rio,2026-06-04,"Biasa, Satuan",Reguler,Setrika,10.0,95000.0
+506,Fani,2026-06-04,Biasa,Express,,5.6,71000.0
+507,Kiki,2026-06-05,Biasa,Reguler,,4.4,31000.0
+508,Tri,2026-06-05,Biasa,Reguler,,6.6,46000.0
+509,Ewin,2026-06-05,Biasa,Reguler,,4.1,29000.0
+510,Fadli,2026-06-05,Biasa,Reguler,,7.4,52000.0
+511,Citra,2026-06-05,Biasa,Reguler,,7.0,49000.0
+512,Husni,2026-06-05,"Biasa, Satuan",Reguler,,7.0,73000.0
+513,Rohmat,2026-06-05,Biasa,Reguler,,10.0,70000.0
+514,Ibnu,2026-06-05,Biasa,-,Setrika,6.4,32000.0
+515,Hanif,2026-06-05,"Biasa, Satuan",Reguler,,3.0,66000.0
+516,Febri,2026-06-06,Biasa,Reguler,,9.2,64000.0
+517,Raedy,2026-06-06,Biasa,Reguler,,5.7,40000.0
+518,Fajar Wisma,2026-06-06,Biasa,Reguler,,6.3,44000.0
+519,Haniva,2026-06-06,"Biasa, Satuan",Reguler,,9.6,77000.0
+520,Ana,2026-06-06,Satuan,Reguler,,,45000.0
+521,Anton,2026-06-06,Satuan,Reguler,,,120000.0
+522,Arum,2026-06-06,"Biasa, Satuan",Reguler,,8.5,69000.0
+523,Tania,2026-06-06,Biasa,Reguler,,5.4,27000.0
+524,Tety,2026-06-06,"Biasa, Satuan",Reguler,,4.4,69000.0
+525,Mila,2026-06-06,"Biasa, Satuan",Reguler,,7.0,69000.0
+526,Bona,2026-06-06,"Biasa, Satuan",Reguler,,5.0,83000.0
+527,Herman,2026-06-06,Biasa,Reguler,,7.0,49000.0
+528,Amar,2026-06-07,Biasa,Reguler,,3.6,25000.0
+529,Faiz,2026-06-07,Biasa,Reguler,,5.7,40000.0
+530,Agung,2026-06-07,Biasa,Reguler,,3.6,25000.0
+531,Wahyu,2026-06-07,Biasa,Reguler,,7.0,49000.0
+532,Mulia,2026-06-07,Biasa,Reguler,,4.9,34000.0
+533,Rini Agraria,2026-06-07,Biasa,Reguler,,6.2,44000.0
+534,Miftah,2026-06-07,Satuan,-,Setrika,,20000.0
+535,Peni,2026-06-07,"Biasa, Satuan",Reguler,,7.4,67000.0
+536,Rizky,2026-06-07,Biasa,Reguler,,5.4,38000.0
+537,Sahrul,2026-06-07,Biasa,Kilat,,7.8,93000.0
+538,Abdul,2026-06-08,"Biasa, Satuan",Reguler,,13.0,106000.0
+539,Safa,2026-06-08,Biasa,Reguler,,5.4,38000.0
+540,Haniva,2026-06-08,Biasa,Reguler,,6.8,48000.0
+541,Riza,2026-06-08,Biasa,Reguler,,4.0,28000.0
+542,Bellia,2026-06-08,Biasa,Reguler,,3.7,26000.0
+543,Rifhani,2026-06-08,Biasa,Reguler,,4.8,34000.0
+544,Lukman,2026-06-08,Biasa,Reguler,Setrika,6.4,60000.0
+545,Irsyad,2026-06-08,Biasa,Reguler,,5.2,40000.0
+546,Fajar Agraria,2026-06-08,Biasa,Kilat,,8.5,102000.0
+547,Dimas,2026-06-08,Biasa,Reguler,,9.7,68000.0
+548,Tety,2026-06-08,Biasa,Reguler,,3.7,26000.0
+549,Vani,2026-06-08,Biasa,Reguler,,6.0,42000.0
+550,Ewin,2026-06-08,"Biasa, Satuan",Reguler,,3.2,53000.0
+551,Eceu,2026-06-08,Biasa,Reguler,,7.6,53000.0
+552,Ana,2026-06-08,Satuan,,,,130000.0
+553,Anton,2026-06-08,Biasa,Reguler,,4.0,28000.0
+554,Riki,2026-06-08,Biasa,Reguler,,8.4,58000.0
+555,Iis,2026-06-08,Biasa,Reguler,,9.2,64000.0
+556,Taufiq,2026-06-08,"Biasa, Satuan",Reguler,,11.0,92000.0
+557,Sari,2026-06-08,"Biasa, Satuan",Reguler,,3.0,96000.0
+558,Nisa,2026-06-08,Biasa,Reguler,,8.2,57000.0
+559,Dedi,2026-06-08,Biasa,Express,,3.0,30000.0
+560,Tania,2026-06-08,Biasa,-,Setrika,5.0,25000.0
+561,Tania,2026-06-08,Biasa,-,Setrika Express,3.5,24000.0
+562,Febri,2026-06-08,"Biasa, Satuan",Reguler,,4.2,60000.0
+563,Andra,2026-06-08,Biasa,Reguler,,6.8,48000.0
+564,Intan,2026-06-08,Satuan,Reguler,,,40000.0
+565,Deni,2026-06-09,Biasa,Reguler,,3.0,21000.0
+566,Roby,2026-06-09,Biasa,Reguler,,11.3,91000.0
+567,Tri,2026-06-09,Biasa,Reguler,,4.4,31000.0
+568,Vera,2026-06-09,Biasa,Reguler,,4.3,30000.0
+569,Bagus,2026-06-09,Biasa,-,Setrika,7.8,39000.0
+570,Indra,2026-06-09,Biasa,Kilat,,3.0,36000.0
+571,Rini Agraria,2026-06-09,Biasa,Reguler,,4.4,31000.0
+572,Yani,2026-06-09,Satuan,Reguler,,,92000.0
+573,Yadi,2026-06-09,Biasa,Reguler,,7.4,52000.0
+574,Dede Kinderfield,2026-06-09,Satuan,Reguler,,,70000.0
+575,Cila,2026-06-09,Satuan,Reguler,,,24000.0
+576,Ilham,2026-06-09,"Biasa, Satuan",Reguler,,18.0,141000.0
+577,Dinda,2026-06-09,Biasa,Reguler,,6.0,42000.0
+578,Tety,2026-06-09,Biasa,Reguler,,3.8,27000.0
+579,Jajang,2026-06-09,Biasa,Reguler,,3.6,25000.0
+580,Franky,2026-06-09,Biasa,Reguler,,4.0,28000.0
+581,Haris,2026-06-09,Biasa,Kilat,,3.3,40000.0
+582,Adam,2026-06-09,Biasa,Reguler,,11.3,79000.0
+583,Husni,2026-06-09,Biasa,Reguler,,9.4,66000.0
+584,Adam Poni,2026-06-09,Biasa,Kilat,,5.1,62000.0
+585,Purba,2026-06-09,Satuan,Reguler,,,35000.0
+586,Ana,2026-06-10,Satuan,Reguler,,,60000.0
+587,Destri,2026-06-10,Biasa,Reguler,,4.8,35000.0
+588,Tety,2026-06-10,Biasa,Reguler,,3.7,26000.0
+589,Martin,2026-06-10,Satuan,Reguler,,,119000.0
+590,Ibnu,2026-06-10,Biasa,-,Setrika,9.4,47000.0
+591,Anton,2026-06-10,"Biasa, Satuan",Reguler,,6.0,62000.0
+592,Eko,2026-06-10,Biasa,-,Setrika,10.5,52500.0
+593,Rosita,2026-06-11,Satuan,Reguler,,,30000.0
+594,Herman,2026-06-11,"Biasa, Satuan",Reguler,,5.2,56000.0
+595,Iis,2026-06-11,Biasa,Reguler,,4.2,29000.0
+596,Shafa,2026-06-11,Biasa,Reguler,,3.7,26000.0
+597,Sasongko,2026-06-11,"Biasa, Satuan",Reguler,,3.0,36000.0
+598,Rizky,2026-06-11,Biasa,Reguler,,3.7,26000.0
+599,Azhar,2026-06-11,Biasa,Reguler,,7.0,49000.0
+600,Eko,2026-06-11,Satuan,Reguler,,,56000.0
+601,Fadli,2026-06-11,Biasa,Reguler,,5.0,35000.0
+602,Zulfa,2026-06-11,Biasa,Reguler,,11.3,79000.0
+603,Anton,2026-06-11,Biasa,-,Setrika,6.6,33000.0
+604,Dedi,2026-06-11,Biasa,Express,,3.0,30000.0
+605,Rere,2026-06-11,Satuan,Reguler,,,90000.0
+606,Memet,2026-06-12,Biasa,Reguler,,3.0,21000.0
+607,Lutfi,2026-06-12,Biasa,Reguler,,3.0,21000.0
+608,Fajar Agraria,2026-06-12,Biasa,Reguler,,4.0,46000.0
+609,Raedy,2026-06-12,biasa,Reguler,,5.0,35000.0
+610,Nur,2026-06-12,Biasa,Reguler,,5.0,35000.0
+611,Cila,2026-06-12,Satuan,Reguler,,,24000.0
+612,Shinta,2026-06-12,Biasa,reguler,,3.4,24000.0
+613,Anton,2026-06-12,"Biasa, Satuan",reguler,,4.3,54000.0
+614,Iwan,2026-06-12,Biasa,Reguler,,3.0,21000.0
+615,Ata,2026-06-12,Biasa,Reguler,,5.0,35000.0
+616,Tety,2026-06-12,Biasa,Reguler,,3.3,23000.0
+617,Ibnu,2026-06-12,Biasa,Reguler,,5.9,29500.0
+618,Nainggolan,2026-06-13,Biasa,-,Setrika,8.0,40000.0
+619,Faisal,2026-06-13,Biasa,Kilat,,5.5,66000.0
+620,Husni,2026-06-13,"Biasa, Satuan",Reguler,,9.0,99000.0
+621,Fajar Wisma,2026-06-13,Biasa,Reguler,,7.6,53000.0
+622,Abdul,2026-06-13,Biasa,Reguler,,8.3,58000.0
+623,Citra,2026-06-13,Biasa,Reguler,,5.6,40000.0
+624,Febri,2026-06-13,Biasa,Reguler,,11.3,79000.0
+625,Mulia,2026-06-13,Biasa,Reguler,,4.1,29000.0
+626,Sari,2026-06-13,Satuan,Reguler,,,25000.0
+627,Tety,2026-06-13,Satuan,Reguler,,,20000.0
+628,Peni,2026-06-13,Biasa,Reguler,,5.2,36000.0
+629,Anton,2026-06-13,"Biasa, Satuan",Kilat,,5.9,201000.0
+630,Dedi,2026-06-13,Biasa,Express,,3.0,30000.0
+631,Deni,2026-06-13,Biasa,Reguler,,3.0,21000.0
+632,Tri,2026-06-13,Biasa,Reguler,,6.0,42000.0
+633,Zakaria,2026-06-13,Biasa,Reguler,,10.0,70000.0
+634,Mia,2026-06-13,Biasa,-,Setrika,8.6,43000.0
+635,Rini Agraria,2026-06-13,Biasa,Reguler,,9.0,63000.0
+636,Salma,2026-06-13,Satuan,Reguler,,,50000.0
+637,Zakaria,2026-06-13,Biasa,Express,,3.7,37000.0
+638,Hanif,2026-06-13,Biasa,Reguler,,3.8,27000.0
+639,Arya,2026-06-13,"Biasa, Satuan",Reguler,,8.0,66000.0
+640,Irsyad,2026-06-13,Biasa,Reguler,,5.8,41000.0
+641,Bona,2026-06-13,Biasa,Reguler,,5.2,37000.0
+642,Tania,2026-06-13,Biasa,-,Setrika,6.4,32000.0
+643,Agung,2026-06-13,Biasa,Reguler,,3.0,21000.0
+644,Rifhani,2026-06-13,Biasa,Kilat,,5.0,60000.0
+645,Dewi,2026-06-13,Biasa,Reguler,,3.7,26000.0
+646,Harim,2026-06-14,Biasa,Reguler,,6.0,42000.0
+647,Rio,2026-06-14,Biasa,Reguler,,8.0,46000.0
+648,Arum,2026-06-14,Biasa,Express,,10.7,107000.0
+649,Tety,2026-06-14,Biasa,Reguler,,3.6,25000.0
+650,Haniva,2026-06-14,Biasa,Express,,10.3,102000.0
+651,Haniva,2026-06-14,Biasa,Kilat,,3.0,45000.0
+652,Sasongko,2026-06-14,Biasa,Reguler,,7.0,49000.0
+653,Tania,2026-06-14,Biasa,Reguler,,4.4,22000.0
+654,Andra,2026-06-14,Biasa,Reguler,,5.4,38000.0
+655,Iis,2026-06-14,Biasa,Reguler,,6.0,42000.0
+656,Purba,2026-06-14,Satuan,Reguler,,,30000.0
+657,Isni,2026-06-14,Biasa,Reguler,,5.8,29000.0
+658,Dimas,2026-06-14,Biasa,Reguler,,6.4,45000.0
+659,Vani,2026-06-14,Biasa,Express,,8.1,81000.0
+660,Wahyu,2026-06-14,Biasa,Reguler,,5.0,35000.0
+661,Destri,2026-06-14,"Biasa, Satuan",Reguler,,3.0,76000.0
+662,Vera,2026-06-14,Biasa,Reguler,,5.0,35000.0
+663,Rohmat,2026-06-14,Biasa,-,Setrika,9.0,45000.0
+664,Dahlia,2026-06-14,Satuan,Reguler,,,60000.0
+665,Ingo,2026-06-14,Satuan,Reguler,,,143000.0
+666,Dewi,2026-06-14,Satuan,Reguler,,,116000.0
+667,Ashar,2026-06-14,Biasa,Reguler,,6.0,42000.0
+668,Toni,2026-06-14,Satuan,Reguler,,,30000.0
+669,Selfi,2026-06-14,Biasa,-,Setrika,6.6,33000.0
+670,Martin,2026-06-14,Satuan,Reguler,,,196000.0
+671,Riki,2026-06-14,Biasa,Reguler,,3.4,24000.0
+672,Tety,2026-06-15,Biasa,Reguler,,4.6,32000.0
+673,Grace,2026-06-15,Biasa,Reguler,,6.6,46000.0
+674,Zulfa,2026-06-15,Biasa,Express,,5.6,56000.0
+675,Rere,2026-06-15,"Biasa, Satuan",Reguler,,3.0,41000.0
+676,Pamuji,2026-06-15,Biasa,-,Setrika,6.8,34000.0
+677,Faiz,2026-06-15,"Biasa, Satuan",Reguler,,3.0,64000.0
+678,Intan,2026-06-15,Satuan,Reguler,,,95000.0
+679,Franky,2026-06-15,Biasa,Reguler,,3.0,21000.0
+680,Anton,2026-06-15,Satuan,Reguler,,,160000.0
+681,Tania,2026-06-15,Biasa,-,Setrika,4.8,24000.0
+682,Manan,2026-06-15,Satuan,Kilat,,,75000.0
+683,Taufik,2026-06-15,Biasa,Reguler,,13.0,91000.0
+684,Robby,2026-06-16,Biasa,Reguler,,11.4,80000.0
+685,Octo,2026-06-16,Biasa,Express,,13.4,124000.0
+686,Ana,2026-06-16,Satuan,Reguler,,,170000.0
+687,Ewin,2026-06-16,Biasa,Reguler,,4.0,28000.0
+688,Bagus,2026-06-16,Biasa,-,Setrika,10.2,51000.0
+689,Sasongko,2026-06-16,"Biasa, Satuan",Reguler,,3.0,36000.0
+690,Budi,2026-06-16,Satuan,Reguler,,,111000.0
+691,Rini Agraria,2026-06-16,Biasa,Reguler,,5.8,44000.0
+692,Nisa,2026-06-16,Biasa,Reguler,,6.0,42000.0
+693,Wahyu,2026-06-16,Biasa,Reguler,,3.4,24000.0
+694,Ani,2026-06-16,Biasa,Reguler,,3.3,23000.0
+695,Nur,2026-06-16,Biasa,Express,,3.0,30000.0
+696,Febri,2026-06-16,"Biasa, Satuan",Express,,5.0,55000.0
+697,Rere,2026-06-16,"Biasa, Satuan",Reguler,,6.5,55000.0
+698,Citra,2026-06-16,"Biasa, Satuan",Reguler,,5.5,62500.0
+699,Dinda,2026-06-16,"Biasa, Satuan",Reguler,,6.0,63000.0
+700,Rizky,2026-06-16,Biasa,Reguler,,4.0,28000.0
+701,Ibnu,2026-06-16,Biasa,-,Setrika,6.7,33500.0
+702,Iis,2026-06-16,Satuan,Reguler,,,255000.0
+703,Ani,2026-06-16,Biasa,-,Setrika,6.9,34500.0
+704,Iwan,2026-06-16,Biasa,Reguler,,3.0,21000.0
+705,Husni,2026-06-17,Biasa,Express,,7.7,77000.0
+706,Abdul,2026-06-17,Biasa,Express,,8.5,100000.0
+707,Riza,2026-06-17,Biasa,Express,,6.3,75600.0
+708,Bellia,2026-06-17,Biasa,Express,,4.5,45000.0
+709,Rifhani,2026-06-17,Biasa,Express,,3.2,32000.0
+710,Deni,2026-06-17,Biasa,Express,,3.0,30000.0
+711,Fajar Agraria,2026-06-17,Biasa,Reguler,,9.0,135000.0
+712,Hanif,2026-06-17,Biasa,Express,,3.0,30000.0
+713,Amar,2026-06-17,Biasa,Express,,4.5,45000.0
+714,Shafa,2026-06-17,Biasa,Express,,4.7,47000.0
+715,Nainggolan,2026-06-17,Biasa,Express,,5.6,40000.0
+716,Herman,2026-06-17,Biasa,Express,,4.0,95000.0
+717,Tety,2026-06-17,Biasa,Express,,4.2,42000.0
+718,Martin,2026-06-17,"Biasa, Satuan",Reguler,,6.5,85000.0
+719,Destri,2026-06-17,Satuan,Reguler,,,50000.0
+720,Peni,2026-06-17,"Biasa, Satuan",Reguler,Setrika,4.6,56000.0
+721,Nisa,2026-06-17,"Biasa, Satuan",Reguler,,8.0,150000.0
+722,Husni,2026-06-17,"Biasa, Satuan",Reguler,,5.6,56000.0
+723,Ana,2026-06-17,Biasa,Express,,5.3,53000.0
+724,Salma,2026-06-17,"Biasa, Satuan",Reguler,,6.0,140000.0
+725,Raedy,2026-06-17,Biasa,Reguler,,5.0,60000.0
+726,Edi,2026-06-17,Biasa,Express,,3.0,30000.0
+727,Irsyad,2026-06-17,Biasa,Express,,5.8,58000.0
+728,Taufik,2026-06-24,Biasa,Express,,10.8,108000.0
+729,Nisa,2026-06-24,Biasa,Express,,8.4,84000.0
+730,Rini Agraria,2026-06-24,Biasa,Express,,5.8,58000.0
+731,Tety,2026-06-24,Biasa,Express,,5.4,54000.0
+732,Eceu,2026-06-24,Biasa,Express,,6.0,60000.0
+733,Selfi,2026-06-24,Biasa,Express,,7.0,70000.0
+734,Selfi,2026-06-24,Biasa,-,Setrika Express,7.0,49000.0
+735,Husni,2026-06-24,Biasa,Express,,7.7,77000.0
+736,Sari,2026-06-24,"Biasa, Satuan",Reguler,,14.0,180000.0
+737,Febri,2026-06-24,"Biasa, Satuan",Reguler,,9.6,156000.0
+738,Mila,2026-06-24,Biasa,Express,,5.8,58000.0
+739,Ana,2026-06-24,Biasa,-,Setrika Express,8.2,57000.0
+740,Herman,2026-06-25,"Biasa, Satuan",Reguler,,11.8,168000.0
+741,Dimas,2026-06-25,Biasa,Reguler,,7.8,54000.0
+742,Husni,2026-06-25,Biasa,Express,,7.8,78000.0
+743,Zulfa,2026-06-25,Biasa,Express,,4.5,45000.0
+744,Irsyad,2026-06-25,Biasa,Reguler,,4.5,40000.0
+745,Ewin,2026-06-25,"Biasa, Satuan",Reguler,,8.0,125000.0
+746,Toni,2026-06-25,Biasa,-,Setrika Kilat,14.0,140000.0
+747,Tania,2026-06-25,Biasa,-,Setrika Express,7.0,49000.0
+748,Tri,2026-06-25,Biasa,Express,,8.5,85000.0
+749,Deni,2026-06-26,Biasa,Reguler,,3.0,21000.0
+750,Abdul,2026-06-26,Biasa,Reguler,,14.4,101000.0
+751,Citra,2026-06-26,Biasa,Reguler,,9.3,65000.0
+752,Robby,2026-06-26,Biasa,Reguler,,15.0,105000.0
+753,Iwan,2026-06-26,Biasa,Reguler,Charge,3.0,31000.0
+754,Bagus,2026-06-26,Biasa,-,Setrika,15.0,75000.0
+755,Rini Agraria,2026-06-26,Biasa,Reguler,,7.7,54000.0
+756,Sasongko,2026-06-26,Biasa,Reguler,,9.0,63000.0
+757,Rohmat,2026-06-26,Biasa,Reguler,,16.0,112000.0
+758,Tania,2026-06-26,Biasa,-,Setrika,6.8,34000.0
+759,Mia,2026-06-26,"Biasa, Satuan",Reguler,,6.3,59000.0
+760,Cila,2026-06-26,Satuan,Reguler,,,48000.0
+761,Marsita,2026-06-26,"Biasa, Satuan",Reguler,,4.0,43000.0
+762,Helvah,2026-06-26,"Biasa, Satuan",Express,,8.9,89000.0
+763,Pamuji,2026-06-27,Satuan,Reguler,Setrika,,76000.0
+764,Rizky,2026-06-27,Biasa,Reguler,,6.7,47000.0
+765,Andra,2026-06-27,Biasa,Reguler,,6.8,48000.0
+766,Ana,2026-06-27,Satuan,Reguler,,,110000.0
+767,Raedy,2026-06-27,Biasa,Reguler,,5.8,40000.0
+768,Iis,2026-06-27,Biasa,Reguler,Setrika,13.4,78000.0
+769,Harry,2026-06-27,Biasa,Reguler,,6.7,47000.0
+770,Hanif,2026-06-27,Biasa,Reguler,,3.0,21000.0
+771,Bona,2026-06-27,Biasa,Reguler,,7.7,54000.0
+772,Ades,2026-06-28,Biasa,-,Setrika,12.0,60000.0
+773,Fadil,2026-06-28,Satuan,Reguler,,,30000.0
+774,Ades,2026-06-28,Satuan,Reguler,,,55000.0
+775,Ades,2026-06-28,"Biasa, Satuan",Reguler,,4.0,43000.0
+776,Ades,2026-06-28,Biasa,Reguler,,5.8,41000.0
+777,Ades,2026-06-28,Satuan,Reguler,,,60000.0
+778,Mulia,2026-06-28,Biasa,Reguler,,3.2,22000.0
+779,Herman,2026-06-28,Satuan,Reguler,Cuci Kering,,25000.0
+780,Nainggolan,2026-06-28,Biasa,-,Setrika,8.0,40000.0
+781,Taufik,2026-06-28,Biasa,Reguler,,7.8,54000.0
+782,Peni,2026-06-28,Biasa,Reguler,,7.3,52000.0
+783,Ibnu,2026-06-28,Satuan,Reguler,,,75000.0
+784,Zainatul,2026-06-28,Biasa,Reguler,,3.0,21000.0
+785,Arum,2026-06-28,"Biasa, Satuan",Reguler,,10.6,89000.0
+786,Febri,2026-06-28,Biasa,Reguler,,7.4,52000.0
+787,Rini Wisma,2026-06-28,Biasa,Reguler,,7.7,54000.0
+788,Mustofa,2026-06-28,Satuan,Reguler,,,65000.0
+789,Bellia,2026-06-28,"Biasa, Satuan",Reguler,,3.0,36000.0
+790,Riza,2026-06-28,Biasa,Reguler,,4.0,28000.0
+791,Amar,2026-06-28,Biasa,Reguler,,4.0,28000.0
+792,Vera,2026-06-29,Biasa,Reguler,,6.2,43000.0
+793,Ana,2026-06-29,Satuan,Reguler,,,79000.0
+794,Deni,2026-06-29,Biasa,Reguler,,3.0,21000.0
+795,Sasongko,2026-06-29,Biasa,Reguler,,6.0,42000.0
+796,Irsyad,2026-06-29,Biasa,Reguler,,5.3,37000.0
+797,Franky,2026-06-29,Biasa,Reguler,,4.6,32000.0
+798,Rere,2026-06-29,"Biasa, Satuan",Reguler,,8.0,111000.0
+799,Hanifa,2026-06-29,Biasa,Reguler,,6.3,44000.0
+800,Ewin,2026-06-29,"Biasa, Satuan",Reguler,,7.4,62000.0
+801,Martin,2026-06-29,Biasa,Reguler,,7.7,180000.0
+802,Toni,2026-06-29,Satuan,Reguler,,,45000.0
+803,Tania,2026-06-29,"Biasa, Satuan",Reguler,,4.6,44000.0
+804,Eni,2026-06-29,Satuan,Reguler,,,250000.0
+805,SDN 07,2026-06-29,Biasa,Reguler,,7.0,49000.0
+806,Yani,2026-06-30,Satuan,Reguler,,,180000.0
+807,Adam,2026-06-30,Biasa,Reguler,,9.0,63000.0
+808,Ana,2026-06-30,Satuan,Reguler,Setrika,,85000.0
+809,Dinda,2026-06-30,Biasa,Reguler,,8.0,56000.0
+810,Rere,2026-06-30,Satuan,Reguler,,,169000.0
+811,Destri,2026-06-30,"Biasa, Satuan",Reguler,,3.6,45000.0
+812,Nisa,2026-06-30,Biasa,Reguler,,11.0,77000.0
+813,Ani,2026-06-30,Biasa,Reguler,,3.4,24000.0
+814,Ilham,2026-06-30,Biasa,Reguler,,10.3,72000.0
+815,Iva Pandu,2026-06-30,Biasa,Reguler,,5.7,40000.0
+816,Anton,2026-06-30,"Biasa, Satuan",Reguler,,4.6,76000.0
+817,Iis,2026-06-30,Biasa,Reguler,,4.0,28000.0
+818,Husni,2026-06-30,Biasa,Reguler,,9.5,66000.0
+819,Ibnu,2026-06-30,Satuan,-,Setrika,,55000.0
+820,Martin,2026-06-30,Satuan,Reguler,,,75000.0
+821,Febri,2026-06-30,Biasa,Reguler,,6.0,42000.0
+822,Ana,2026-06-30,Biasa,-,Setrika,5.2,26000.0
+823,Gito 87,2026-06-30,Biasa,Reguler,,4.6,32000.0
+824,Herman,2026-06-30,Biasa,Reguler,,7.0,49000.0
+825,Dimas,2026-06-30,Biasa,Reguler,,6.3,44000.0
+826,Yusuf,2026-06-30,"Biasa, Satuan",Reguler,,3.0,136000.0
+827,Eni,2026-06-30,Biasa,Reguler,,3.0,21000.0
+828,Shafa,2026-06-30,Biasa,Reguler,,5.7,40000.0
+829,Nia,2026-07-01,"Biasa, Satuan",Reguler,,7.9,105000.0
+830,Sasongko,2026-07-01,Biasa,Reguler,,3.0,21000.0
+831,Bagus,2026-07-01,Biasa,-,Setrika,7.6,46000.0
+832,Nisa,2026-07-01,"Biasa, Satuan",Reguler,,6.6,61000.0
+833,Dimas,2026-07-01,"Biasa, Satuan",Reguler,,10.0,80000.0
+834,Zakaria,2026-07-02,Biasa,Reguler,,14.0,98000.0
+835,Andika,2026-07-02,Biasa,Express,,4.5,45000.0
+836,Bima,2026-07-02,Satuan,Reguler,,,40000.0
+837,Deni,2026-07-02,Biasa,Reguler,,7.6,53000.0
+838,Lintang,2026-07-02,"Biasa, Satuan",Reguler,,5.3,62000.0
+839,Nur,2026-07-02,"Biasa, Satuan",Reguler,,8.0,81000.0
+840,Yani,2026-07-02,Satuan,Reguler,,,35000.0
+841,Anton,2026-07-02,Satuan,Reguler,,,85000.0
+842,Sandra,2026-07-02,"Biasa, Satuan",Reguler,,5.9,86000.0
+843,Vika,2026-07-02,Biasa,Reguler,,6.6,46000.0
+844,Citra,2026-07-02,Biasa,Reguler,Treatment,5.0,45000.0
+845,Ingo,2026-07-02,Biasa,Express,Treatment,7.3,87000.0
+846,Tania,2026-07-02,Biasa,-,Setrika,8.4,51000.0
+847,Ani,2026-07-02,Biasa,Reguler,,5.7,40000.0
+848,Sarah,2026-07-02,Biasa,Reguler,,3.0,21000.0
+849,Mila,2026-07-02,"Biasa, Satuan",Reguler,,4.0,42000.0
+850,Tety,2026-07-02,Satuan,Reguler,,,45000.0
+851,Herman,2026-07-03,Biasa,Reguler,,13.6,95000.0
+852,Iis,2026-07-03,Biasa,Reguler,,7.8,54000.0
+853,Nisa,2026-07-03,Satuan,Reguler,,,56000.0
+854,Sahrul,2026-07-03,Biasa,Reguler,,7.3,51000.0
+855,Febri,2026-07-03,Biasa,Reguler,,8.2,57000.0
+856,Abdul,2026-07-03,Biasa,Reguler,,11.5,81000.0
+857,Dessy,2026-07-03,Biasa,Reguler,,3.2,23000.0
+858,Ingo,2026-07-03,Satuan,Reguler,,,55000.0
+859,Husni,2026-07-03,"Biasa, Satuan",Reguler,,11.6,109000.0
+860,Bona,2026-07-03,Biasa,Reguler,,7.2,43000.0
+861,Bona,2026-07-03,Biasa,Reguler,,4.5,31000.0
+862,Salma,2026-07-04,Biasa,Reguler,,6.0,42000.0
+863,Mulia,2026-07-04,Biasa,Reguler,,3.7,26000.0
+864,Riza,2026-07-04,Biasa,Reguler,,4.7,33000.0
+865,Bellia,2026-07-04,Biasa,Reguler,,4.7,33000.0
+866,Anton,2026-07-04,Biasa,Reguler,,3.0,36000.0
+867,Herman,2026-07-04,Satuan,Reguler,,,20000.0
+868,Rizky,2026-07-04,Biasa,Reguler,,5.6,39000.0
+869,Tri,2026-07-04,Biasa,Kilat,,4.6,55000.0
+870,Tri,2026-07-04,Satuan,Reguler,,,40000.0
+871,Sasongko,2026-07-04,Biasa,Reguler,,3.0,31000.0
+872,Manan,2026-07-04,Biasa,Kilat,,3.0,36000.0
+873,Fajar Wisma,2026-07-04,Biasa,Express,,5.5,55000.0
+874,Rere,2026-07-04,"Biasa, Satuan",Reguler,,4.8,64000.0
+875,Vani,2026-07-04,Biasa,Reguler,,7.5,52000.0
+876,Deni,2026-07-04,Biasa,Reguler,,11.7,82000.0
+877,Arya,2026-07-04,Biasa,Reguler,,3.0,21000.0
+878,Rini Agraria,2026-07-04,Biasa,Reguler,,7.5,53000.0
+879,Nisa,2026-07-04,Biasa,Reguler,,7.0,49000.0
+880,Tety,2026-07-04,Biasa,Reguler,,3.0,21000.0
+881,Anton,2026-07-04,"Biasa, Satuan",Express,,4.1,83000.0
+882,Irsyad,2026-07-04,Biasa,Reguler,,5.3,37000.0
+883,Cila,2026-07-04,Satuan,Reguler,,,28000.0
+884,Arin,2026-07-05,Biasa,Reguler,,13.0,105000.0
+885,Taufik,2026-07-05,"Biasa, Satuan",Reguler,,5.0,35000.0
+886,Iis,2026-07-05,Biasa,Reguler,,3.8,26000.0
+887,Tety,2026-07-05,Biasa,Reguler,,6.3,44000.0
+888,Sandra,2026-07-05,Biasa,Reguler,,6.3,44000.0
+889,Ewin,2026-07-05,"Biasa, Satuan",Reguler,,3.7,41000.0
+890,Rere,2026-07-05,"Biasa, Satuan",Reguler,,3.0,46000.0
+891,Raedy,2026-07-05,"Biasa, Satuan",Reguler,,5.6,60000.0
+892,Deni,2026-07-05,Biasa,Reguler,,10.1,71000.0
+893,Herman,2026-07-05,Biasa,Reguler,,6.0,42000.0
+894,Uncle,2026-07-05,Biasa,Reguler,,6.7,47000.0
+895,Desiri,2026-07-05,Satuan,Reguler,,,25000.0
+896,Hari,2026-07-05,"Biasa, Satuan",Reguler,,10.8,91000.0
+897,William,2026-07-06,Biasa,Reguler,,6.0,32000.0
+898,Mia,2026-07-06,"Biasa, Satuan",Reguler,,6.0,67000.0
+899,Ima,2026-07-06,Satuan,Reguler,,,65000.0
+900,Destri,2026-07-06,Satuan,Reguler,,,15000.0
+901,Rini Agraria,2026-07-06,Satuan,Reguler,,,50000.0
+902,Audra,2026-07-06,Biasa,Reguler,,6.7,47000.0
+903,Tri,2026-07-06,Biasa,Reguler,,8.5,60000.0
+904,Iwan,2026-07-06,Biasa,Reguler,,3.0,21000.0
+905,Faiz,2026-07-06,Biasa,Reguler,,6.3,44000.0
+906,Martin,2026-07-06,"Biasa, Satuan",Reguler,,10.0,188000.0
+907,Vika,2026-07-06,Biasa,Reguler,,8.5,59000.0
+908,Fadli,2026-07-06,Biasa,Reguler,,7.5,52000.0
+909,Syafa,2026-07-06,Biasa,Reguler,,5.7,40000.0
+910,Ingo,2026-07-06,"Biasa, Satuan",Reguler,,4.2,85000.0
+911,Manan,2026-07-06,"Biasa, Satuan",Kilat,,3.0,46000.0
+912,Yani,2026-07-06,Satuan,Reguler,,,14000.0
+913,Bagus,2026-07-06,Biasa,-,Setrika,11.7,70000.0
+914,Pamuji,2026-07-07,Biasa,-,Setrika,5.2,31000.0
+915,Tania,2026-07-07,Biasa,-,Setrika,6.2,37000.0
+916,Husni,2026-07-07,"Biasa, Satuan",Reguler,,8.0,66000.0
+917,Dinda,2026-07-07,Biasa,Reguler,,5.6,39000.0
+918,Rere,2026-07-07,"Biasa, Satuan",Reguler,,5.3,52000.0
+919,Dimas,2026-07-07,Biasa,Reguler,,8.0,56000.0
+920,Rio,2026-07-07,Biasa,Reguler,,4.2,25000.0
+921,Tety,2026-07-07,"Biasa, Satuan",Reguler,,3.7,26000.0
+922,Anton,2026-07-07,"Biasa, Satuan",Reguler,,6.0,84000.0
+923,Herman,2026-07-07,Biasa,Reguler,,9.3,65000.0
+924,Deni,2026-07-07,Biasa,Reguler,,6.6,45000.0
+925,Ibnu,2026-07-07,Biasa,-,Setrika,13.0,78000.0
+926,Toni,2026-07-07,Satuan,Reguler,,,65000.0
+927,Purba,2026-07-07,Satuan,Reguler,,,60000.0
+928,Fajar Agraria,2026-07-08,Biasa,Kilat,,10.6,128000.0
+929,Rere,2026-07-08,Biasa,Reguler,Treatment,3.6,35000.0
+930,Destri,2026-07-08,Satuan,Reguler,,,85000.0
+931,Deni,2026-07-08,"Biasa, Satuan",Reguler,,7.2,75000.0
+932,Ani,2026-07-08,Biasa,Reguler,,5.7,40000.0
+933,Rizky,2026-07-08,Biasa,Reguler,,3.9,27000.0
+934,Mansita,2026-07-08,Satuan,Reguler,,,12000.0
+935,Sandra,2026-07-08,Biasa,Reguler,,3.7,26000.0
+936,Vira,2026-07-08,Biasa,Reguler,,7.5,82500.0
+937,Sari,2026-07-08,Biasa,Reguler,,7.3,96000.0
+938,Sasongko,2026-07-09,"Biasa, Satuan",Reguler,,3.0,46000.0
+939,Febri,2026-07-09,Biasa,Reguler,,8.0,56000.0
+940,Rere,2026-07-09,"Biasa, Satuan",Reguler,,4.2,60000.0
+941,Eceu,2026-07-09,Biasa,Reguler,,8.0,56000.0
+942,Citra,2026-07-09,Biasa,Reguler,Treatment,6.2,54000.0
+943,Dessy,2026-07-09,Biasa,Reguler,,4.2,29000.0
+944,Herman,2026-07-09,"Biasa, Satuan",Reguler,,4.6,95000.0
+945,Tri,2026-07-09,Biasa,KIlat,,3.0,36000.0
+946,Tri,2026-07-09,Satuan,Reguler,,,130000.0
+947,Revan,2026-07-09,Biasa,Reguler,,8.7,61000.0
+948,Bona,2026-07-09,Biasa,-,Setrika,5.0,30000.0
+949,Rini Agraria,2026-07-09,Biasa,Reguler,,7.4,52000.0
+950,Nisa,2026-07-09,Biasa,Reguler,,10.6,74000.0
+951,Rifhani,2026-07-10,Biasa,Reguler,,6.5,45000.0
+952,Tety,2026-07-10,Biasa,Reguler,,3.6,25000.0
+953,Iis,2026-07-10,Biasa,Reguler,,6.7,47000.0
+954,Ilham,2026-07-10,Biasa,Reguler,,13.0,91000.0
+955,Abdul,2026-07-10,Biasa,Reguler,,8.3,58000.0
+956,Uika,2026-07-10,Biasa,Reguler,,7.7,54000.0
+957,Rere,2026-07-10,"Biasa, Satuan",Reguler,,3.2,66000.0
+958,Raedy,2026-07-10,Biasa,Reguler,,4.2,29000.0
+959,Husni,2026-07-10,Satuan,Reguler,,,77000.0
+960,Anton,2026-07-10,Satuan,Reguler,,,63000.0
+961,Eko,2026-07-10,Biasa,-,Setrika,13.6,82000.0
+962,Hari,2026-07-10,Biasa,Reguler,,7.2,50000.0
+963,Bona,2026-07-11,"Biasa, Satuan",Reguler,,6.5,105500.0
+964,Mulia,2026-07-11,Biasa,Reguler,,3.0,21000.0
+965,Wahyu,2026-07-11,Biasa,Reguler,,10.0,70000.0
+966,Fajar Wisma,2026-07-11,Biasa,Kilat,,5.6,56000.0
+967,Vani,2026-07-11,Biasa,Reguler,,8.0,56000.0
+968,Arin,2026-07-11,Biasa,Reguler,,3.0,21000.0
+969,Tania,2026-07-11,Biasa,-,Setrika,5.7,34000.0
+970,Deni,2026-07-11,Biasa,Reguler,,8.5,60000.0
+971,Lukman,2026-07-11,Biasa,-,Setrika,6.3,37500.0
+972,Taufik,2026-07-11,Biasa,Reguler,,11.0,77000.0
+973,Deni,2026-07-12,Biasa,Reguler,,12.3,86000.0
+974,Isni,2026-07-12,Biasa,-,Setrika,9.9,59000.0
+975,Mia,2026-07-12,Biasa,Reguler,,7.0,49000.0
+976,Mila,2026-07-12,"Biasa, Satuan",Reguler,,7.0,63000.0
+977,Uncle,2026-07-12,Biasa,Reguler,,4.6,32000.0
+978,Ibnu,2026-07-12,Satuan,Reguler,,,123000.0
+979,Hanif,2026-07-12,Biasa,Reguler,,4.0,28000.0
+980,Tety,2026-07-12,Biasa,Reguler,,4.2,29000.0
+981,Andra,2026-07-12,Biasa,Reguler,,7.0,49000.0
+982,Yusuf,2026-07-12,"Biasa, Satuan",Reguler,,6.0,108000.0
+983,Yani,2026-07-12,Satuan,Reguler,,,35000.0
+984,Herman,2026-07-12,Biasa,Reguler,,6.5,45000.0
+985,Vera,2026-07-12,Biasa,Reguler,,9.2,64000.0
+986,Aldin,2026-07-12,Satuan,Reguler,,,15000.0
+987,Bella,2026-07-12,Biasa,Reguler,,5.0,35000.0
+988,Riza,2026-07-12,Biasa,Reguler,,4.8,33000.0
+989,Dedi,2026-07-12,Biasa,Reguler,,4.3,30000.0
+990,Fadil,2026-07-12,Biasa,Kilat,,6.7,67500.0
+991,Fiki,2026-07-12,Biasa,Kilat,,4.0,47500.0
+992,Anton,2026-07-12,"Biasa, Satuan",Reguler,,4.0,42000.0
+993,Tania,2026-07-13,Biasa,-,Setrika,4.0,24000.0
+994,Irsyad,2026-07-13,Biasa,Reguler,,9.3,65000.0
+995,Pamuji,2026-07-13,Biasa,-,Setrika,3.8,23000.0
+996,Arya,2026-07-13,Biasa,Reguler,,3.7,26000.0
+997,Tety,2026-07-13,Biasa,Reguler,,3.4,24000.0
+998,Rini Agraria,2026-07-13,Biasa,Reguler,,5.0,35000.0
+999,Dimas,2026-07-13,Biasa,Reguler,,6.9,48000.0
+1000,Rizky,2026-07-13,Biasa,Reguler,,5.5,39000.0
+1001,Dinda,2026-07-13,Biasa,Reguler,,6.3,44000.0
+1002,Sandra,2026-07-13,"Biasa, Satuan",Reguler,,5.2,61000.0
+1003,Raedy,2026-07-13,Biasa,Reguler,,4.7,30000.0
+1004,Tri,2026-07-13,Satuan,Reguler,,,60000.0
+1005,Rohmat,2026-07-13,Biasa,Reguler,,14.0,98000.0
+1006,Ani,2026-07-13,Biasa,Reguler,,4.5,32000.0
+1007,Anton,2026-07-13,Satuan,Express,,,180000.0
+1008,Ades,2026-07-13,Biasa,Reguler,,10.0,70000.0
+1009,Ades,2026-07-13,Satuan,Reguler,,,50000.0
+1010,Ades,2026-07-13,Satuan,Reguler,,,45000.0
+1011,Husni,2026-07-13,Biasa,Reguler,,6.0,42000.0
+1012,Ibnu,2026-07-13,Biasa,-,Setrika,6.7,40000.0
+1013,Faiz,2026-07-13,Biasa,Reguler,,6.0,42000.0
+1014,Zakaria,2026-07-14,Biasa,Express,,3.0,36000.0
+1015,Febri,2026-07-14,Biasa,Reguler,,9.0,63000.0
+1016,Martin,2026-07-14,"Biasa, Satuan",Reguler,,7.6,131000.0
+1017,Tania,2026-07-14,Biasa,-,Setrika,5.4,33000.0
+1018,Tania,2026-07-14,Satuan,Reguler,,,120000.0
+1019,Budi,2026-07-14,Satuan,Reguler,,,42500.0
+1020,Tri,2026-07-14,"Biasa, Satuan",Express,,3.0,131000.0
+1021,Tri,2026-07-14,Biasa,Reguler,,3.0,21000.0
+1022,Tri,2026-07-14,Satuan,Reguler,,,40000.0
+1023,Iis,2026-07-14,Biasa,Reguler,,5.9,41000.0
+1024,Tri,2026-07-14,Biasa,Reguler,,8.0,56000.0
+1025,Deni,2026-07-15,Biasa,Reguler,,11.0,77000.0
+1026,Hadi,2026-07-15,"Biasa, Satuan",Reguler,,15.0,120000.0
+1027,Deni,2026-07-15,Biasa,Reguler,,10.3,72000.0
+1028,Adam,2026-07-15,Biasa,Reguler,,10.0,70000.0
+1029,Sasongko,2026-07-15,Biasa,Reguler,Treatment,6.0,52000.0
+1030,Rere,2026-07-15,Biasa,Reguler,Treatment,8.1,67000.0
+1031,Vika,2026-07-15,Biasa,Reguler,,10.3,72000.0
+1032,Octo,2026-07-15,"Biasa, Satuan",Reguler,,12.0,147000.0
+1033,Hani,2026-07-16,Biasa,Reguler,,6.2,43000.0
+1034,William,2026-07-16,"Biasa, Satuan",Reguler,,4.0,43000.0
+1035,Salma,2026-07-16,Satuan,Reguler,,,60000.0
+1036,Herman,2026-07-16,Satuan,Reguler,,,56000.0
+1037,Rere,2026-07-16,Biasa,Reguler,Treatment,3.0,31000.0
+1038,Vira,2026-07-16,Biasa,Reguler,,3.1,36000.0
+1039,Tety,2026-07-16,"Biasa, Satuan",Reguler,,3.4,59000.0
+1040,Irsyad,2026-07-16,Biasa,Reguler,,3.4,24000.0
+1041,Anton,2026-07-16,Satuan,Reguler,,,64000.0
+1042,Yani,2026-07-16,Satuan,Reguler,,,60000.0
+1043,Nisa,2026-07-16,Biasa,Reguler,,8.4,59000.0
+1044,Tania,2026-07-16,Biasa,-,Setrika,5.0,30000.0
+1045,Rini Agraria,2026-07-17,Biasa,Reguler,,10.5,73500.0
+1046,Rini Agraria,2026-07-17,"Biasa, Satuan",Reguler,,6.0,102000.0
+1047,Ani,2026-07-17,Biasa,Reguler,,5.6,39000.0
+1048,Vania,2026-07-17,Biasa,Reguler,,3.0,21000.0
+1049,Fajar Agraria,2026-07-17,Biasa,Reguler,,12.5,150000.0
+1050,Rere,2026-07-17,"Biasa, Satuan",Reguler,,3.0,56000.0
+1051,Raedy,2026-07-17,Biasa,Reguler,,6.0,42000.0
+1052,Febri,2026-07-17,Biasa,Reguler,,8.0,56000.0
+1053,Citra,2026-07-17,"Biasa, Satuan",Reguler,,6.0,82000.0
+1054,Toni,2026-07-17,Satuan,Reguler,,,30000.0
+1055,Mia,2026-07-17,Biasa,Reguler,,6.0,42000.0
+1056,Bona,2026-07-17,Biasa,-,Setrika,6.5,39000.0
+1057,Uncle,2026-07-17,Biasa,Reguler,,3.6,25000.0
+1058,Abel,2026-07-17,Biasa,Reguler,,8.2,57000.0
+1059,Husni,2026-07-17,"Biasa, Satuan",Reguler,,9.6,81000.0
+1060,Melly,2026-07-17,Biasa,Reguler,,3.6,25000.0
+1061,Bona,2026-07-17,Biasa,Reguler,,3.0,21000.0
+1062,Amar,2026-07-17,Biasa,Reguler,,4.4,31000.0
+1063,Selfi,2026-07-17,Biasa,Reguler,,3.0,21000.0
+1064,Mila,2026-07-18,"Biasa, Satuan",Reguler,,4.4,45000.0
+1065,Sandra,2026-07-18,Biasa,Reguler,,5.7,40000.0
+1066,Fajar Wisma,2026-07-18,Biasa,Express,,3.6,36000.0
+1067,Ewin,2026-07-18,Biasa,Reguler,,3.4,24000.0
+1068,Vani,2026-07-18,"Biasa, Satuan",Reguler,,6.4,75000.0
+1069,Wahyu,2026-07-18,Biasa,Reguler,,7.0,49000.0
+1070,Tety,2026-07-18,Satuan,Reguler,,,20000.0
+1071,Mulia,2026-07-18,Biasa,Reguler,,3.2,22000.0
+1072,Andra,2026-07-18,Biasa,Reguler,,6.0,42000.0
+1073,Iis,2026-07-18,Biasa,Reguler,,6.8,47000.0
+1074,Taufiq,2026-07-18,Biasa,Reguler,,4.2,78000.0
+1075,Teza,2026-07-18,Biasa,Kilat,,3.0,36000.0
+1076,Martin,2026-07-18,"Biasa, Satuan",Reguler,,6.6,95000.0
+1077,Arin,2026-07-18,Biasa,Reguler,,3.4,24000.0
+1078,Franky,2026-07-19,Biasa,Reguler,,7.0,49000.0
+1079,Tania,2026-07-19,Biasa,-,Setrika Express,5.0,40000.0
+1080,Tania,2026-07-19,Biasa,Reguler,,4.2,25000.0
+1081,Tety,2026-07-19,Biasa,Reguler,,4.7,33000.0
+1082,Hanif,2026-07-19,Biasa,Reguler,,3.2,22000.0
+1083,Ilham,2026-07-19,"Biasa, Satuan",Reguler,,11.0,102000.0
+1084,Vera,2026-07-19,Biasa,Reguler,,3.4,24000.0
+1085,Deni,2026-07-19,Biasa,Reguler,,12.0,84000.0
+1086,Riza,2026-07-19,"Biasa, Satuan",Reguler,,5.0,50000.0
+1087,Bellia,2026-07-19,Satuan,Reguler,,,43000.0
+1088,Ibnu,2026-07-19,Biasa,-,Setrika,12.0,72000.0
+1089,Arya,2026-07-19,Biasa,Reguler,,3.0,21000.0
+1090,Eko,2026-07-19,Satuan,Reguler,,,60000.0
+1091,Tety,2026-07-19,Biasa,Reguler,,4.3,30000.0
+1092,Herman,2026-07-20,"Biasa, Satuan",Reguler,,7.0,89000.0
+1093,Nisa,2026-07-20,Biasa,Reguler,,5.7,40000.0
+1094,Sasongko,2026-07-20,"Biasa, Satuan",Reguler,,4.0,68000.0
+1095,Anton,2026-07-20,Satuan,Reguler,,,83000.0
+1096,Irsyad,2026-07-20,Biasa,Reguler,,3.3,23000.0
+1097,Iwan,2026-07-20,Biasa,Reguler,,3.7,26000.0
+1098,Bagus,2026-07-20,Biasa,-,Setrika,14.2,85000.0
+1099,Teza,2026-07-20,Satuan,Reguler,,,70000.0
+1100,Dimas,2026-07-20,Biasa,Reguler,,8.6,60000.0
+1101,Melly,2026-07-20,Biasa,Reguler,,3.0,21000.0
+1102,Rere,2026-07-20,Biasa,Reguler,Treatment,5.5,48000.0
+1103,Vika,2026-07-20,Biasa,Reguler,,9.9,69000.0
+1104,Faiz,2026-07-20,Biasa,Reguler,,6.3,44000.0
+1105,Yadi,2026-07-20,Biasa,Reguler,,7.0,49000.0
+1106,Dinda,2026-07-20,Biasa,Reguler,,6.4,124000.0
+1107,Tri,2026-07-20,Biasa,Kilat,,,95000.0
+1108,Rio,2026-07-20,Biasa,-,Setrika,8.8,53000.0
+1109,Rio,2026-07-20,"Biasa, Satuan",Reguler,,3.0,61000.0
+1110,Destri,2026-07-20,Satuan,Reguler,,,20000.0
+1111,Dessy,2026-07-20,Biasa,Reguler,,3.0,21000.0
+1112,Dessy,2026-07-21,Biasa,Reguler,,3.0,21000.0
+1113,Fajar Agraria,2026-07-21,Biasa,Kilat,,5.2,82000.0
+1114,Deni,2026-07-21,Biasa,Reguler,,6.8,47000.0
+1115,Sahrul,2026-07-21,Biasa,Express,,6.5,65000.0
+1116,Arin,2026-07-21,"Biasa, Satuan",Reguler,,3.0,41000.0
+1117,Husni,2026-07-21,Biasa,Reguler,,8.5,59000.0
+1118,Rini Wisma,2026-07-21,Biasa,Reguler,,7.3,51000.0
+1119,Alen,2026-07-21,Biasa,Reguler,,22.2,155000.0
+1120,Anton,2026-07-21,"Biasa, Satuan",Reguler,,3.0,55000.0
+1121,Tety,2026-07-21,Satuan,Reguler,,,20000.0
+1122,Hari,2026-07-21,Biasa,Reguler,,10.2,71000.0
+1123,Resti,2026-07-22,Satuan,Reguler,,,55000.0
+1124,Mia,2026-07-22,Biasa,Reguler,,7.0,49000.0
+1125,Rere,2026-07-22,Biasa,Reguler,,5.0,45000.0
+1126,Sandra,2026-07-22,Biasa,Reguler,,8.0,56000.0
+1127,Tety,2026-07-22,Biasa,Reguler,,3.0,21000.0
+1128,Marsita,2026-07-22,"Biasa, Satuan",Reguler,,3.0,35000.0
+1129,Deny,2026-07-22,Biasa,Reguler,,11.0,77000.0
+1130,Deny,2026-07-22,Biasa,Reguler,,5.3,37000.0
+1131,Raedy,2026-07-23,Biasa,Reguler,,8.0,56000.0
+1132,Herman,2026-07-23,Biasa,Reguler,,5.3,37000.0
+1133,Febri,2026-07-23,Biasa,Reguler,,8.7,61000.0
+1134,Ewin,2026-07-23,Biasa,Reguler,,3.6,25000.0
+1135,Tri,2026-07-23,Satuan,Reguler,,,40000.0
+1136,Iis,2026-07-23,Biasa,Reguler,,5.6,39000.0
+1137,Rini Agraria,2026-07-23,Biasa,Reguler,,6.1,43000.0
+1138,Onet,2026-07-23,Satuan,Reguler,,,20000.0
+1139,Bona,2026-07-23,Biasa,Reguler,,7.5,45000.0
+1140,Budi,2026-07-24,Satuan,Reguler,,,64000.0
+1141,William,2026-07-24,Biasa,Reguler,,6.0,42000.0
+1142,Husni,2026-07-24,Biasa,Reguler,,6.6,46000.0
+1143,Citra,2026-07-24,Biasa,Reguler,Treatment,5.7,50000.0
+1144,Raedy,2026-07-24,Biasa,Reguler,,4.0,28000.0
+1145,Abdul,2026-07-24,Biasa,Reguler,,9.5,66000.0
+1146,Elly,2026-07-24,Biasa,Reguler,,6.5,45000.0
+1147,Eko,2026-07-24,Biasa,Reguler,,14.0,84000.0
+1148,Amar,2026-07-24,Biasa,Reguler,,3.4,24000.0
+1149,Fajar Wisma,2026-07-24,Biasa,Reguler,,4.6,32000.0
+1150,Tri,2026-07-24,Biasa,Reguler,,8.3,58000.0
+1151,Bona,2026-07-24,"Biasa, Satuan",Reguler,,6.7,57000.0
+1152,Mulia,2026-07-24,Biasa,Reguler,,3.0,21000.0
+1153,Selfi,2026-07-25,Biasa,Express,,3.0,30000.0
+1154,Rifhani,2026-07-25,Biasa,Express,,5.6,56000.0
+1155,Wahyu,2026-07-25,Biasa,Reguler,,7.0,49000.0
+1156,Febri,2026-07-25,Satuan,Reguler,,,30000.0
+1157,Isni,2026-07-25,Biasa,Reguler,Setrika,10.6,64000.0
+1158,Mia,2026-07-25,"Biasa, Satuan",Reguler,,4.3,90000.0
+1159,Hanif,2026-07-25,Biasa,Reguler,,3.8,27000.0
+1160,Sasongko,2026-07-25,"Biasa, Satuan",Reguler,,7.0,59000.0
+1161,Vani,2026-07-25,Biasa,Reguler,,8.2,57000.0
+1162,Vika,2026-07-25,Biasa,Reguler,,8.0,56000.0
+1163,Uncle,2026-07-25,Biasa,Reguler,,3.2,22000.0
+1164,Amora,2026-07-25,Biasa,Reguler,,6.1,43000.0
+1165,Taufik,2026-07-25,"Biasa, Satuan",Reguler,,11.0,92000.0
+1166,Feri,2026-07-25,Biasa,Kilat,,3.0,36000.0
+1167,Rere,2026-07-25,Biasa,Reguler,Treatment,8.0,66000.0
+1168,Raedy,2026-07-25,Biasa,Reguler,,5.0,35000.0
+1169,Fadli,2026-07-25,Biasa,Reguler,,8.0,56000.0
+1170,Tania,2026-07-25,Biasa,-,Setrika Kilat,6.0,60000.0
+1171,Tania,2026-07-25,Biasa,-,Setrika,5.3,32000.0
+1172,Dimas,2026-07-26,Biasa,Reguler,,7.3,51000.0
+1173,Eceu,2026-07-26,Biasa,Reguler,,6.8,48000.0
+1174,Sandra,2026-07-26,Satuan,Reguler,,,50000.0
+1175,Tety,2026-07-26,Biasa,Reguler,,6.4,44000.0
+1176,Faiz,2026-07-26,Biasa,Reguler,,6.5,45500.0
+1177,Rifhani,2026-07-26,Satuan,Reguler,,,66000.0
+1178,Ibnu,2026-07-26,Biasa,-,Setrika,9.8,59000.0
+1179,Riza,2026-07-26,Biasa,Reguler,,4.3,30000.0
+1180,Bellia,2026-07-26,Biasa,Reguler,,3.5,24500.0
+1181,Pamuji,2026-07-26,Biasa,-,Setrika,6.2,37500.0
+1182,Arya,2026-07-26,Biasa,Reguler,,3.0,21000.0
+1183,Deni,2026-07-27,"Biasa, Satuan",Reguler,,16.0,122000.0
+1184,Nisa,2026-07-27,Biasa,Reguler,,5.4,38000.0
+1185,Febri,2026-07-27,Biasa,Reguler,,10.0,70000.0
+1186,Sandra,2026-07-27,Biasa,Reguler,,6.4,45000.0
+1187,Dinda,2026-07-27,Biasa,Reguler,,5.5,39000.0
+1188,Ilham,2026-07-27,Biasa,Reguler,,14.0,98000.0
+1189,Martin,2026-07-27,"Biasa, Satuan",Reguler,,8.7,198000.0
+1190,Rizky,2026-07-27,Biasa,Reguler,,3.4,24000.0
+1191,Mila,2026-07-27,"Biasa, Satuan",Reguler,,6.0,70000.0
+1192,Leman,2026-07-27,Biasa,Reguler,,9.6,66000.0
+1193,Harris,2026-07-27,Biasa,Kilat,,3.0,36000.0
+1194,Iis,2026-07-27,Biasa,Reguler,,6.6,46000.0
+1195,Vera,2026-07-27,Biasa,Reguler,,4.0,28000.0
+1196,Amar,2026-07-28,Biasa,Reguler,,4.3,30000.0
+1197,Destri,2026-07-28,Satuan,Reguler,,,20000.0
+1198,Husni,2026-07-28,"Biasa, Satuan",Reguler,,8.1,107000.0
+1199,Melly,2026-07-28,Biasa,Reguler,,3.0,21000.0
+1200,Adam,2026-07-28,Biasa,Reguler,,10.0,70000.0
+1201,Yusuf,2026-07-28,Biasa,Reguler,,8.0,56000.0
+1202,Octo,2026-07-28,Biasa,Reguler,,10.4,83000.0
+1203,Rere,2026-07-28,Biasa,Reguler,,5.0,35000.0
+1204,Irsyad,2026-07-28,Biasa,Reguler,,6.2,36000.0
+1205,Tania,2026-07-28,Biasa,-,Setrika,4.0,24000.0
+1206,Iva Pandu,2026-07-28,Satuan,Reguler,,,110000.0
+1207,Tety,2026-07-28,Biasa,Reguler,,5.7,40000.0
+1208,Destri,2026-07-28,Satuan,Reguler,,,25000.0
+1209,Ingo,2026-07-29,Biasa,Express,,8.0,80000.0
+1210,Ani,2026-07-29,Biasa,Reguler,,6.5,45000.0
+1211,Sasongko,2026-07-29,"Biasa, Satuan",Reguler,,5.0,75000.0
+1212,Tania,2026-07-29,Biasa,-,Setrika,4.0,24000.0
+1213,Dewi,2026-07-29,Satuan,Reguler,,,35000.0
+1214,Denny,2026-07-29,Biasa,Reguler,,11.0,77000.0
+1215,Ghofar,2026-07-29,Satuan,Reguler,,,40000.0
+1216,Hari,2026-07-29,Satuan,Reguler,,,73000.0
+1217,Rohmat,2026-07-29,Biasa,Reguler,,12.0,84000.0
+1218,Bona,2026-07-29,Biasa,-,Setrika,6.5,39000.0
+1219,Ibnu,2026-07-30,Satuan,Reguler,,,30000.0
+1220,Reni,2026-07-30,Biasa,Reguler,,8.0,56000.0
+1221,Vika,2026-07-30,Biasa,Reguler,,9.0,63000.0
+1222,Citra,2026-07-30,Biasa,Reguler,,5.5,38000.0
+1223,Raedy,2026-07-30,Biasa,Reguler,,4.7,33000.0
+1224,Rere,2026-07-30,Biasa,Reguler,Treatment,5.0,45000.0
+1225,Mia,2026-07-30,"Biasa, Satuan",Reguler,,8.0,146000.0
+1226,Adnan,2026-07-30,Satuan,Reguler,,,64000.0
+1227,Bagus,2026-07-30,Biasa,-,Setrika,9.0,54000.0
+1228,Herman,2026-07-30,Biasa,Reguler,,8.6,60000.0
+1229,Desy,2026-07-30,Satuan,Reguler,,,40000.0
+1230,Sandra,2026-07-30,Biasa,Reguler,,3.7,26000.0
+1231,Iis,2026-07-30,Satuan,Reguler,,,39000.0
+1232,Lutfi,2026-07-31,Biasa,Reguler,,3.4,24000.0
+1233,Shafa,2026-07-31,Biasa,Reguler,,6.0,42000.0
+1234,Fajar Wisma,2026-07-31,Biasa,Reguler,,4.6,59000.0
+1235,Tety,2026-07-31,Biasa,Reguler,,3.8,27000.0
+1236,Ewin,2026-07-31,Biasa,Reguler,,4.0,28000.0
+1237,Husni,2026-07-31,"Biasa, Satuan",Reguler,,11.0,91000.0
+1238,Rere,2026-07-31,"Biasa, Satuan",Reguler,,3.0,56000.0
+1239,Dimas,2026-07-31,Biasa,Reguler,,7.5,52000.0
+1240,Budi,2026-07-31,Satuan,Reguler,,,20000.0
+1241,Melly,2026-07-31,"Biasa, Satuan",Reguler,,6.0,57000.0
+1242,Dessy,2026-07-31,Biasa,Reguler,,5.3,37000.0
+1243,Denny,2026-07-31,Biasa,Reguler,,9.7,68000.0
+1244,Yani,2026-07-31,Satuan,Reguler,,,49000.0
+1245,Deni,2026-07-31,"Biasa, Satuan",Reguler,,11.5,100000.0
+1246,Ibnu,2026-07-31,Satuan,Reguler,,,105000.0
+1247,Ibnu,2026-08-01,Satuan,Reguler,,,30000.0
+1248,Peni,2026-08-01,"Biasa, Satuan",Reguler,,11.4,115000.0
+1249,Ana,2026-08-01,Satuan,Reguler,,,115000.0
+1250,Abdul,2026-08-01,Biasa,Reguler,,9.9,69500.0
+1251,Anton,2026-08-01,"Biasa, Satuan",Reguler,,11.0,142000.0
+1252,Jajang,2026-08-02,Satuan,Kilat,,,63500.0
+1253,Nur,2026-08-02,Biasa,Reguler,,7.6,53000.0
+1254,SDN 07,2026-08-02,Biasa,Reguler,,14.0,98000.0
+1255,Rizky,2026-08-02,Biasa,Reguler,,7.7,54000.0
+1256,Citra,2026-08-02,Biasa,Reguler,,6.2,73000.0
+1257,Raedy,2026-08-02,Biasa,Reguler,,4.6,32000.0
+1258,Febri,2026-08-02,"Biasa, Satuan",Reguler,,,73000.0
+1259,Hanif,2026-08-02,Biasa,Reguler,,3.0,21000.0
+1260,Tety,2026-08-02,Biasa,Reguler,,4.4,31000.0
+1261,Putri,2026-08-02,Biasa,Reguler,,5.8,40500.0
+1262,Husni,2026-08-02,"Biasa, Satuan",Reguler,,8.0,80000.0
+1263,Haniva,2026-08-02,Biasa,Reguler,,6.6,46000.0
+1264,Iis,2026-08-02,Biasa,-,Setrika,7.5,37500.0
+1265,Ibnu,2026-08-02,Biasa,-,Setrika,5.4,27000.0
+1266,Budi,2026-08-02,Satuan,Reguler,,,43500.0
+1267,Bona,2026-08-02,Biasa,Reguler,,4.4,31000.0
+1268,Grace,2026-08-02,Biasa,Reguler,,9.1,64000.0
+1269,Destri,2026-08-02,Satuan,Reguler,,,40000.0
+1270,Marsita,2026-08-02,Satuan,Reguler,,,20000.0
+1271,Arsyad,2026-08-02,Biasa,Reguler,,7.5,52500.0
+1272,Iis,2026-08-02,Biasa,Reguler,,6.3,44000.0
+1273,Ana,2026-08-03,Biasa,-,Setrika,4.2,21000.0
+1274,Sigit,2026-08-03,Biasa,Reguler,,3.7,26000.0
+1275,Dimas,2026-08-03,Biasa,Reguler,,7.7,54000.0
+1276,Zakaria,2026-08-03,Biasa,Reguler,,9.5,66500.0
+1277,Ani-Deni,2026-08-03,"Biasa, Satuan",Reguler,,6.0,57000.0
+1278,Tety,2026-08-03,Biasa,Express,,3.5,35000.0
+1279,Iwan,2026-08-03,Biasa,Reguler,,3.0,21000.0
+1280,Vera,2026-08-03,Biasa,Reguler,,5.7,37000.0
+1281,Ades,2026-08-04,Biasa,Reguler,,6.4,44000.0
+1282,Tania,2026-08-04,Biasa,-,Setrika,8.0,40000.0
+1283,Tania,2026-08-04,Biasa,Reguler,,4.2,
+1284,Wahyu,2026-08-04,Biasa,Reguler,,7.0,49000.0
+1285,Ades,2026-08-04,Satuan,Reguler,,,90000.0
+1286,Ades,2026-08-04,"Biasa, Satuan",Reguler,,7.2,90000.0
+1287,Ades,2026-08-04,Satuan,Reguler,,,110000.0
+1288,Gita,2026-08-04,Satuan,Reguler,,,30000.0
+1289,Azhar,2026-08-04,Biasa,Reguler,,8.8,62000.0
+1290,Tety,2026-08-04,"Biasa, Satuan",Reguler,,4.2,48000.0
+1291,Ilham,2026-08-04,Biasa,Reguler,,17.0,119000.0
+1292,Rini Agraria,2026-08-04,Biasa,Reguler,,13.6,130000.0
+1293,Nisa,2026-08-04,Biasa,Reguler,,17.0,159000.0
+1294,Ibnu,2026-08-04,Biasa,-,Setrika,5.7,28500.0
+1295,Nainggolan,2026-08-04,Biasa,-,Setrika,5.3,26500.0
+1296,Sandra,2026-08-04,"Biasa, Satuan",Reguler,,3.5,79000.0
+1297,Putri,2026-08-04,Biasa,-,Setrika Express,7.0,70000.0
+1298,Ana,2026-08-04,Biasa,Reguler,Setrika,5.0,25000.0
+1299,Destri,2026-08-05,Biasa,Reguler,,4.1,29000.0
+1300,Ewin,2026-08-05,Biasa,Reguler,,5.0,35000.0
+1301,Dinda,2026-08-05,Biasa,Reguler,,7.0,49000.0
+1302,Febri,2026-08-05,Biasa,Reguler,,7.0,49000.0
+1303,Haniva,2026-08-05,Biasa,Reguler,,4.4,31000.0
+1304,Husni,2026-08-05,Biasa,Reguler,,6.7,47000.0
+1305,Fajar Agraria,2026-08-05,Biasa,Kilat,,7.9,95000.0
+1306,Iis,2026-08-05,Satuan,Reguler,,,109000.0
+1307,Iis,2026-08-05,"Biasa, Satuan",Reguler,,5.0,95000.0
+1308,Ogto,2026-08-05,"Biasa, Satuan",Reguler,,12.0,154000.0
+1309,Nurija,2026-08-05,Satuan,Reguler,,,35000.0
+1310,Nur,2026-08-05,Biasa,Reguler,,3.9,27000.0
+1311,Arya,2026-08-05,Biasa,Reguler,,3.4,24000.0
+1312,Temy,2026-08-05,"Biasa, Satuan",Reguler,,10.0,114000.0
+1313,Tania,2026-08-05,Biasa,Reguler,Setrika,3.0,51000.0
+1314,Mia,2026-08-05,Biasa,Reguler,,9.4,66000.0
+1315,Mila,2026-08-05,Satuan,Reguler,,,66000.0
+1316,Anton,2026-08-05,Satuan,Reguler,,,132000.0
+1317,Cila,2026-08-05,Satuan,Reguler,,,105000.0
+1318,Lutfi,2026-08-05,Biasa,Reguler,,3.0,21000.0
+1319,Robby,2026-08-06,Biasa,Reguler,,10.8,76000.0
+1320,Yohan,2026-08-06,Biasa,Reguler,,6.7,73000.0
+1321,Arum,2026-08-06,"Biasa, Satuan",Reguler,,11.0,92000.0
+1322,Martin,2026-08-06,Satuan,Reguler,,,125000.0
+1323,Putri,2026-08-06,Biasa,Reguler,,7.8,55000.0
+1324,Ibnu,2026-08-06,Biasa,-,Setrika,6.8,34000.0
+1325,Ana,2026-08-06,Biasa,-,Setrika,6.4,32000.0
+1326,Eko,2026-08-07,Biasa,-,Setrika,8.6,43000.0
+1327,Bagus,2026-08-07,Biasa,-,Setrika,10.5,52500.0
+1328,Herman,2026-08-07,Biasa,Reguler,,8.0,56000.0
+1329,Tania,2026-08-07,Biasa,-,Setrika,6.4,32000.0
+1330,Rini Wisma,2026-08-07,"Biasa, Satuan",Reguler,,6.0,60000.0
+1331,Febri,2026-08-07,Biasa,Reguler,,5.6,40000.0
+1332,Zulfa,2026-08-07,"Biasa, Satuan",Reguler,,10.0,90000.0
+1333,Yusuf,2026-08-07,Biasa,Reguler,,6.0,42000.0
+1334,Tety,2026-08-07,"Biasa, Satuan",Reguler,,4.8,64000.0
+1335,Nisa,2026-08-07,Satuan,Reguler,,,50000.0
+1336,Tety,2026-08-07,Satuan,Reguler,,,40000.0
+1337,Martin,2026-08-07,Biasa,Kilat,,3.0,36000.0
+1338,Ingo,2026-08-07,Biasa,Express,,5.0,50000.0
+1339,Yani,2026-08-07,Satuan,Reguler,,,67000.0
+1340,Anton,2026-08-07,Biasa,-,Setrika,3.0,15000.0
+1341,Irsyad,2026-08-07,Biasa,Reguler,,4.9,34000.0
+1342,Amora,2026-08-08,Biasa,Reguler,,6.3,43000.0
+1343,Rere,2026-08-08,Satuan,Reguler,,,95000.0
+1344,Vani,2026-08-08,Biasa,Reguler,,6.0,42000.0
+1345,Deni,2026-08-08,Biasa,Reguler,,3.0,21000.0
+1346,Nur,2026-08-08,Satuan,Reguler,,,35000.0
+1347,Destri,2026-08-08,Satuan,Reguler,,,12000.0
+1348,Hanif,2026-08-08,Biasa,Reguler,,3.0,21000.0
+1349,Tania,2026-08-08,Biasa,-,Setrika,6.4,32000.0
+1350,Rahmat,2026-08-08,Biasa,Reguler,,9.2,64000.0
+1351,Iis,2026-08-08,Biasa,Reguler,,5.4,36000.0
+1352,Dimas,2026-08-09,Biasa,Reguler,,7.4,52000.0
+1353,Fajar Wisma,2026-08-09,Biasa,Reguler,,5.3,37000.0
+1354,Raedy,2026-08-09,"Biasa, Satuan",Reguler,,8.9,117000.0
+1355,Ibnu,2026-08-09,Biasa,-,Setrika,6.0,30000.0
+1356,Tety,2026-08-09,Biasa,Reguler,,5.2,36000.0
+1357,Ana,2026-08-09,Biasa,-,Setrika,5.6,28000.0
+1358,Husni,2026-08-09,"Biasa, Satuan",Reguler,,8.4,84000.0
+1359,Bona,2026-08-09,Biasa,Reguler,,6.3,44000.0
+1360,Rizky,2026-08-09,Biasa,Reguler,,6.0,42000.0
+1361,Faiz,2026-08-10,Biasa,Reguler,,5.2,37000.0
+1362,Wahyu,2026-08-10,Biasa,Reguler,,5.0,35000.0
+1363,Tri,2026-08-10,Biasa,Reguler,,5.6,40000.0
+1364,Ana,2026-08-10,Biasa,-,Setrika,4.0,20000.0
+1365,Herman,2026-08-10,"Biasa, Satuan",Reguler,,6.0,101000.0
+1366,Ani,2026-08-10,Biasa,Reguler,,3.5,24000.0
+1367,Citra,2026-08-10,Biasa,Reguler,,5.2,37000.0
+1368,Haniva,2026-08-10,Biasa,Reguler,,10.0,70000.0
+1369,Mulia,2026-08-10,Biasa,Reguler,,3.2,22500.0
+1370,Arya,2026-08-10,Biasa,Reguler,,4.8,34000.0
+1371,Temy,2026-08-10,Biasa,Reguler,Setrika,5.7,60000.0
+1372,Anton,2026-08-10,"Biasa, Satuan",Reguler,,5.0,98000.0
+1373,Taufik,2026-08-10,"Biasa, Satuan",Reguler,,10.5,88000.0
+1374,Vira Dolog,2026-08-10,"Biasa, Satuan",Reguler,,5.8,76000.0
+1375,Rini Agraria,2026-08-10,Biasa,Reguler,,8.4,88000.0
+1376,Usman,2026-08-10,Satuan,Reguler,,,20000.0
+1377,Ismi,2026-08-10,Biasa,-,Setrika,9.0,45000.0
+1378,Deni,2026-08-10,Biasa,Reguler,,3.0,21000.0
+1379,Bellia,2026-08-11,Biasa,Reguler,,5.3,37000.0
+1380,Budi,2026-08-11,Satuan,Reguler,,,64000.0
+1381,Riza,2026-08-11,"Biasa, Satuan",Reguler,,4.7,68000.0
+1382,Rifhani,2026-08-11,Biasa,Reguler,,5.3,37000.0
+1383,Pamuji,2026-08-11,Biasa,-,Setrika,6.4,32000.0
+1384,Tety,2026-08-11,Biasa,Reguler,,5.5,39000.0
+1385,Abdul,2026-08-11,Biasa,Reguler,,14.2,99000.0
+1386,Eceu,2026-08-11,Biasa,Reguler,,6.0,42000.0
+1387,Destri,2026-08-11,"Biasa, Satuan",Reguler,,3.6,45000.0
+1388,Yusuf,2026-08-11,"Biasa, Satuan",Reguler,,5.0,65000.0
+1389,Iwan,2026-08-11,Biasa,Reguler,,3.0,21000.0
+1390,Robby,2026-08-11,"Biasa, Satuan",Reguler,,10.0,115000.0
+1391,Arum,2026-08-11,Biasa,Reguler,,8.3,58000.0
+1392,Tania,2026-08-12,Satuan,Reguler,,,94000.0
+1393,Mila,2026-08-12,Biasa,Reguler,,3.0,21000.0
+1394,Husni,2026-08-12,Biasa,Reguler,,6.6,46000.0
+1395,Iis,2026-08-12,Biasa,Reguler,,8.5,60000.0
+1396,Febri,2026-08-12,Biasa,Reguler,,7.0,49000.0
+1397,Martin,2026-08-12,"Biasa, Satuan",Reguler,,8.2,114500.0
+1398,Irsyad,2026-08-13,Biasa,Reguler,,3.4,24000.0
+1399,Ana,2026-08-13,Biasa,-,Setrika,9.0,45000.0
+1400,Nurija,2026-08-13,Biasa,Reguler,,7.9,55000.0
+1401,Yadi,2026-08-13,Biasa,Reguler,,7.4,52000.0
+1402,Sigit,2026-08-13,Biasa,Reguler,,3.0,21000.0
+1403,Haniva,2026-08-13,Biasa,Reguler,,4.0,28000.0
+1404,Rini Agraria,2026-08-13,"Biasa, Satuan",Reguler,,5.4,68000.0
+1405,Anton,2026-08-13,"Biasa, Satuan",Express,,7.0,106000.0
+1406,Muhtar,2026-08-13,Biasa,Reguler,,3.0,21000.0
+1407,Dewi Destri,2026-08-13,Biasa,-,Setrika,3.0,15000.0
+1408,Hanif,2026-08-13,Biasa,Reguler,,3.0,21000.0
+1409,Sandra,2026-08-13,Biasa,Reguler,,5.6,39000.0
+1410,Tania,2026-08-13,Satuan,Reguler,Setrika,,82000.0
+1411,Tety,2026-08-13,Biasa,Reguler,,5.8,40000.0
+1412,Misnan,2026-08-14,Biasa,Reguler,,3.6,25500.0
+1413,Budi Ngerinoh,2026-08-14,Biasa,Reguler,,8.0,40000.0
+1414,Dimas,2026-08-14,Biasa,Reguler,,5.4,38000.0
+1415,Ani,2026-08-14,Biasa,Reguler,,4.0,28000.0
+1416,Zulfa,2026-08-14,Biasa,Reguler,,7.9,55500.0
+1417,Ilham,2026-08-14,Biasa,Reguler,,11.6,81000.0
+1418,Iwan,2026-08-14,Biasa,Reguler,,5.0,35000.0
+1419,Haniva,2026-08-14,Biasa,Reguler,,6.2,82500.0
+1420,Intan,2026-08-14,Satuan,Reguler,,,162000.0
+1421,Mac,2026-08-14,Satuan,Express,,,65000.0
+1422,Emil,2026-08-14,Satuan,Reguler,,,30000.0
+1423,Agung,2026-08-15,Biasa,Reguler,,3.4,24000.0
+1424,Andra,2026-08-15,Biasa,Reguler,,6.3,44000.0
+1425,Herman,2026-08-15,Biasa,Reguler,,8.2,58000.0
+1426,Ingo,2026-08-15,"Biasa, Satuan",Reguler,,7.0,99000.0
+1427,Fajar Agraria,2026-08-15,Biasa,Kilat,,8.0,96000.0
+1428,Adam,2026-08-15,Biasa,Reguler,,8.0,56000.0
+1429,Destri,2026-08-15,Biasa,Reguler,,4.6,32000.0
+1430,Iis,2026-08-15,Biasa,Reguler,,8.3,53000.0
+1431,Nainggolan,2026-08-15,Biasa,-,Setrika,6.6,33000.0
+1432,Haniva,2026-08-15,Biasa,Kilat,,3.0,36000.0
+1433,Febri,2026-08-15,Biasa,Reguler,,7.6,53000.0
+1434,Fajar Wisma,2026-08-15,Biasa,Reguler,,5.7,40000.0
+1435,Mila,2026-08-15,Satuan,Reguler,,,60000.0
+1436,Deni,2026-08-15,Biasa,Reguler,,3.0,21000.0
+1437,Tania,2026-08-15,Biasa,Reguler,Setrika,4.0,44000.0
+1438,Ibnu,2026-08-15,Biasa,-,Setrika,8.9,44500.0
+1439,Franky,2026-08-16,Biasa,Reguler,,3.3,23000.0
+1440,Lukman,2026-08-16,Satuan,Reguler,,,61500.0
+1441,Rini Agraria,2026-08-16,Biasa,Reguler,,8.8,62000.0
+1442,Tety,2026-08-16,Biasa,Reguler,,4.7,33000.0
+1443,Bagus,2026-08-16,Biasa,-,Setrika,9.3,46000.0
+1444,Vani,2026-08-16,Biasa,Reguler,,6.0,42000.0
+1445,Grace,2026-08-16,Biasa,Reguler,,10.8,76000.0
+1446,Sahrul,2026-08-16,Biasa,Reguler,,9.0,63000.0
+1447,Faiz,2026-08-16,Biasa,Reguler,,4.7,33000.0
+1448,Amar,2026-08-16,Biasa,Reguler,,4.4,31000.0
+1449,Temy,2026-08-16,Biasa,Reguler,,10.4,103000.0
+1450,Sandra,2026-08-16,Biasa,Reguler,,4.3,30000.0
+1451,Ewin,2026-08-16,"Biasa, Satuan",Reguler,,5.1,51000.0
+1452,Husni,2026-08-16,"Biasa, Satuan",Reguler,,8.0,80000.0
+1453,Ana,2026-08-16,Biasa,Reguler,,6.0,30000.0
+1454,Abdul,2026-08-16,Biasa,Reguler,,10.6,74000.0
+1455,Bona,2026-08-16,Biasa,Reguler,,5.0,35000.0
+1456,Vira Dolog,2026-08-16,Biasa,Reguler,,5.1,36000.0
+1457,Tety,2026-08-16,Satuan,Reguler,,,25000.0
+1458,Iwan,2026-08-16,Biasa,Reguler,,3.0,21000.0
+1459,Anton,2026-08-17,"Biasa, Satuan",Reguler,,4.0,114000.0
+1460,Wahyu,2026-08-17,Biasa,Reguler,,5.0,35000.0
+1461,Mulia,2026-08-17,Biasa,Reguler,,3.0,21000.0
+1462,Sigit,2026-08-17,Biasa,Reguler,,3.0,21000.0
+1463,Ana,2026-08-17,Satuan,Reguler,,,105000.0
+1464,Ana,2026-08-17,Satuan,Reguler,,,32000.0
+1465,Nur,2026-08-17,Biasa,Reguler,,7.6,53000.0
+1466,Fadli,2026-08-17,Biasa,Reguler,,8.9,62000.0
+1467,Tania,2026-08-17,Biasa,-,Setrika,4.4,22000.0
+1468,Arum,2026-08-17,Biasa,Reguler,,6.6,46000.0
+1469,Tety,2026-08-17,Biasa,Reguler,,3.9,27000.0
+1470,Taufik,2026-08-17,"Biasa, Satuan",Reguler,,10.0,85000.0
+1471,Iis,2026-08-17,Biasa,Reguler,,6.0,42000.0
+1472,Ali + Rah,2026-08-17,"Biasa, Satuan",Reguler,,2.0,20000.0
+1473,Rifhani,2026-08-17,Biasa,Reguler,,5.0,35000.0
+1474,Tri,2026-08-17,Biasa,Reguler,,6.7,46000.0
+1475,Ibnu,2026-08-17,Biasa,-,Setrika,6.4,32000.0
+1476,Toni,2026-08-17,Satuan,Reguler,,,90000.0
+1477,Yusuf,2026-08-18,Biasa,Reguler,,8.9,77000.0
+1478,Ana,2026-08-18,Biasa,-,Setrika,5.0,25000.0
+1479,Dedy,2026-08-18,Biasa,Express,,3.0,30000.0
+1480,Tety,2026-08-18,Biasa,Reguler,,6.3,44000.0
+1481,Vera,2026-08-18,Biasa,Reguler,,8.4,59000.0
+1482,Silvi,2026-08-18,Biasa,-,Setrika,4.5,22500.0
+1483,Peni,2026-08-18,"Biasa, Satuan",Reguler,,7.3,71000.0
+1484,Herman,2026-08-18,Biasa,Reguler,,1.3,72000.0
+1485,Miftah,2026-08-19,Biasa,Reguler,,3.0,20000.0
+1486,Robby,2026-08-19,Biasa,Reguler,,13.1,91000.0
+1487,Rani Agraria,2026-08-19,Biasa,Reguler,,9.0,63000.0
+1488,Martin,2026-08-19,"Biasa, Satuan",Reguler,,8.2,212000.0
+1489,Haniva,2026-08-19,Biasa,Reguler,,10.2,82000.0
+1490,Febri,2026-08-19,Biasa,Reguler,,10.9,85000.0
+1491,Rini Wisma,2026-08-19,Biasa,Reguler,,6.2,43000.0
+1492,Dinda,2026-08-19,Biasa,Reguler,,9.6,67000.0
+1493,Tety,2026-08-19,Satuan,Reguler,,,30000.0
+1494,Husni,2026-08-19,Biasa,Reguler,,5.3,37000.0
+1495,Anton,2026-08-19,"Biasa, Satuan",Reguler,,3.3,79000.0
+1496,Tania,2026-08-19,"Biasa, Satuan",Reguler,,3.0,46000.0
+1497,Riza,2026-08-19,Biasa,Reguler,,5.2,36000.0
+1498,Vega,2026-08-20,Biasa,Reguler,,4.6,32500.0
+1499,Mia,2026-08-20,Satuan,Reguler,,,75000.0
+1500,Deni,2026-08-20,Biasa,Reguler,,3.0,21000.0
+1501,Hanif,2026-08-20,Biasa,Reguler,,3.0,21000.0
+1502,Ana,2026-08-20,Biasa,Reguler,,6.2,31000.0
+1503,Daniel,2026-08-20,Biasa,Reguler,,8.0,56000.0
+1504,Ibnu,2026-08-20,Biasa,-,Setrika,5.2,26000.0
+1505,Ewin,2026-08-20,Biasa,Reguler,,3.0,21000.0
+1506,Jajang,2026-08-21,Biasa,Kilat,,6.1,31000.0
+1507,Dimas,2026-08-21,Biasa,Reguler,,7.3,51000.0
+1508,Raedy,2026-08-21,Biasa,Reguler,,8.8,61000.0
+1509,Zulfa,2026-08-21,Biasa,Reguler,,8.5,60000.0
+1510,Eceu,2026-08-21,Biasa,Reguler,,6.1,43000.0
+1511,Iis,2026-08-21,Biasa,Reguler,,7.6,53000.0
+1512,Dedi,2026-08-21,Biasa,Express,,3.0,30000.0
+1513,Mila,2026-08-21,Biasa,Reguler,,7.4,52000.0
+1514,Dewi / Ali,2026-08-21,Satuan,Reguler,,,35000.0
+1515,Yani / Siti,2026-08-21,Satuan,Reguler,,,50000.0
+1516,Zakaria,2026-08-21,Biasa,Reguler,,11.0,77000.0
+1517,Tety,2026-08-21,Biasa,Reguler,,6.7,47000.0
+1518,Rahmat,2026-08-21,Biasa,Reguler,,10.0,70000.0
+1519,Tania,2026-08-21,Biasa,-,Setrika,4.8,24000.0
+1520,Intan,2026-08-21,Satuan,Reguler,,,135000.0
+1521,Tety,2026-08-21,Satuan,Reguler,,,50000.0
+1522,Andra,2026-08-22,Biasa,Reguler,,5.5,38500.0
+1523,Fajar Wisma,2026-08-22,Biasa,Kilat,,4.2,50000.0
+1524,Sandra,2026-08-22,Biasa,Reguler,,5.0,35000.0
+1525,Citra,2026-08-22,Biasa,Reguler,,7.7,54000.0
+1526,Ades,2026-08-22,Biasa,Reguler,,6.7,47000.0
+1527,Ades,2026-08-22,Satuan,Reguler,,,105000.0
+1528,Herman,2026-08-22,"Biasa, Satuan",Reguler,,10.2,87000.0
+1529,Fadli,2026-08-22,Biasa,Reguler,,6.6,42000.0
+1530,Dedi,2026-08-22,Biasa,Express,,3.0,30000.0
+1531,Anton,2026-08-22,"Biasa, Satuan",Reguler,,3.0,57000.0
+1532,Adnan,2026-08-22,Satuan,Reguler,,,92000.0
+1533,Ana,2026-08-23,Biasa,-,Setrika,5.4,27000.0
+1534,Tania,2026-08-23,Biasa,Reguler,Setrika,3.0,36000.0
+1535,Rizky,2026-08-23,Biasa,Reguler,,6.0,43000.0
+1536,Ata,2026-08-23,Biasa,Reguler,,3.5,25000.0
+1537,Husni,2026-08-23,"Biasa, Satuan",Reguler,,9.0,87000.0
+1538,Rio,2026-08-23,Biasa,Express,Setrika,11.4,78000.0
+1539,Nainggolan,2026-08-23,Biasa,Reguler,Setrika,6.4,45000.0
+1540,Febri,2026-08-23,Biasa,Reguler,,8.5,60000.0
+1541,Fajar Agraria,2026-08-23,Biasa,Kilat,,6.7,80500.0
+1542,Faiz,2026-08-23,Biasa,Reguler,,5.0,35000.0
+1543,Salma,2026-08-23,Satuan,Reguler,,,50000.0
+1544,Tety,2026-08-23,"Biasa, Satuan",Reguler,,3.3,79000.0
+1545,Ibnu,2026-08-23,Biasa,Reguler,Setrika,5.0,67500.0
+1546,Haniva,2026-08-23,Biasa,Reguler,,6.4,45000.0
+1547,Abdul,2026-08-23,Biasa,Reguler,,9.6,67000.0
+1548,Vira Dolog,2026-08-23,"Biasa, Satuan",Reguler,,5.0,50000.0
+1549,Bona,2026-08-23,Biasa,Reguler,,5.6,40000.0
+1550,Octo,2026-08-24,Biasa,Reguler,,16.0,252000.0
+1551,Tri,2026-08-24,Biasa,Reguler,,6.6,46000.0
+1552,Nur,2026-08-24,Biasa,Reguler,,5.9,41000.0
+1553,Wahyu,2026-08-24,Biasa,Reguler,,5.8,37000.0
+1554,Mulia,2026-08-24,Biasa,Reguler,,4.8,34000.0
+1555,Isni,2026-08-24,Biasa,Reguler,,9.9,49500.0
+1556,Vega,2026-08-24,Biasa,Reguler,,3.0,21000.0
+1557,Taufik,2026-08-24,"Biasa, Satuan",Reguler,,12.6,103000.0
+1558,Iis,2026-08-24,Biasa,Reguler,,5.0,35000.0
+1559,Sahrul,2026-08-24,Biasa,Reguler,,7.8,55000.0
+1560,Ani,2026-08-24,"Biasa, Satuan",Reguler,,5.6,54000.0
+1561,Ilham,2026-08-24,"Biasa, Satuan",Reguler,,14.0,128000.0
+1562,Raedy,2026-08-24,Biasa,Reguler,,7.2,50000.0
+1563,Rere,2026-08-24,Satuan,Reguler,,,55000.0
+1564,Rini Agraria,2026-08-24,Biasa,Reguler,,7.3,57000.0
+1565,Nisa,2026-08-24,Biasa,Reguler,,5.3,37000.0
+1566,Ewin,2026-08-24,"Biasa, Satuan",Reguler,,5.2,67000.0
+1567,Vani,2026-08-24,Biasa,Reguler,,5.5,38500.0
+1568,Riza,2026-08-24,Biasa,Reguler,,3.8,26000.0
+1569,Bellia,2026-08-24,Biasa,Reguler,,4.8,34000.0
+1570,Budi,2026-08-24,Satuan,Reguler,,,40000.0
+1571,Rifhani,2026-08-24,Biasa,Reguler,,4.5,31000.0
+1572,Bagus,2026-08-24,Biasa,-,Setrika,8.7,43500.0
+1573,Eko,2026-08-25,Biasa,Reguler,,10.1,55000.0
+1574,Vera,2026-08-25,Biasa,Reguler,,6.2,43000.0
+1575,Sandra,2026-08-25,Biasa,Reguler,,3.7,26000.0
+1576,Tety,2026-08-25,Biasa,Reguler,,5.0,35000.0
+1577,Deni,2026-08-25,Biasa,Reguler,,3.0,21000.0
+1578,Siti,2026-08-25,Satuan,Reguler,,,30000.0
+1579,Hanin,2026-08-25,Biasa,Express,,8.2,82000.0
+1580,Putri,2026-08-25,Biasa,Express,,5.0,50000.0
+1581,Eta,2026-08-25,Biasa,Reguler,Cuci Kering,5.2,26000.0
+1582,Mia,2026-08-25,Satuan,Reguler,,,25000.0
+1583,Marsita,2026-08-25,Satuan,Reguler,,,67000.0
+1584,Sigit,2026-08-25,Biasa,Reguler,,3.0,21000.0
+1585,Tania,2026-08-26,Biasa,Reguler,,8.6,61000.0
+1586,Herman,2026-08-26,Biasa,Reguler,,6.4,45000.0
+1587,Robby,2026-08-26,Biasa,Reguler,,12.0,129000.0
+1588,Rio,2026-08-26,Biasa,Reguler,,3.0,21000.0
+1589,Yusuf,2026-08-26,Satuan,Reguler,,,135000.0
+1590,Dinda,2026-08-26,Biasa,Reguler,,9.6,67000.0
+1591,Taufik,2026-08-26,Satuan,Reguler,,,30000.0
+1592,Mila,2026-08-26,Biasa,Reguler,,5.7,40000.0
+1593,Hanif,2026-08-26,Biasa,Reguler,,3.0,21000.0
+1594,Nur,2026-08-26,Biasa,Reguler,,3.0,21000.0
+1595,Sumarto,2026-08-26,Satuan,Reguler,,,54000.0
+1596,Sari,2026-08-26,Satuan,Reguler,,,50000.0
+1597,Iwan Grab,2026-08-26,Biasa,Reguler,,3.6,25000.0
+1598,Husni,2026-08-26,Biasa,Reguler,,5.3,37000.0
+1599,Ayu / Rini,2026-08-26,Satuan,Reguler,,,20000.0
+1600,Peni,2026-08-27,Biasa,Reguler,,4.6,32000.0
+1601,Febri,2026-08-27,Biasa,Reguler,,10.3,72000.0
+1602,Dimas,2026-08-27,Biasa,Reguler,,6.6,46000.0
+1603,Grace,2026-08-27,"Biasa, Satuan",Reguler,,7.1,65000.0
+1604,Tania,2026-08-27,Biasa,Reguler,,3.7,26000.0
+1605,Tety,2026-08-27,Biasa,Reguler,,5.3,37000.0
+1606,Ana,2026-08-27,Biasa,-,Setrika,10.0,50000.0
+1607,Intan,2026-08-27,Satuan,Reguler,,,35000.0
+1608,Anton,2026-08-27,"Biasa, Satuan",Reguler,,6.0,66000.0
+1609,Ewin,2026-08-27,Biasa,Reguler,,3.0,21000.0
+1610,Rini Wisma,2026-08-27,Biasa,Reguler,,5.8,50000.0
+1611,Herman,2026-08-27,Satuan,Reguler,,,80000.0
+1612,Sari,2026-08-27,Biasa,Express,,3.0,30000.0
+1613,Iis,2026-08-27,Biasa,Reguler,,8.7,61000.0
+1614,Bombom,2026-08-28,Biasa,Express,Cuci Lipat,5.0,35000.0
+1615,Tania,2026-08-28,Biasa,-,Setrika,3.2,16000.0
+1616,Zulfa,2026-08-28,Biasa,Reguler,,10.6,74000.0
+1617,Arum,2026-08-28,"Biasa, Satuan",Reguler,,7.0,79000.0
+1618,Sandra,2026-08-28,Biasa,Reguler,,5.4,38000.0
+1619,Pandu,2026-08-28,Satuan,Reguler,,,49000.0
+1620,Fadli,2026-08-28,Biasa,Reguler,,5.0,35000.0
+1621,Nainggolan,2026-08-28,Biasa,-,Setrika,5.8,29000.0
+1622,Rohmat,2026-08-28,Biasa,Reguler,,9.0,63000.0
+1623,Ricky,2026-08-28,Biasa,Reguler,,3.8,27000.0
+1624,Octo,2026-08-28,Biasa,Kilat,,3.0,36000.0
+1625,Ana,2026-08-29,Biasa,Reguler,,5.6,28000.0
+1626,Franky,2026-08-29,Biasa,Reguler,,4.0,28000.0
+1627,Andra,2026-08-29,Biasa,Reguler,,5.9,41000.0
+1628,Rini Agraria,2026-08-29,Biasa,Reguler,,6.7,47000.0
+1629,Febri,2026-08-29,Satuan,Reguler,,,30000.0
+1630,Fajar Wisma,2026-08-29,Biasa,Kilat,,4.0,48000.0
+1631,Husni,2026-08-29,"Biasa, Satuan",Reguler,,7.5,88000.0
+1632,Deni,2026-08-29,Biasa,Reguler,,3.0,21000.0
+1633,Ibnu,2026-08-29,Biasa,-,Setrika,7.3,36500.0
+1634,Dedi,2026-08-29,Biasa,Express,,3.6,36000.0
+1635,Irsyad,2026-08-29,Biasa,Reguler,,6.5,45500.0
+1636,Tety,2026-08-29,Satuan,Reguler,,,39000.0
+1637,Martin,2026-08-30,"Biasa, Satuan",Reguler,,10.3,191000.0
+1638,Citra,2026-08-30,Biasa,Reguler,,5.6,36000.0
+1639,Febri,2026-08-30,Biasa,Reguler,,6.4,45000.0
+1640,Raedy,2026-08-30,Biasa,Reguler,,4.7,33000.0
+1641,Tety,2026-08-30,Biasa,Reguler,,5.2,36000.0
+1642,Ani,2026-08-30,Biasa,Reguler,,7.2,50000.0
+1643,Ana,2026-08-30,Biasa,-,Setrika,4.8,24000.0
+1644,Ibnu,2026-08-30,Satuan,Reguler,,,30000.0
+1645,Destri,2026-08-30,Biasa,Reguler,,4.0,28000.0
+1646,Herman,2026-08-30,Biasa,Reguler,,6.7,47000.0
+1647,Thoriq,2026-08-30,Biasa,Kilat,,3.0,36000.0
+1648,Bona,2026-08-30,Biasa,Reguler,,9.5,61000.0
+1649,Mulia,2026-08-30,"Biasa, Satuan",Reguler,,3.1,37000.0
+1650,Rifhani,2026-08-30,Biasa,Reguler,,5.3,37000.0
+1651,Abdul,2026-08-30,Biasa,Reguler,,9.0,63000.0
+1652,Vera,2026-08-31,Biasa,Reguler,,5.6,40000.0
+1653,Misnan,2026-08-31,Biasa,Reguler,,4.0,28000.0
+1654,Wahyu,2026-08-31,Biasa,Reguler,,4.3,30000.0
+1655,Yani / Siti,2026-08-31,Satuan,Reguler,,,27000.0
+1656,Faiz,2026-08-31,Biasa,Reguler,,5.7,40000.0
+1657,Octo,2026-08-31,Satuan,Reguler,,,49000.0
+1658,Taufik,2026-08-31,"Biasa, Satuan",Reguler,,12.4,102000.0
+1659,Sahrul,2026-08-31,Biasa,Reguler,,5.3,37000.0
+1660,Tania,2026-08-31,Biasa,Reguler,,5.7,60000.0
+1661,Adam,2026-08-31,Biasa,Reguler,,10.0,70000.0
+1662,Vega,2026-08-31,Biasa,Reguler,,6.6,46000.0
+1663,Arum,2026-08-31,Biasa,Reguler,,9.2,65000.0
+1664,Vani,2026-08-31,Biasa,Reguler,,6.7,48000.0
+1665,Haniva,2026-08-31,Biasa,Reguler,,8.5,59000.0
+1666,Bellia,2026-08-31,Biasa,Reguler,,4.3,30000.0
+1667,Dewi Alex,2026-08-31,Satuan,Reguler,,,60000.0
+1668,Hari,2026-09-01,"Biasa, Satuan",Reguler,,3.7,36000.0
+1669,Tatang,2026-09-01,Biasa,Reguler,,3.0,21000.0
+1670,Irsyad,2026-09-01,Biasa,Reguler,,4.2,29000.0
+1671,Desiri,2026-09-01,Satuan,Reguler,,,22000.0
+1672,Rere,2026-09-01,Biasa,Reguler,Treatment,3.0,31000.0
+1673,Febri,2026-09-01,"Biasa, Satuan",Reguler,,7.0,94000.0
+1674,Toto,2026-09-01,Biasa,Kilat,,3.0,36000.0
+1675,Husni,2026-09-01,"Biasa, Satuan",Reguler,,8.0,84000.0
+1676,Sandra,2026-09-01,Biasa,Reguler,,6.3,44000.0
+1677,Anton,2026-09-01,Satuan,Reguler,,,107000.0
+1678,Peni,2026-09-01,"Biasa, Satuan",Reguler,,7.6,63000.0
+1679,Rini,2026-09-01,Biasa,Reguler,,6.2,43000.0
+1680,Teva,2026-09-01,"Biasa, Satuan",Reguler,,3.0,66000.0
+1681,William,2026-09-01,"Biasa, Satuan",Reguler,,3.8,42000.0
+1682,Rio,2026-09-01,Biasa,-,Setrika,7.1,43000.0
+1683,Fajar Agraria,2026-09-02,"Biasa, Satuan",Reguler,,10.2,132000.0
+1684,Dimas,2026-09-02,Biasa,Reguler,,8.7,61000.0
+1685,Iis,2026-09-02,Biasa,Reguler,,6.4,45000.0
+1686,Rere,2026-09-02,Biasa,Reguler,,3.0,21000.0
+1687,Bagus,2026-09-02,Biasa,-,Setrika,10.8,65000.0
+1688,Isni,2026-09-02,Biasa,Reguler,,8.8,53000.0
+1689,Tania,2026-09-02,Biasa,Reguler,,4.2,25000.0
+1690,Lukman,2026-09-02,Satuan,-,Setrika,,24000.0
+1691,Toto,2026-09-03,Biasa,Kilat,,3.0,36000.0
+1692,Herman,2026-09-03,Biasa,Reguler,Setrika,6.6,71000.0
+1693,Yusuf,2026-09-03,Biasa,Reguler,,7.0,49000.0
+1694,Mia,2026-09-03,"Biasa, Satuan",Reguler,,7.5,60000.0
+1695,Sasongko,2026-09-03,"Biasa, Satuan",Reguler,,7.5,77000.0
+1696,Rini,2026-09-03,"Biasa, Satuan",Reguler,,4.0,68000.0
+1697,Deni,2026-09-03,Biasa,Reguler,,8.6,61000.0
+1698,Leman,2026-09-03,"Biasa, Satuan",Reguler,Treatment,14.0,106000.0
+1699,Yani,2026-09-03,Satuan,Reguler,,,35000.0
+1700,Rere,2026-09-04,Biasa,Reguler,Treatment,6.3,54000.0
+1701,Citra,2026-09-04,Biasa,Reguler,,9.8,68000.0
+1702,Febri,2026-09-04,Biasa,Reguler,Treatment,7.3,61000.0
+1703,Fajar,2026-09-04,Biasa,Reguler,,5.1,35000.0
+1704,Anggarani,2026-09-04,Biasa,Reguler,,4.3,30000.0
+1705,Fadil,2026-09-04,Biasa,Reguler,,11.6,81000.0
+1706,Sri,2026-09-04,"Biasa, Satuan",Reguler,,3.2,142000.0
+1707,Deni,2026-09-04,Biasa,Reguler,,3.0,21000.0
+1708,Tety,2026-09-04,biasa,Reguler,,3.3,23000.0
+1709,Anton,2026-09-04,Biasa,Kilat,,3.0,111000.0
+1710,Marsita,2026-09-04,Satuan,Reguler,,,12000.0
+1711,Husni,2026-09-04,Biasa,Reguler,,11.3,79000.0
+1712,Ilham,2026-09-04,Biasa,Reguler,,14.3,99500.0
+1713,Iwan,2026-09-04,Biasa,Reguler,,3.0,21000.0
+1714,Selfi,2026-09-05,Biasa,Reguler,,4.0,28000.0
+1715,Mulia,2026-09-05,Biasa,Reguler,,3.0,21000.0
+1716,Melly,2026-09-05,Biasa,Reguler,,3.7,26000.0
+1717,Rifhani,2026-09-05,"Biasa, Satuan",Reguler,,5.0,50000.0
+1718,Fajar Agraria,2026-09-05,Satuan,Reguler,,,99000.0
+1719,Abdul,2026-09-05,Satuan,Reguler,,,44000.0
+1720,Vani,2026-09-05,Biasa,Reguler,,7.0,49000.0
+1721,Ewin,2026-09-05,Biasa,Kilat,,5.0,60000.0
+1722,Taufik,2026-09-05,Biasa,Reguler,,10.6,74000.0
+1723,Arin,2026-09-05,Biasa,Reguler,,3.0,21000.0
+1724,Mia,2026-09-05,Biasa,Reguler,,3.0,21000.0
+1725,Sandra,2026-09-05,Biasa,Reguler,,6.0,42000.0
+1726,Faiz,2026-09-05,Biasa,Reguler,,6.7,47000.0
+1727,Sahrul,2026-09-05,Biasa,Reguler,,6.0,42000.0
+1728,Uncle,2026-09-05,Biasa,Reguler,,3.0,21000.0
+1729,Deni,2026-09-05,Biasa,Reguler,,9.6,67000.0
+1730,Syifa,2026-09-05,Biasa,Kilat,,6.5,65000.0
+1731,Wahyu,2026-09-05,Biasa,Express,,3.0,30000.0
+1732,Herman,2026-09-05,Biasa,Reguler,,7.0,42000.0
+1733,Onet,2026-09-05,Satuan,Reguler,,,112500.0
+1734,Tania,2026-09-06,Biasa,Reguler,,4.0,24000.0
+1735,Tania,2026-09-06,Biasa,Kilat,,6.5,52000.0
+1736,Hanif,2026-09-06,Biasa,Reguler,,4.3,30000.0
+1737,Irsyad,2026-09-06,"Biasa, Satuan",Reguler,,3.0,41000.0
+1738,Tety,2026-09-06,Biasa,Reguler,,4.9,34000.0
+1739,Sasongko,2026-09-06,"Biasa, Satuan",Reguler,,4.5,60000.0
+1740,Rere,2026-09-06,"Biasa, Satuan",Reguler,,5.0,52000.0
+1741,Martin,2026-09-06,Satuan,Reguler,,,191000.0
+1742,Andra,2026-09-06,Biasa,Reguler,,7.0,49000.0
+1743,Ibnu,2026-09-06,Biasa,Reguler,,13.3,80000.0
+1744,Dedy,2026-09-06,Biasa,Reguler,,4.3,30000.0
+1745,Anton,2026-09-06,"Biasa, Satuan",Reguler,,3.0,165000.0
+1746,Hari,2026-09-06,Biasa,Reguler,,9.0,63000.0
+1747,Mila,2026-09-06,Satuan,Reguler,,,46000.0
+1748,Lintang,2026-09-07,"Biasa, Satuan",Reguler,,3.5,54000.0
+1749,Tatang,2026-09-07,Biasa,Reguler,,3.0,21000.0
+1750,Riza,2026-09-07,Biasa,Reguler,,5.0,35000.0
+1751,Bellia,2026-09-07,"Biasa, Satuan",Reguler,,3.0,57000.0
+1752,Tri,2026-09-07,Biasa,Reguler,,9.0,63000.0
+1753,Husni,2026-09-07,Biasa,Reguler,,6.4,45000.0
+1754,Dinda,2026-09-07,Biasa,Reguler,,5.6,39000.0
+1755,Raedy,2026-09-07,"Biasa, Satuan",Reguler,,9.0,88000.0
+1756,Iis,2026-09-07,Biasa,Reguler,,5.7,40000.0
+1757,Anasera,2026-09-07,Biasa,Reguler,,4.6,32000.0
+1758,Dewi,2026-09-07,Satuan,Reguler,,,60000.0
+1759,Deni,2026-09-07,Biasa,Reguler,,8.0,56000.0
+1760,Bagus,2026-09-08,"Biasa, Satuan",Reguler,,7.0,56000.0
+1761,Revan,2026-09-08,Biasa,Reguler,,6.3,44000.0
+1762,Yusuf,2026-09-08,"Biasa, Satuan",Reguler,,5.8,61000.0
+1763,Dimas,2026-09-08,Biasa,Reguler,,7.5,52000.0
+1764,Eceu,2026-09-08,Biasa,Reguler,,5.0,35000.0
+1765,Sasongko,2026-09-08,Satuan,Reguler,,,25000.0
+1766,Wisma Sani,2026-09-08,Satuan,Reguler,,,0.0
+1767,Rere,2026-09-08,Biasa,Reguler,Treatment,7.2,61000.0
+1768,Sandra,2026-09-08,Satuan,Reguler,,,45000.0
+1769,Bona,2026-09-08,Biasa,-,Setrika,8.4,50000.0
+1770,Uncle,2026-09-08,Biasa,Reguler,,3.2,22000.0
+1771,Dewi,2026-09-09,Satuan,Reguler,,,30000.0
+1772,Budi,2026-09-09,Satuan,Reguler,,,43000.0
+1773,Sasongko,2026-09-09,Biasa,Reguler,Treatment,5.0,45000.0
+1774,Kautsar,2026-09-09,Biasa,Reguler,,11.5,80000.0
+1775,Rio,2026-09-09,Biasa,Reguler,Setrika,7.0,45000.0
+1776,Rere,2026-09-09,"Biasa, Satuan",Reguler,,3.0,46000.0
+1777,Tety,2026-09-09,Satuan,Reguler,,,15000.0
+1778,Muhtar,2026-09-09,Biasa,Reguler,,4.0,28000.0
+1779,Rohmat,2026-09-09,Biasa,Reguler,,12.0,84000.0
+1780,Deni,2026-09-09,"Biasa, Satuan",Reguler,,13.5,109500.0
+1781,Octo,2026-09-09,Biasa,Reguler,,12.0,84000.0
+1782,Iin,2026-09-09,Satuan,Reguler,,,15000.0
+1783,Rokiyah,2026-09-09,Satuan,Reguler,,,28000.0
+1784,Toto,2026-09-10,Biasa,Kilat,,3.0,36000.0
+1785,Herman,2026-09-10,"Biasa, Satuan",Reguler,,6.3,74000.0
+1786,Rizky,2026-09-10,Biasa,Reguler,,8.2,57000.0
+1787,Fajar Agraria,2026-09-10,Satuan,Kilat,,,66000.0
+1788,Rati,2026-09-10,Satuan,Reguler,,,113000.0
+1789,Deni,2026-09-10,Satuan,Reguler,,,91000.0
+1790,Mia,2026-09-10,"Biasa, Satuan",Reguler,,9.0,93000.0
+1791,Tety,2026-09-10,Biasa,Reguler,,3.2,22000.0
+1792,Rere,2026-09-10,Biasa,Reguler,,3.0,21000.0
+1793,Sanora,2026-09-10,Biasa,Reguler,,7.0,49000.0
+1794,Citra,2026-09-10,Biasa,Reguler,Treatment,6.8,67000.0
+1795,Isowan,2026-09-10,Satuan,Reguler,,,110000.0
+1796,Yani,2026-09-10,Satuan,Reguler,,,14000.0
+1797,Cila,2026-09-10,Satuan,Reguler,,,76000.0
+1798,Tania,2026-09-10,Biasa,-,Setrika,4.2,25000.0
+1799,Selfi,2026-09-11,Biasa,Reguler,,3.0,21000.0
+1800,Wahyu,2026-09-11,Biasa,Reguler,,12.0,84000.0
+1801,William,2026-09-11,Biasa,Reguler,,5.0,35000.0
+1802,Sahrul,2026-09-11,Biasa,Reguler,,5.2,36000.0
+1803,Anggarani,2026-09-11,Biasa,Reguler,,5.0,35000.0
+1804,Ewin,2026-09-11,Biasa,Reguler,,5.4,38000.0
+1805,Rere,2026-09-11,Biasa,Reguler,,3.0,21000.0
+1806,Febri,2026-09-11,Biasa,Reguler,,7.7,54000.0
+1807,Anton,2026-09-11,"Biasa, Satuan",Reguler,,3.0,115000.0
+1808,Ingo,2026-09-11,"Biasa, Satuan",Express,,9.5,105500.0
+1809,Sasongko,2026-09-11,Biasa,Reguler,,5.0,45000.0
+1810,Tety,2026-09-11,Satuan,Reguler,,,20000.0
+1811,Husni,2026-09-11,"Biasa, Satuan",Reguler,,10.0,98000.0
+1812,Pamuji,2026-09-11,Biasa,-,Setrika,6.2,37000.0
+1813,Ali,2026-09-12,Biasa,Reguler,,3.2,22000.0
+1814,Tatang,2026-09-12,Biasa,Reguler,,3.0,21000.0
+1815,Amar,2026-09-12,Biasa,Reguler,,4.2,30000.0
+1816,Iis,2026-09-12,Biasa,Reguler,,6.0,42000.0
+1817,Hari,2026-09-12,"Biasa, Satuan",Reguler,,10.8,91000.0
+1818,Peni,2026-09-12,"Biasa, Satuan",Reguler,,4.2,75000.0
+1819,Anora,2026-09-12,Biasa,Reguler,,6.5,45000.0
+1820,Mia,2026-09-12,Biasa,Reguler,,3.3,23000.0
+1821,Faiz,2026-09-12,Biasa,Reguler,,7.0,49000.0
+1822,Fadli,2026-09-12,Biasa,Reguler,,7.2,50000.0
+1823,Vani,2026-09-12,Biasa,Reguler,,7.0,49000.0
+1824,Fajar Wisma,2026-09-12,Biasa,Express,,6.0,60000.0
+1825,Abdul,2026-09-12,Biasa,Reguler,,3.6,25000.0
+1826,Mulia,2026-09-12,Biasa,Reguler,,3.0,21000.0
+1827,Adam,2026-09-12,"Biasa, Satuan",Reguler,,9.0,78000.0
+1828,Taufik,2026-09-12,"Biasa, Satuan",Reguler,,11.2,88000.0
+1829,Isni,2026-09-12,Biasa,-,Setrika,9.0,54000.0
+1830,Rifhani,2026-09-12,Biasa,Reguler,,4.3,30000.0
+1831,Naomi,2026-09-12,Biasa,Reguler,,6.0,42000.0
+1832,Hanif,2026-09-12,Biasa,Reguler,,3.6,25000.0
+1833,Tety,2026-09-12,Biasa,Kilat,,3.0,36000.0
+1834,Tety,2026-09-13,Biasa,Reguler,,4.5,31500.0
+1835,Eko,2026-09-13,Biasa,-,Setrika,13.0,78000.0
+1836,Ibnu,2026-09-13,Satuan,Reguler,,,105000.0
+1837,Tety,2026-09-13,Satuan,Reguler,,,20000.0
+1838,Nisa,2026-09-13,Biasa,Reguler,,5.3,37000.0
+1839,Martin,2026-09-13,Biasa,Reguler,,8.4,131000.0
+1840,Denny,2026-09-13,"Biasa, Satuan",Reguler,,18.0,205000.0
+1841,Ibnu,2026-09-13,Biasa,-,Setrika,11.7,70000.0
+1842,Belia,2026-09-13,Biasa,Reguler,,4.4,31000.0
+1843,Riza,2026-09-13,Biasa,Reguler,,4.4,31000.0
+1844,Tania,2026-09-13,Biasa,-,Setrika Express,5.4,43000.0
+1845,Tania,2026-09-13,Biasa,-,Setrika,8.0,48000.0
+1846,Vera,2026-09-14,Biasa,Reguler,,11.3,79000.0
+1847,Herman,2026-09-14,"Biasa, Satuan",Reguler,,8.0,86000.0
+1848,Nur,2026-09-14,Satuan,Reguler,,,15000.0
+1849,Lukman,2026-09-14,Biasa,-,Setrika,7.0,52000.0
+1850,Lukman,2026-09-14,Biasa,Reguler,,4.5,31500.0
+1851,Rizky,2026-09-14,"Biasa, Satuan",Reguler,,4.4,41000.0
+1852,Sasongko,2026-09-14,Biasa,Reguler,Treatment,3.0,31000.0
+1853,Dimas,2026-09-14,Biasa,Reguler,,9.3,65000.0
+1854,Yusuf,2026-09-14,Biasa,Reguler,,7.7,54000.0
+1855,Hasui,2026-09-14,Biasa,Reguler,,8.7,61000.0
+1856,Raedy,2026-09-14,Biasa,Reguler,,6.0,42000.0
+1857,Sandra,2026-09-14,Biasa,Reguler,,7.1,50000.0
+1858,Dinda,2026-09-14,Biasa,Reguler,,5.3,37000.0
+1859,Rere,2026-09-14,Biasa,Reguler,,5.7,40000.0
+1860,Ilham,2026-09-14,Biasa,Reguler,,15.4,108000.0
+1861,Budi,2026-09-14,Satuan,Reguler,,,65000.0
+1862,Yani,2026-09-14,Satuan,Reguler,,,14000.0
+1863,Uncle,2026-09-14,Biasa,Reguler,,3.8,27000.0
+1864,Amar,2026-09-15,Biasa,Reguler,,3.7,26000.0
+1865,Mila,2026-09-15,"Biasa, Satuan",Reguler,,5.0,49000.0
+1866,Bagus,2026-09-15,Biasa,-,Setrika,11.7,70000.0
+1867,Rere,2026-09-15,"Biasa, Satuan",Reguler,Treatment,8.7,81000.0
+1868,Febri,2026-09-15,Biasa,Reguler,,6.7,47000.0
+1869,Ata,2026-09-15,Biasa,Reguler,,5.0,35000.0
+1870,Iis,2026-09-15,Biasa,Reguler,,6.0,42000.0
+1871,Dessy,2026-09-15,Biasa,Reguler,,3.6,25000.0
+1872,Nesty,2026-09-15,Satuan,Reguler,,,60000.0
+1873,Ika,2026-09-15,Satuan,Reguler,,,80000.0
+1874,Leman,2026-09-15,Biasa,Reguler,,10.2,71000.0
+1875,Ades,2026-09-15,Biasa,Reguler,,8.2,57000.0
+1876,Ades,2026-09-15,Satuan,Reguler,,,65000.0
+1877,Ades,2026-09-15,Satuan,Reguler,,,80000.0
+1878,Bona,2026-09-15,Biasa,Reguler,,7.2,43000.0
+1879,Cila,2026-09-15,Satuan,Reguler,,,28000.0
+1880,Peni,2026-09-16,Biasa,-,Setrika,3.0,18000.0
+1881,Deni,2026-09-16,"Biasa, Satuan",Reguler,,3.0,45000.0
+1882,Tri,2026-09-16,Biasa,Reguler,,10.0,70000.0
+1883,Iwan Grab,2026-09-16,Biasa,Reguler,Treatment,3.3,33000.0
+1884,Melly,2026-09-16,Biasa,Express,,3.0,30000.0
+1885,Iin,2026-09-16,"Biasa, Satuan",Reguler,Setrika,7.0,92000.0
+1886,Anton,2026-09-16,"Biasa, Satuan",Reguler,,5.0,91000.0
+1887,Eko,2026-09-16,Satuan,Reguler,,,60000.0
+1888,Denny,2026-09-16,Biasa,Reguler,,10.2,71000.0
+1889,Mia,2026-09-17,Biasa,Reguler,,8.0,56000.0
+1890,Sasongko,2026-09-17,"Biasa, Satuan",Reguler,,5.0,60000.0
+1891,Sandra,2026-09-17,Biasa,Reguler,,6.4,45000.0
+1892,Rere,2026-09-17,Biasa,Reguler,Treatment,7.2,60000.0
+1893,Eceu,2026-09-17,Biasa,Reguler,,7.2,50000.0
+1894,Rioteo,2026-09-17,Biasa,Express,,3.0,31000.0
+1895,Franky,2026-09-17,Biasa,Reguler,,6.2,43000.0
+1896,Husni,2026-09-17,"Biasa, Satuan",Reguler,,9.4,94000.0
+1897,Anasera,2026-09-17,Satuan,Reguler,,,48000.0
+1898,Marsita,2026-09-18,Satuan,Reguler,,,12000.0
+1899,Tania,2026-09-18,Biasa,-,Setrika,3.0,18000.0
+1900,Fajar Agraria,2026-09-18,"Biasa, Satuan",Reguler,,8.0,106000.0
+1901,Mila,2026-09-18,"Biasa, Satuan",Reguler,,3.0,90000.0
+1902,Herman,2026-09-18,Biasa,Reguler,,4.5,31500.0
+1903,Citra,2026-09-18,Satuan,Reguler,,,100000.0
+1904,Febri,2026-09-18,Satuan,Reguler,Treatment,,55000.0
+1905,Fajar Wisma,2026-09-18,Biasa,Reguler,,6.6,46000.0
+1906,Rere,2026-09-18,Satuan,Reguler,,,68000.0
+1907,Hanif,2026-09-18,Satuan,Kilat,,,110000.0
+1908,Anggarani,2026-09-18,Biasa,Reguler,,5.2,36000.0
+1909,Hamud,2026-09-18,Satuan,Reguler,,,45000.0
+1910,Anton,2026-09-18,"Biasa, Satuan",Reguler,,3.0,119000.0
+1911,Denny,2026-09-18,Biasa,Reguler,,17.0,149000.0
+1912,SDN 07,2026-09-18,"Biasa, Satuan",Reguler,,8.9,127000.0
+1913,Bona,2026-09-18,"Biasa, Satuan",Reguler,,5.5,74000.0
+1914,Muhtar,2026-09-19,Biasa,Reguler,,5.0,35000.0
+1915,Irsyad,2026-09-19,Biasa,Reguler,,5.6,39000.0
+1916,Melly,2026-09-19,"Biasa, Satuan",Reguler,,3.0,56000.0
+1917,Yusuf,2026-09-19,Biasa,Reguler,,9.9,69000.0
+1918,Taufik,2026-09-19,"Biasa, Satuan",Reguler,,9.0,78000.0
+1919,Iis,2026-09-19,Biasa,Reguler,,4.8,34000.0
+1920,Dewi,2026-09-19,Satuan,Reguler,,,65000.0
+1921,Ines,2026-09-19,Biasa,Reguler,,3.0,21000.0
+1922,Vani,2026-09-19,Biasa,Reguler,,8.4,59000.0
+1923,Abdul,2026-09-19,Biasa,Reguler,,5.2,36000.0
+1924,Shahrul,2026-09-19,"Biasa, Satuan",Reguler,,5.9,51000.0
+1925,Mulia,2026-09-19,Biasa,Reguler,,3.0,21000.0
+1926,Franky,2026-09-19,Satuan,Reguler,,,40000.0
+1927,Cila,2026-09-19,Satuan,Reguler,,,28000.0
+1928,Tania,2026-09-19,Biasa,-,Setrika Express,5.0,40000.0
+1929,Wahyu,2026-09-20,Biasa,Express,,4.0,48000.0
+1930,Rere,2026-09-20,Biasa,Kilat,,7.3,98000.0
+1931,Hari,2026-09-20,"Biasa, Satuan",Reguler,,12.0,94000.0
+1932,Martin,2026-09-20,"Biasa, Satuan",Reguler,,8.0,176000.0
+1933,Mia,2026-09-20,"Biasa, Satuan",Reguler,,6.4,65000.0
+1934,Sasongko,2026-09-20,Biasa,Reguler,Treatment,5.2,46000.0
+1935,Amar,2026-09-20,Biasa,Reguler,,5.4,38000.0
+1936,Faiz,2026-09-20,Biasa,Reguler,,6.6,46000.0
+1937,Talita,2026-09-20,Biasa,Reguler,,3.4,24000.0
+1938,Andra,2026-09-20,Biasa,Reguler,,6.6,46000.0
+1939,Ibnu,2026-09-20,Biasa,-,Setrika,10.8,65000.0
+1940,Vera,2026-09-20,Biasa,Reguler,,5.9,41500.0
+1941,Bellia,2026-09-20,Biasa,Reguler,,4.0,28000.0
+1942,Riza,2026-09-20,"Biasa, Satuan",Reguler,,4.0,43000.0
+1943,Eko,2026-09-21,Biasa,Reguler,,3.0,21000.0
+1944,William,2026-09-21,Biasa,Reguler,,3.2,22000.0
+1945,Tety,2026-09-21,Biasa,Reguler,,5.5,38500.0
+1946,Nisa,2026-09-21,Biasa,Reguler,,8.5,59000.0
+1947,Rani Agraria,2026-09-21,Biasa,Reguler,,7.4,52000.0
+1948,Sasongko,2026-09-21,Biasa,Reguler,Treatment,4.0,38000.0
+1949,Dimas,2026-09-21,Satuan,Reguler,,,60000.0
+1950,Husni,2026-09-21,"Biasa, Satuan",Reguler,,12.0,134000.0
+1951,Rere,2026-09-21,Biasa,Reguler,,8.4,59000.0
+1952,Raedy,2026-09-21,Biasa,Reguler,,7.0,49000.0
+1953,Dinda,2026-09-21,Biasa,Reguler,,7.0,49000.0
+1954,Iin,2026-09-21,Satuan,Reguler,,,71000.0
+1955,Bagus,2026-09-21,Biasa,-,Setrika,11.0,66000.0
+1956,Denny,2026-09-21,Biasa,Reguler,,8.6,60000.0
+1957,Rini Wisma,2026-09-21,"Biasa, Satuan",Reguler,,6.0,57000.0
+1958,Ridito,2026-09-21,Biasa,Reguler,,3.0,21000.0
+1959,Tania,2026-09-22,Biasa,-,Setrika,7.0,42000.0
+1960,Mia,2026-09-22,Biasa,Reguler,,5.6,39000.0
+1961,Toto,2026-09-22,Biasa,Kilat,,3.0,36000.0
+1962,Denny,2026-09-22,"Biasa, Satuan",Reguler,,8.9,92000.0
+1963,Vika,2026-09-22,Biasa,Express,,6.2,68000.0
+1964,Deny,2026-09-22,Biasa,Reguler,,3.0,21000.0
+1965,Rohmat,2026-09-22,Biasa,Reguler,,11.5,81000.0
+1966,Rere,2026-09-22,Biasa,Reguler,,5.8,40000.0
+1967,Uncle,2026-09-22,Biasa,Reguler,,5.0,35000.0
+1968,Hanif,2026-09-22,Biasa,Express,,3.2,32000.0
+1969,Eko,2026-09-22,Biasa,-,Setrika,14.4,86000.0
+1970,Anton,2026-09-22,"Biasa, Satuan",Reguler,,3.0,63000.0
+1971,Muhtar,2026-09-23,Biasa,Reguler,,5.8,40500.0
+1972,Arin,2026-09-23,Biasa,Reguler,Treatment,4.3,40000.0
+1973,Sandra,2026-09-23,Biasa,Reguler,,6.6,46000.0
+1974,Rere,2026-09-23,"Biasa, Satuan",Reguler,,4.4,76000.0
+1975,Ibnu,2026-09-23,Biasa,-,Setrika,5.3,32000.0
+1976,Bude,2026-09-23,,,,,
+1977,Herman,2026-09-24,Biasa,Reguler,,9.3,65000.0
+1978,Husni,2026-09-24,"Biasa, Satuan",Reguler,,8.3,86000.0
+1979,Rere,2026-09-24,Biasa,Reguler,Treatment,8.3,68000.0
+1980,Febri,2026-09-24,Biasa,Reguler,Treatment,9.5,76000.0
+1981,Denny,2026-09-24,Biasa,Reguler,,10.8,72000.0
+1982,Ewin,2026-09-24,Biasa,Reguler,,3.0,21000.0
+1983,Octo,2026-09-24,"Biasa, Satuan",Reguler,,11.4,110000.0
+1984,Tania,2026-09-24,Biasa,-,Setrika,6.5,39000.0
+1985,Anton,2026-09-24,"Biasa, Satuan",Reguler,,3.0,69000.0
+1986,Bona,2026-09-24,Biasa,-,Setrika,8.5,51000.0
+1987,Fajar Agraria,2026-09-25,Biasa,Kilat,,5.0,60000.0
+1988,Rizky,2026-09-25,Biasa,Reguler,,8.5,59500.0
+1989,Iwan Grab,2026-09-25,Biasa,Reguler,,3.0,21000.0
+1990,Sasongko,2026-09-25,Biasa,Reguler,,3.0,21000.0
+1991,Dimas,2026-09-25,Biasa,Reguler,,4.8,34000.0
+1992,Anggarani,2026-09-25,Biasa,Reguler,,5.0,35000.0
+1993,Citra,2026-09-25,Biasa,Reguler,Treatment,9.0,73000.0
+1994,Ilham,2026-09-25,Biasa,Reguler,,19.5,136500.0
+1995,Yusuf,2026-09-25,Biasa,Reguler,,8.0,56000.0
+1996,Amar,2026-09-25,Biasa,Reguler,,4.4,31000.0
+1997,Dewi,2026-09-25,Satuan,Reguler,,,35000.0
+1998,SDN 07,2026-09-25,Biasa,Reguler,,14.0,98000.0
+1999,Mulia,2026-09-26,Biasa,Reguler,,3.0,21000.0
+2000,Naomi,2026-09-26,Biasa,Reguler,,3.0,21000.0
+2001,Selfi,2026-09-26,Biasa,Reguler,,4.0,28000.0
+2002,Rere,2026-09-26,Biasa,Reguler,Treatment,4.3,40000.0
+2003,Sasongko,2026-09-26,"Biasa, Satuan",Reguler,,3.0,46000.0
+2004,Iis,2026-09-26,Biasa,Reguler,,6.2,43000.0
+2005,Peni,2026-09-26,"Biasa, Satuan",Reguler,,6.0,77000.0
+2006,Deni,2026-09-26,"Biasa, Satuan",Reguler,,6.2,63000.0
+2007,Taufik,2026-09-26,Biasa,Reguler,,9.7,68000.0
+2008,Iin,2026-09-26,Satuan,Reguler,,,85000.0
+2009,Hari,2026-09-26,Biasa,Reguler,,12.6,88000.0
+2010,Rioteo,2026-09-26,Satuan,Kilat,,,36000.0
+2011,Ingo,2026-09-26,Satuan,Express,,,150000.0
+2012,Vira Dolog,2026-09-26,"Biasa, Satuan",Reguler,,5.0,60000.0
+2013,Fajar Wisma,2026-09-26,Biasa,Express,,5.4,54000.0
+2014,Rere,2026-09-26,Biasa,Reguler,,4.7,33000.0
+2015,Martin,2026-09-26,"Biasa, Satuan",Reguler,,11.0,133000.0
+2016,Mia,2026-09-27,"Biasa, Satuan",Reguler,,6.0,57000.0
+2017,Wahyu,2026-09-27,Biasa,Kilat,,7.6,68000.0
+2018,Pamuji,2026-09-27,Biasa,-,Setrika,7.0,42000.0
+2019,Tania,2026-09-27,Biasa,-,Setrika Express,4.3,34000.0
+2020,William,2026-09-27,Biasa,Reguler,,3.3,26000.0
+2021,Denny,2026-09-27,"Biasa, Satuan",Reguler,,6.0,66000.0
+2022,Cila,2026-09-27,Satuan,Reguler,,,28000.0
+2023,Herman,2026-09-27,Biasa,Reguler,,6.0,42000.0
+2024,Rere,2026-09-27,Satuan,Reguler,,,25000.0
+2025,Rifhani,2026-09-27,Biasa,Reguler,,8.0,56000.0
+2026,Vani,2026-09-27,Biasa,Reguler,,6.0,42000.0
+2027,Tety,2026-09-27,Biasa,Reguler,,6.2,43000.0
+2028,Ibnu,2026-09-27,Biasa,-,Setrika,7.0,42000.0
+2029,Talita,2026-09-27,Biasa,Reguler,,3.0,21000.0
+2030,Faiz,2026-09-27,Biasa,Reguler,,6.0,42000.0
+2031,Tania,2026-09-27,Biasa,-,Setrika,4.4,26000.0
+2032,Riza,2026-09-28,Biasa,Reguler,,4.9,34000.0
+2033,Bellia,2026-09-28,Biasa,Reguler,,3.7,26000.0
+2034,Anton,2026-09-28,"Biasa, Satuan",Reguler,,3.0,196000.0
+2035,Nur,2026-09-28,Biasa,Reguler,,3.0,21000.0
+2036,Husni,2026-09-28,Biasa,Reguler,,12.4,87000.0
+2037,Dinda,2026-09-28,Biasa,Reguler,Treatment,7.0,52000.0
+2038,Rere,2026-09-28,"Biasa, Satuan",Reguler,,3.0,61000.0
+2039,Abdul,2026-09-28,Biasa,Reguler,,6.0,42000.0
+2040,Raedy,2026-09-28,Biasa,Reguler,Treatment,8.6,70000.0
+2041,Ata,2026-09-28,Biasa,Reguler,,6.0,42000.0
+2042,Eceu,2026-09-28,Biasa,Reguler,,6.0,42000.0
+2043,Nisa,2026-09-28,Biasa,Reguler,,6.6,46000.0
+2044,Tri,2026-09-28,Biasa,Reguler,,9.0,63000.0
+2045,Dessy,2026-09-28,Biasa,Reguler,,3.8,27000.0
+2046,Rio,2026-09-28,"Biasa, Satuan",Reguler,Setrika,17.0,123000.0
+2047,Leman,2026-09-28,Biasa,Reguler,,9.3,65000.0
+2048,Tety,2026-09-28,Biasa,Reguler,,3.5,25000.0
+2049,Bona,2026-09-28,Biasa,Reguler,,8.0,56000.0
+2050,Tania,2026-09-28,Biasa,-,Setrika,5.3,32000.0
+2051,Mila,2026-09-28,"Biasa, Satuan",Reguler,,5.0,49000.0
+2052,Aldin,2026-09-28,Satuan,Reguler,,,0.0
+2053,Andra,2026-09-29,Biasa,Reguler,,5.2,36000.0
+2054,Denny,2026-09-29,Biasa,Reguler,,11.0,77000.0
+2055,Yani,2026-09-29,Satuan,Reguler,,,14000.0
+2056,Rini Agraria,2026-09-29,Satuan,Reguler,,,60000.0
+2057,Martin,2026-09-29,Biasa,Reguler,,5.4,32000.0
+2058,Febri,2026-09-29,Biasa,Reguler,,9.5,76000.0
+2059,Ridho,2026-09-29,Biasa,Kilat,,3.0,36000.0
+2060,Uncle,2026-09-29,Biasa,Reguler,,4.3,76000.0
+2061,Franky,2026-09-29,Biasa,Reguler,,5.4,38000.0
+2062,Dimas,2026-09-29,Biasa,Reguler,,7.7,54000.0
+2063,Budi,2026-09-29,Satuan,Reguler,,,35000.0
+2064,Ines,2026-09-29,Biasa,Reguler,,3.0,21000.0
+2065,Sasongko,2026-09-29,Biasa,Reguler,,4.7,43000.0
+2066,Ibnu,2026-09-29,Satuan,Reguler,,,30000.0
+2067,,2026-09-29,,,,,
+2068,Anton,2026-09-29,Satuan,Reguler,,,70000.0
+2069,Rere,2026-09-29,Biasa,Reguler,,9.0,35000.0
+2070,Bagus,2026-09-29,Biasa,Reguler,,11.5,69000.0
+2071,Rohmat,2026-09-29,Biasa,Reguler,,6.4,45000.0
+2072,Rah,2026-09-29,Satuan,Reguler,,,30000.0
