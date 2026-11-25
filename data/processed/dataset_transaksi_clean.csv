@@ -1,0 +1,2069 @@
+No,Nama_Pelanggan,Tanggal,Jenis_Pakaian,Jenis_Laundry,Layanan_Tambahan,Berat(kg),Harga(Rp)
+1,Selfi,2026-05-01,Biasa,Reguler,Tidak Ada,3.5,24500
+2,Ayu,2026-05-01,Satuan,Reguler,Tidak Ada,0.0,130000
+3,Iva Pandu,2026-05-01,"Biasa, Satuan",Reguler,Tidak Ada,3.5,89000
+4,Herman,2026-05-01,Biasa,Reguler,Tidak Ada,8.6,60000
+5,Rifhani,2026-05-01,Biasa,Reguler,Tidak Ada,8.2,57000
+6,Vira Dolog,2026-05-01,Biasa,Reguler,Tidak Ada,5.0,35000
+7,Raedy,2026-05-01,Biasa,Reguler,Cuci Lipat,6.2,99000
+8,Husni,2026-05-01,"Biasa, Satuan",Reguler,Tidak Ada,6.8,76000
+9,Febri,2026-05-01,"Biasa, Satuan",Reguler,Tidak Ada,9.7,68000
+10,Tety,2026-05-01,Biasa,Reguler,Tidak Ada,4.6,32000
+11,Iin,2026-05-01,Satuan,Reguler,Tidak Ada,0.0,35000
+12,Kevin,2026-05-01,Biasa,Express,Tidak Ada,4.9,49000
+13,Abdul,2026-05-01,Biasa,Reguler,Tidak Ada,9.0,63000
+14,Arum,2026-05-01,"Biasa, Satuan",Reguler,Tidak Ada,11.0,97000
+15,Mulia,2026-05-01,Biasa,Reguler,Tidak Ada,4.0,28000
+16,Ewin,2026-05-01,Biasa,Reguler,Tidak Ada,3.4,24000
+17,Venus,2026-05-01,Biasa,Reguler,Tidak Ada,3.0,21000
+18,Sari,2026-05-01,"Biasa, Satuan",Reguler,Tidak Ada,13.5,120000
+19,William,2026-05-01,Biasa,Reguler,Tidak Ada,4.0,28000
+20,Bona,2026-05-01,"Biasa, Satuan",Reguler,Tidak Ada,6.0,90000
+21,Iwan Grab,2026-05-02,Biasa,Reguler,Tidak Ada,3.0,21000
+22,Resti,2026-05-02,Satuan,Reguler,Tidak Ada,0.0,55000
+23,Resti,2026-05-02,Satuan,Reguler,Tidak Ada,0.0,80000
+24,Ana,2026-05-02,Biasa,Reguler,Cuci Lengkap,6.0,42000
+25,Ana,2026-05-02,Biasa,Khusus,Setrika,7.9,47000
+26,Peni,2026-05-02,"Biasa, Satuan",Reguler,Tidak Ada,6.3,68000
+27,Dimas,2026-05-02,Biasa,Reguler,Tidak Ada,7.7,54000
+28,Wahyu,2026-05-02,Biasa,Reguler,Tidak Ada,4.3,30000
+29,Gito,2026-05-02,Biasa,Reguler,Tidak Ada,5.7,40000
+30,Tania,2026-05-02,Biasa,Khusus,Setrika Express,4.5,36000
+31,Tania,2026-05-02,Biasa,Khusus,Setrika,6.6,40000
+32,Rere,2026-05-02,"Biasa, Satuan",Reguler,Tidak Ada,6.0,65000
+33,Prata,2026-05-02,Biasa,Reguler,Tidak Ada,3.0,21000
+34,Faiz,2026-05-02,Biasa,Reguler,Tidak Ada,7.8,55000
+35,Rini Agraria,2026-05-02,Biasa,Reguler,Tidak Ada,6.7,43500
+36,Martin,2026-05-02,"Biasa, Satuan",Reguler,Tidak Ada,11.4,109000
+37,Iis,2026-05-02,Biasa,Reguler,Tidak Ada,5.1,36000
+38,Kevin,2026-05-02,Biasa,Express,Tidak Ada,3.0,30000
+39,Ana,2026-05-03,"Biasa, Satuan",Reguler,Tidak Ada,11.1,261000
+40,Ana,2026-05-03,Satuan,Reguler,Tidak Ada,0.0,100000
+41,Andra,2026-05-03,Biasa,Reguler,Tidak Ada,6.6,46000
+42,Deni,2026-05-03,Biasa,Reguler,Tidak Ada,4.0,28000
+43,Isni,2026-05-03,Biasa,Reguler,Tidak Ada,10.0,60000
+44,Silvi Marsita,2026-05-03,Satuan,Reguler,Tidak Ada,0.0,48000
+45,Rere,2026-05-03,"Biasa, Satuan",Reguler,Tidak Ada,3.3,86000
+46,Haniva,2026-05-03,Biasa,Reguler,Tidak Ada,6.3,44000
+47,Adam,2026-05-03,Biasa,Reguler,Tidak Ada,12.0,84000
+48,Tety,2026-05-03,Biasa,Reguler,Tidak Ada,4.2,29000
+49,Bellia,2026-05-03,Biasa,Reguler,Tidak Ada,4.0,28000
+50,Riza,2026-05-03,Biasa,Reguler,Tidak Ada,5.0,35000
+51,Ibnu,2026-05-03,Biasa,Khusus,Setrika,14.0,84000
+52,Riki,2026-05-03,Biasa,Reguler,Tidak Ada,8.0,56000
+53,Deni,2026-05-03,Biasa,Reguler,Tidak Ada,19.2,135000
+54,Robby,2026-05-04,Biasa,Reguler,Tidak Ada,12.0,78000
+55,Rizky,2026-05-04,Biasa,Reguler,Tidak Ada,6.3,44000
+56,Nisa,2026-05-04,Biasa,Reguler,Tidak Ada,8.3,58000
+57,Ilham,2026-05-04,Biasa,Reguler,Tidak Ada,14.0,98000
+58,Febri,2026-05-04,"Biasa, Satuan",Reguler,Tidak Ada,5.3,57000
+59,Sandra,2026-05-04,"Biasa, Satuan",Reguler,Tidak Ada,4.4,43000
+60,Dinda,2026-05-04,Biasa,Reguler,Tidak Ada,5.7,40000
+61,Vani,2026-05-04,Biasa,Reguler,Tidak Ada,8.9,62000
+62,Yani,2026-05-04,Satuan,Reguler,Tidak Ada,0.0,42000
+63,Hanif,2026-05-04,"Biasa, Satuan",Reguler,Tidak Ada,3.0,56000
+64,Fadli,2026-05-04,Biasa,Reguler,Tidak Ada,4.7,33000
+65,Mila,2026-05-04,Biasa,Reguler,Tidak Ada,9.0,63000
+66,Husni,2026-05-04,Biasa,Reguler,Tidak Ada,7.8,55000
+67,Tania,2026-05-04,Biasa,Khusus,Setrika,4.5,27000
+68,Hari,2026-05-05,"Biasa, Satuan",Reguler,Tidak Ada,11.5,79000
+69,Sahrul,2026-05-05,Biasa,Express,Tidak Ada,6.8,68000
+70,Herman,2026-05-05,"Biasa, Satuan",Reguler,Tidak Ada,7.0,88000
+71,Ades,2026-05-05,Biasa,Reguler,Tidak Ada,8.9,63000
+72,Arin,2026-05-05,Biasa,Express,Setrika,3.0,35000
+73,Irsyad,2026-05-05,Biasa,Reguler,Tidak Ada,5.6,40000
+74,Rini Agraria,2026-05-05,Biasa,Reguler,Tidak Ada,5.2,36000
+75,Rio,2026-05-05,Biasa,Khusus,Setrika,8.8,74000
+76,Rere,2026-05-05,Biasa,Reguler,Tidak Ada,8.5,90000
+77,Iis,2026-05-05,Biasa,Reguler,Tidak Ada,4.6,32000
+78,Ingo,2026-05-05,Biasa,Express,Tidak Ada,5.0,50000
+79,Eko,2026-05-05,Satuan,Reguler,Tidak Ada,0.0,30000
+80,Anton,2026-05-05,"Biasa, Satuan",Reguler,Tidak Ada,4.4,181000
+81,Shinta,2026-05-05,Biasa,Reguler,Tidak Ada,4.3,30000
+82,Sasongko,2026-05-06,"Biasa, Satuan",Reguler,Tidak Ada,3.0,52000
+83,Fajar Agraria,2026-05-06,Biasa,Kilat,Tidak Ada,7.0,109000
+84,Dimas,2026-05-06,Biasa,Reguler,Tidak Ada,6.5,45000
+85,Prata,2026-05-06,Biasa,Reguler,Tidak Ada,3.0,21000
+86,Deni,2026-05-06,Biasa,Reguler,Tidak Ada,3.0,21000
+87,Sandra,2026-05-06,Satuan,Reguler,Tidak Ada,0.0,60000
+88,Deni,2026-05-06,Biasa,Reguler,Tidak Ada,8.2,107000
+89,Tety,2026-05-06,Satuan,Reguler,Tidak Ada,0.0,20000
+90,Sasongko,2026-05-07,Biasa,Khusus,Setrika,4.7,28000
+91,Aulia,2026-05-07,Biasa,Reguler,Tidak Ada,3.0,21000
+92,Mia,2026-05-07,"Biasa, Satuan",Reguler,Tidak Ada,4.2,45000
+93,Rere,2026-05-07,Biasa,Reguler,Tidak Ada,7.1,50000
+94,Citra,2026-05-07,Biasa,Reguler,Tidak Ada,6.0,42000
+95,Abdul,2026-05-07,Biasa,Reguler,Tidak Ada,10.2,71000
+96,Fadli,2026-05-07,Biasa,Reguler,Tidak Ada,6.7,47000
+97,Vera,2026-05-07,Biasa,Reguler,Tidak Ada,6.6,46000
+98,Iva Pandu,2026-05-07,Satuan,Reguler,Tidak Ada,0.0,35000
+99,Tri,2026-05-07,Biasa,Reguler,Tidak Ada,7.1,50000
+100,Iwan Grab,2026-05-07,Biasa,Reguler,Tidak Ada,3.0,21000
+101,Dahlia,2026-05-07,"Biasa, Satuan",Reguler,Tidak Ada,3.0,51000
+102,Amar,2026-05-07,Biasa,Reguler,Tidak Ada,5.1,36000
+103,Nainggolan,2026-05-07,Biasa,Khusus,Setrika,5.6,34000
+104,Sasongko,2026-05-08,Biasa,Khusus,Setrika,9.6,37000
+105,Rini Agraria,2026-05-08,Biasa,Reguler,Tidak Ada,8.0,56000
+106,Nisa,2026-05-08,Biasa,Reguler,Tidak Ada,7.9,56000
+107,Arum,2026-05-08,Biasa,Reguler,Tidak Ada,12.3,86000
+108,Febri,2026-05-08,Biasa,Reguler,Tidak Ada,8.6,60000
+109,Ilham,2026-05-08,Biasa,Reguler,Tidak Ada,7.3,57000
+110,Fajar Wisma,2026-05-08,Biasa,Reguler,Tidak Ada,6.6,46000
+111,Muhtar,2026-05-08,"Biasa, Satuan",Reguler,Tidak Ada,3.0,51000
+112,Tania,2026-05-08,Biasa,Khusus,Setrika,6.3,38000
+113,Tety,2026-05-08,Biasa,Reguler,Tidak Ada,3.6,25000
+114,Prata,2026-05-08,"Biasa, Satuan",Reguler,Tidak Ada,3.0,41000
+115,Dahlia,2026-05-08,Biasa,Reguler,Tidak Ada,3.0,21000
+116,Eceu,2026-05-08,"Biasa, Satuan",Reguler,Tidak Ada,3.2,77000
+117,Ibnu,2026-05-08,Biasa,Khusus,Setrika,7.6,45500
+118,Husni,2026-05-08,"Biasa, Satuan",Reguler,Tidak Ada,8.5,87000
+119,Arief,2026-05-08,Biasa,Reguler,Tidak Ada,12.8,90000
+120,Herman,2026-05-08,"Biasa, Satuan",Reguler,Tidak Ada,6.6,66000
+121,Wahyu,2026-05-09,Biasa,Reguler,Tidak Ada,4.3,30000
+122,Bona,2026-05-09,Biasa,Reguler,Tidak Ada,6.3,44000
+123,Herman,2026-05-09,Satuan,Reguler,Tidak Ada,0.0,35000
+124,Pamuji,2026-05-09,Biasa,Khusus,Setrika,7.3,43500
+125,Arya,2026-05-09,Biasa,Reguler,Tidak Ada,6.5,45000
+126,Deni,2026-05-09,Biasa,Reguler,Tidak Ada,10.6,74000
+127,Rini Wisma,2026-05-09,"Biasa, Satuan",Reguler,Tidak Ada,6.0,62000
+128,Vani,2026-05-09,Biasa,Reguler,Tidak Ada,5.6,39000
+129,Dewi,2026-05-09,Satuan,Reguler,Tidak Ada,0.0,35000
+130,Asri,2026-05-09,Satuan,Reguler,Tidak Ada,0.0,14000
+131,Pak Rt,2026-05-09,Biasa,Reguler,Plastik,4.9,43000
+132,Faiz,2026-05-09,Biasa,Reguler,Tidak Ada,6.2,44000
+133,Andra,2026-05-09,Biasa,Reguler,Tidak Ada,6.4,44500
+134,Mulia,2026-05-09,Biasa,Reguler,Tidak Ada,3.4,24000
+135,Iis,2026-05-09,Biasa,Reguler,Tidak Ada,6.6,46500
+136,Taufik,2026-05-09,Biasa,Reguler,Tidak Ada,13.8,97000
+137,Nur,2026-05-09,"Biasa, Satuan",Reguler,Tidak Ada,4.5,65000
+138,Rohmat,2026-05-09,Biasa,Reguler,Tidak Ada,11.0,77000
+139,Raedy,2026-05-09,Biasa,Reguler,Tidak Ada,4.7,33000
+140,Haniva,2026-05-09,Biasa,Reguler,Tidak Ada,7.5,53000
+141,Eko,2026-05-09,Biasa,Khusus,Setrika,18.0,108000
+142,Anton,2026-05-09,"Biasa, Satuan",Reguler,Tidak Ada,4.0,185000
+143,Sasongko,2026-05-10,Biasa,Reguler,Tidak Ada,5.2,37000
+144,Rifhani,2026-05-10,Biasa,Reguler,Tidak Ada,7.3,51000
+145,Ata,2026-05-10,Biasa,Reguler,Tidak Ada,5.7,40000
+146,Deni,2026-05-10,"Biasa, Satuan",Reguler,Tidak Ada,7.8,74000
+147,William,2026-05-10,Biasa,Reguler,Tidak Ada,3.4,24000
+148,Bellia,2026-05-10,Biasa,Reguler,Tidak Ada,3.4,24000
+149,Ewin,2026-05-10,"Biasa, Satuan",Reguler,Tidak Ada,5.6,74000
+150,Mia,2026-05-10,Biasa,Reguler,Tidak Ada,3.7,26000
+151,Franky,2026-05-10,Biasa,Reguler,Tidak Ada,4.3,30000
+152,Tety,2026-05-10,Biasa,Reguler,Tidak Ada,4.0,28000
+153,Hari,2026-05-10,"Biasa, Satuan",Reguler,Tidak Ada,11.7,92000
+154,Tania,2026-05-10,Biasa,Khusus,Setrika Express,3.0,24000
+155,Tania,2026-05-10,Biasa,Khusus,Setrika,4.8,28000
+156,Bagus,2026-05-10,Biasa,Khusus,Setrika,12.5,75000
+157,Sandra,2026-05-10,Biasa,Reguler,Tidak Ada,7.2,50000
+158,Rizky,2026-05-10,Biasa,Reguler,Tidak Ada,5.4,38000
+159,Deni,2026-05-10,Biasa,Reguler,Tidak Ada,3.0,21000
+160,Deni,2026-05-10,Biasa,Reguler,Tidak Ada,7.5,52500
+161,Toni,2026-05-10,Satuan,Reguler,Tidak Ada,0.0,83000
+162,Arin,2026-05-10,Satuan,Reguler,Setrika,0.0,24000
+163,Irsyad,2026-05-10,Biasa,Reguler,Tidak Ada,4.5,31500
+164,Haikal,2026-05-10,Biasa,Reguler,Tidak Ada,7.6,53000
+165,Ana,2026-05-11,Satuan,Reguler,Tidak Ada,0.0,55000
+166,Robby,2026-05-11,Biasa,Reguler,Tidak Ada,8.7,61000
+167,Rere,2026-05-11,Biasa,Reguler,Tidak Ada,7.9,55000
+168,Dinda,2026-05-11,Biasa,Reguler,Tidak Ada,5.4,38000
+169,Nisa,2026-05-11,"Biasa, Satuan",Reguler,Tidak Ada,6.0,57000
+170,Febri,2026-05-11,Biasa,Reguler,Tidak Ada,7.1,50000
+171,Mila,2026-05-11,Biasa,Reguler,Tidak Ada,5.0,35000
+172,Yani,2026-05-11,Satuan,Reguler,Tidak Ada,0.0,56000
+173,Arin,2026-05-11,Biasa,Reguler,Tidak Ada,3.0,21000
+174,Shinta,2026-05-11,Biasa,Reguler,Tidak Ada,3.4,24000
+175,Octo,2026-05-11,Biasa,Reguler,Tidak Ada,16.0,109000
+176,Husni,2026-05-11,"Biasa, Satuan",Reguler,Tidak Ada,7.3,65000
+177,Tania,2026-05-11,Biasa,Khusus,Setrika,4.8,28500
+178,Hanif,2026-05-11,Biasa,Reguler,Tidak Ada,3.0,21000
+179,Tety,2026-05-11,Biasa,Reguler,Tidak Ada,3.8,23000
+180,Dimas,2026-05-12,Biasa,Reguler,Tidak Ada,6.6,46000
+181,Deni,2026-05-12,Biasa,Reguler,Tidak Ada,11.4,80000
+182,Riki,2026-05-12,Biasa,Reguler,Tidak Ada,4.6,32000
+183,Rizky,2026-05-12,Satuan,Reguler,Tidak Ada,0.0,98000
+184,Martin,2026-05-12,"Biasa, Satuan",Reguler,Tidak Ada,15.2,164000
+185,Sari,2026-05-12,"Biasa, Satuan",Reguler,Tidak Ada,9.5,97000
+186,Taufik,2026-05-12,Satuan,Reguler,Tidak Ada,0.0,75000
+187,Anton,2026-05-12,"Biasa, Satuan",Reguler,Tidak Ada,3.0,77000
+188,Toni,2026-05-12,Satuan,Reguler,Tidak Ada,0.0,60000
+189,Riza,2026-05-12,Biasa,Express,Tidak Ada,6.5,65000
+190,Ibnu,2026-05-13,Satuan,Reguler,Tidak Ada,0.0,39000
+191,Asri,2026-05-13,Satuan,Reguler,Tidak Ada,0.0,50000
+192,Agung,2026-05-13,Biasa,Reguler,Tidak Ada,3.0,21000
+193,Raedy,2026-05-13,Biasa,Reguler,Tidak Ada,4.1,29000
+194,Fajar Wisma,2026-05-13,Biasa,Reguler,Tidak Ada,4.0,28000
+195,Rio,2026-05-13,Biasa,Khusus,Setrika,8.3,53000
+196,Dede Kinderfield,2026-05-13,Satuan,Reguler,Tidak Ada,0.0,75000
+197,Ingo,2026-05-13,"Biasa, Satuan",Reguler,Tidak Ada,5.5,110000
+198,Cila,2026-05-13,Satuan,Reguler,Tidak Ada,0.0,42000
+199,Deni,2026-05-13,Biasa,Reguler,Tidak Ada,3.0,21000
+200,Siti,2026-05-13,Satuan,Reguler,Tidak Ada,0.0,42000
+201,Herman,2026-05-13,Biasa,Reguler,Tidak Ada,9.0,63000
+202,Faiz,2026-05-14,Biasa,Reguler,Tidak Ada,4.5,31000
+203,Rini Agraria,2026-05-14,Satuan,Reguler,Tidak Ada,0.0,97000
+204,Wisma Sani,2026-05-14,Satuan,Reguler,Tidak Ada,0.0,15000
+205,Sasongko,2026-05-14,"Biasa, Satuan",Reguler,Tidak Ada,8.0,66000
+206,Peni,2026-05-14,Satuan,Reguler,Tidak Ada,0.0,110500
+207,Cila,2026-05-14,Satuan,Reguler,Tidak Ada,0.0,28000
+208,Ewin,2026-05-14,Satuan,Reguler,Tidak Ada,0.0,43000
+209,Rere,2026-05-14,"Biasa, Satuan",Reguler,Tidak Ada,8.1,78000
+210,Arum,2026-05-14,"Biasa, Satuan",Reguler,Tidak Ada,10.4,88000
+211,Citra,2026-05-14,Biasa,Reguler,Tidak Ada,7.3,65000
+212,Haniva,2026-05-14,Biasa,Reguler,Tidak Ada,7.8,55000
+213,Nisa,2026-05-14,Biasa,Reguler,Tidak Ada,5.0,35000
+214,Mia,2026-05-14,"Biasa, Satuan",Reguler,Tidak Ada,7.7,69000
+215,Bona,2026-05-14,Biasa,Khusus,Setrika,4.4,26000
+216,Hari,2026-05-14,"Biasa, Satuan",Reguler,Tidak Ada,9.2,79000
+217,Ibnu,2026-05-14,Biasa,Khusus,Setrika,9.9,59000
+218,Bona,2026-05-14,Biasa,Reguler,Tidak Ada,5.0,35000
+219,Fajar Agraria,2026-05-15,Biasa,Reguler,Tidak Ada,9.0,108000
+220,Deni,2026-05-15,"Biasa, Satuan",Reguler,Tidak Ada,18.5,144000
+221,Teza,2026-05-15,"Biasa, Satuan",Reguler,Tidak Ada,5.1,81000
+222,Fadli,2026-05-15,Biasa,Reguler,Tidak Ada,6.3,44000
+223,Abdul,2026-05-15,Biasa,Reguler,Tidak Ada,9.4,66000
+224,Aulia,2026-05-15,Satuan,Reguler,Tidak Ada,0.0,50000
+225,Rizky,2026-05-15,"Biasa, Satuan",Reguler,Tidak Ada,3.0,45000
+226,Tety,2026-05-15,Satuan,Reguler,Tidak Ada,0.0,60000
+227,Irsyad,2026-05-15,Biasa,Reguler,Tidak Ada,4.3,30000
+228,Taufik,2026-05-15,Satuan,Reguler,Tidak Ada,0.0,75000
+229,Iis,2026-05-15,Biasa,Reguler,Tidak Ada,10.7,75000
+230,Thoriq,2026-05-15,Biasa,Kilat,Tidak Ada,3.2,37000
+231,Ilham,2026-05-15,Biasa,Reguler,Tidak Ada,9.3,65000
+232,Tania,2026-05-15,"Biasa, Satuan",Reguler,Tidak Ada,7.2,117000
+233,Nur,2026-05-15,Satuan,Reguler,Tidak Ada,0.0,49000
+234,Prata,2026-05-15,Satuan,Reguler,Tidak Ada,0.0,24000
+235,Iwan Grab,2026-05-16,Biasa,Reguler,Tidak Ada,3.0,21000
+236,Husni,2026-05-16,"Biasa, Satuan",Reguler,Tidak Ada,7.1,78000
+237,Febri,2026-05-16,Biasa,Reguler,Tidak Ada,7.2,50000
+238,Wahyu,2026-05-16,Biasa,Reguler,Tidak Ada,5.7,40000
+239,Resty,2026-05-16,Satuan,Reguler,Tidak Ada,0.0,110000
+240,Taufik,2026-05-16,"Biasa, Satuan",Reguler,Tidak Ada,12.0,99000
+241,Arya,2026-05-16,Biasa,Reguler,Tidak Ada,3.0,21000
+242,Rere,2026-05-16,Biasa,Reguler,Tidak Ada,9.0,63000
+243,Andra,2026-05-16,Biasa,Reguler,Tidak Ada,6.3,44000
+244,Tety,2026-05-16,Biasa,Reguler,Tidak Ada,4.5,32000
+245,Anton,2026-05-16,Satuan,Reguler,Tidak Ada,0.0,84000
+246,Selfi,2026-05-17,Biasa,Kilat,Tidak Ada,3.6,36000
+247,Tety,2026-05-17,Biasa,Reguler,Tidak Ada,4.4,31000
+248,Deni,2026-05-17,Biasa,Express,Tidak Ada,3.0,30000
+249,Desi,2026-05-17,Biasa,Reguler,Tidak Ada,3.0,21000
+250,Nisa,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,30000
+251,Yani,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,30000
+252,Cila,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,60000
+253,Ana,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,75000
+254,Vera,2026-05-17,Biasa,Reguler,Tidak Ada,6.0,42000
+255,Ibnu,2026-05-17,Biasa,Khusus,Setrika,6.4,38000
+256,Ades,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,85000
+257,Ades,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,78000
+258,Ades,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,30000
+259,Tania,2026-05-17,Satuan,Reguler,Tidak Ada,0.0,70000
+260,Lukman,2026-05-18,"Biasa, Satuan",Reguler,Setrika,6.3,61000
+261,Robby,2026-05-18,Biasa,Reguler,Tidak Ada,8.3,58000
+262,Vani,2026-05-18,"Biasa, Satuan",Reguler,Tidak Ada,6.0,52000
+263,Tri,2026-05-18,Biasa,Reguler,Tidak Ada,6.7,47000
+264,Nur,2026-05-18,Biasa,Reguler,Tidak Ada,7.4,52000
+265,William,2026-05-18,Biasa,Reguler,Tidak Ada,4.4,31000
+266,Amar,2026-05-18,Biasa,Reguler,Tidak Ada,3.4,24000
+267,Hari,2026-05-18,Biasa,Reguler,Tidak Ada,7.1,50000
+268,Budi,2026-05-18,Satuan,Reguler,Tidak Ada,0.0,41500
+269,Dimas,2026-05-18,"Biasa, Satuan",Reguler,Tidak Ada,6.4,59000
+270,Sasongko,2026-05-18,"Biasa, Satuan",Reguler,Tidak Ada,4.2,39000
+271,Mia,2026-05-18,Biasa,Reguler,Tidak Ada,7.0,49000
+272,Isni,2026-05-18,Biasa,Reguler,Tidak Ada,8.0,47000
+273,Deni,2026-05-18,Biasa,Reguler,Tidak Ada,8.9,62000
+274,Febri,2026-05-18,Biasa,Reguler,Tidak Ada,5.7,40000
+275,Dinda,2026-05-18,"Biasa, Satuan",Reguler,Tidak Ada,5.9,62000
+276,Raedy,2026-05-18,Biasa,Reguler,Tidak Ada,4.7,33000
+277,Ewin,2026-05-18,Biasa,Reguler,Tidak Ada,8.0,56000
+278,Budi Tukang,2026-05-18,Biasa,Reguler,Tidak Ada,3.3,23000
+279,Iis,2026-05-18,Biasa,Reguler,Tidak Ada,7.0,49000
+280,Yadi,2026-05-18,Biasa,Reguler,Tidak Ada,8.0,56000
+281,Tety,2026-05-18,Satuan,Reguler,Tidak Ada,0.0,30000
+282,Husni,2026-05-18,Biasa,Reguler,Tidak Ada,7.1,50000
+283,Martin,2026-05-18,Satuan,Reguler,Tidak Ada,0.0,107000
+284,Rini Agraria,2026-05-18,Satuan,Reguler,Tidak Ada,0.0,68000
+285,Nisa,2026-05-18,Biasa,Reguler,Tidak Ada,12.8,89000
+286,Hanif,2026-05-18,Biasa,Reguler,Tidak Ada,3.0,21000
+287,Riki,2026-05-19,Biasa,Reguler,Tidak Ada,3.7,36000
+288,Rizky,2026-05-19,Biasa,Reguler,Tidak Ada,4.2,30000
+289,Sahrul,2026-05-19,Biasa,Express,Tidak Ada,7.3,73000
+290,Sasongko,2026-05-19,Biasa,Reguler,Tidak Ada,4.0,38000
+291,Herman,2026-05-19,Biasa,Reguler,Tidak Ada,6.2,43000
+292,Deni,2026-05-19,Biasa,Reguler,Tidak Ada,5.3,37000
+293,Arin,2026-05-19,Biasa,Reguler,Tidak Ada,3.0,21000
+294,Atun,2026-05-19,"Biasa, Satuan",Reguler,Tidak Ada,3.0,111000
+295,Shinta,2026-05-19,Biasa,Reguler,Tidak Ada,3.0,21000
+296,Haniva,2026-05-19,"Biasa, Satuan",Reguler,Tidak Ada,6.0,72000
+297,Rere,2026-05-19,Biasa,Reguler,Tidak Ada,7.2,60000
+298,Rio,2026-05-19,Biasa,Khusus,Setrika,6.6,40000
+299,Hamud,2026-05-19,Satuan,Reguler,Tidak Ada,0.0,45000
+300,Riza,2026-05-20,"Biasa, Satuan",Kilat,Tidak Ada,3.0,61000
+301,Bellia,2026-05-20,Biasa,Reguler,Tidak Ada,4.6,32000
+302,Rifhani,2026-05-20,"Biasa, Satuan",Reguler,Tidak Ada,7.6,68000
+303,Tety,2026-05-20,Biasa,Reguler,Tidak Ada,3.4,24000
+304,Yani,2026-05-20,Satuan,Reguler,Tidak Ada,0.0,98000
+305,Rohmat,2026-05-20,Biasa,Reguler,Tidak Ada,9.6,67000
+306,Rini,2026-05-20,Satuan,Reguler,Tidak Ada,0.0,63000
+307,Andra,2026-05-20,Biasa,Express,Tidak Ada,3.0,36000
+308,Atun,2026-05-20,Biasa,Kilat,Tidak Ada,3.1,37000
+309,Ana,2026-05-21,"Biasa, Satuan",Reguler,Tidak Ada,5.5,133000
+310,Tety,2026-05-21,Biasa,Reguler,Tidak Ada,3.5,24500
+311,Deni,2026-05-21,Biasa,Reguler,Tidak Ada,7.0,49000
+312,Teza,2026-05-22,Biasa,Kilat,Tidak Ada,4.7,51000
+313,Andra,2026-05-22,Biasa,Reguler,Tidak Ada,5.8,40500
+314,Rere,2026-05-22,Biasa,Reguler,Tidak Ada,6.0,42000
+315,Venus,2026-05-22,Biasa,Reguler,Tidak Ada,3.0,21000
+316,Citra,2026-05-22,"Biasa, Satuan",Reguler,Tidak Ada,7.6,63000
+317,Febri,2026-05-22,Biasa,Reguler,Tidak Ada,8.4,59000
+318,Husni,2026-05-22,"Biasa, Satuan",Reguler,Tidak Ada,9.5,108000
+319,Rini Agraria,2026-05-22,Biasa,Reguler,Tidak Ada,5.2,36000
+320,Haniva,2026-05-22,Satuan,Reguler,Tidak Ada,0.0,84000
+321,Ilham,2026-05-22,Biasa,Reguler,Tidak Ada,5.6,39000
+322,Rizky,2026-05-22,Biasa,Reguler,Tidak Ada,3.0,21000
+323,Iis,2026-05-22,Biasa,Reguler,Tidak Ada,5.6,39000
+324,Gito,2026-05-22,Biasa,Reguler,Tidak Ada,5.4,38000
+325,Dede Kinderfield,2026-05-22,Satuan,Reguler,Tidak Ada,0.0,80000
+326,Bagus,2026-05-22,Biasa,Khusus,Setrika,13.7,82000
+327,Revan,2026-05-22,Biasa,Reguler,Tidak Ada,7.1,50000
+328,Iwan Grab,2026-05-22,"Biasa, Satuan",Reguler,Tidak Ada,3.0,35000
+329,Resty,2026-05-22,Satuan,Reguler,Tidak Ada,0.0,95000
+330,Bona,2026-05-22,Satuan,Khusus,Setrika,0.0,57000
+331,Tety,2026-05-22,Satuan,Reguler,Tidak Ada,0.0,20000
+332,Selfi,2026-05-23,Biasa,Reguler,Tidak Ada,3.0,21000
+333,Wahyu,2026-05-23,Biasa,Reguler,Tidak Ada,6.0,42000
+334,Herman,2026-05-23,Biasa,Reguler,Tidak Ada,8.1,113000
+335,Hari,2026-05-23,Satuan,Reguler,Tidak Ada,0.0,108000
+336,Mulia,2026-05-23,Biasa,Reguler,Tidak Ada,3.0,21000
+337,Fajar Wisma,2026-05-23,Biasa,Reguler,Tidak Ada,10.3,72000
+338,Abdul,2026-05-23,Biasa,Reguler,Tidak Ada,13.0,91000
+339,Ewin,2026-05-23,Biasa,Reguler,Tidak Ada,6.0,42000
+340,Anton,2026-05-23,"Biasa, Satuan",Reguler,Tidak Ada,3.2,104000
+341,Taufik,2026-05-23,Biasa,Reguler,Tidak Ada,14.6,102000
+342,Rere,2026-05-23,"Biasa, Satuan",Reguler,Tidak Ada,7.3,71000
+343,Raedy,2026-05-23,Biasa,Reguler,Tidak Ada,5.3,37000
+344,Vani,2026-05-23,Biasa,Reguler,Tidak Ada,8.9,62000
+345,Deni,2026-05-23,"Biasa, Satuan",Reguler,Tidak Ada,8.9,72000
+346,Kiki,2026-05-23,Biasa,Reguler,Tidak Ada,5.9,41500
+347,Irsyad,2026-05-23,Biasa,Reguler,Tidak Ada,3.0,21000
+348,Purba,2026-05-23,Satuan,Reguler,Tidak Ada,0.0,30000
+349,Adam,2026-05-23,Biasa,Reguler,Tidak Ada,13.0,91000
+350,Tania,2026-05-23,Biasa,Khusus,Setrika,6.4,38000
+351,Bona,2026-05-23,Biasa,Reguler,Tidak Ada,4.3,30000
+352,Muhtar,2026-05-23,Biasa,Reguler,Tidak Ada,4.6,33000
+353,Franky,2026-05-23,Biasa,Reguler,Tidak Ada,6.9,48000
+354,Deni,2026-05-24,"Biasa, Satuan",Reguler,Tidak Ada,12.0,110000
+355,Peni,2026-05-24,Biasa,Reguler,Tidak Ada,6.8,47000
+356,Tety,2026-05-24,Biasa,Reguler,Tidak Ada,4.3,29500
+357,Fadli,2026-05-24,Biasa,Reguler,Tidak Ada,6.9,48000
+358,Dimas,2026-05-24,Biasa,Reguler,Tidak Ada,7.5,52000
+359,Faiz,2026-05-24,Biasa,Reguler,Tidak Ada,5.5,38500
+360,Rini Wisma,2026-05-24,Biasa,Reguler,Tidak Ada,6.0,42000
+361,Dede,2026-05-24,Biasa,Reguler,Tidak Ada,10.0,70000
+362,Ades,2026-05-24,Biasa,Reguler,Tidak Ada,9.0,63000
+363,Ades,2026-05-24,Satuan,Reguler,Tidak Ada,0.0,20000
+364,William,2026-05-24,Satuan,Reguler,Tidak Ada,0.0,31000
+365,Fajar Agraria,2026-05-24,Biasa,Express,Tidak Ada,8.0,80000
+366,Pamuji,2026-05-24,Biasa,Reguler,Tidak Ada,5.5,33000
+367,Ibnu,2026-05-24,Biasa,Khusus,Setrika,11.5,69000
+368,Arya,2026-05-24,Biasa,Reguler,Tidak Ada,3.0,21000
+369,Cila,2026-05-24,Satuan,Reguler,Tidak Ada,0.0,28000
+370,Marsita,2026-05-24,Satuan,Reguler,Tidak Ada,0.0,60000
+371,Agung,2026-05-24,Biasa,Reguler,Tidak Ada,4.0,28000
+372,Nur,2026-05-24,Satuan,Reguler,Tidak Ada,0.0,14000
+373,Dinda,2026-05-25,Biasa,Reguler,Tidak Ada,4.3,30000
+374,Febri,2026-05-25,Biasa,Reguler,Tidak Ada,8.8,61500
+375,Robby,2026-05-25,Biasa,Reguler,Tidak Ada,7.0,70000
+376,Tety,2026-05-25,Biasa,Reguler,Tidak Ada,4.8,29000
+377,Resty,2026-05-25,Biasa,Reguler,Tidak Ada,3.0,21000
+378,Eni,2026-05-25,Satuan,Express,Tidak Ada,0.0,90000
+379,Eko,2026-05-25,Biasa,Khusus,Setrika,13.4,80000
+380,Hanif,2026-05-25,Biasa,Kilat,Tidak Ada,4.0,48000
+381,Husni,2026-05-25,"Biasa, Satuan",Reguler,Tidak Ada,6.7,72000
+382,Desy,2026-05-25,Biasa,Reguler,Tidak Ada,5.5,38500
+383,Mila,2026-05-25,Biasa,Reguler,Tidak Ada,4.3,50000
+384,Rizky,2026-05-26,Biasa,Reguler,Tidak Ada,3.6,25000
+385,Riki,2026-05-26,Biasa,Reguler,Tidak Ada,5.8,40000
+386,Deni,2026-05-26,Biasa,Reguler,Tidak Ada,12.7,89000
+387,Tety,2026-05-26,Satuan,Reguler,Tidak Ada,0.0,30000
+388,Deni,2026-05-26,Biasa,Express,Tidak Ada,3.4,34000
+389,Iis,2026-05-26,Biasa,Reguler,Tidak Ada,5.7,40000
+390,Anton,2026-05-26,"Biasa, Satuan",Reguler,Tidak Ada,3.0,104000
+391,Octo,2026-05-26,Satuan,Reguler,Tidak Ada,0.0,148000
+392,Tri,2026-05-26,Biasa,Reguler,Tidak Ada,8.0,56000
+393,Mulia,2026-05-28,Biasa,Express,Tidak Ada,3.0,30000
+394,Martin,2026-05-28,"Biasa, Satuan",Reguler,Tidak Ada,7.7,141000
+395,Bellia,2026-05-28,"Biasa, Satuan",Reguler,Tidak Ada,4.7,62000
+396,Rifhani,2026-05-28,Biasa,Reguler,Tidak Ada,7.1,50000
+397,Riza,2026-05-28,Biasa,Reguler,Tidak Ada,5.8,41000
+398,Vera,2026-05-28,Biasa,Reguler,Tidak Ada,4.7,33000
+399,Vani,2026-05-28,"Biasa, Satuan",Reguler,Tidak Ada,4.9,49000
+400,Raedy,2026-05-28,Biasa,Reguler,Tidak Ada,4.9,34000
+401,Nisa,2026-05-28,Biasa,Reguler,Tidak Ada,6.0,42000
+402,Cila,2026-05-28,Satuan,Reguler,Tidak Ada,0.0,28000
+403,Rini Agraria,2026-05-28,Biasa,Reguler,Tidak Ada,5.7,40000
+404,Rere,2026-05-28,Biasa,Reguler,Tidak Ada,6.6,56000
+405,Ewin,2026-05-28,"Biasa, Satuan",Reguler,Tidak Ada,3.2,38000
+406,Asri,2026-05-28,Satuan,Reguler,Tidak Ada,0.0,25000
+407,Herman,2026-05-28,"Biasa, Satuan",Reguler,Tidak Ada,7.0,69000
+408,Tri,2026-05-28,Satuan,Reguler,Tidak Ada,0.0,60000
+409,Anton,2026-05-28,Satuan,Kilat,Tidak Ada,0.0,85000
+410,Iis,2026-05-28,Biasa,Reguler,Tidak Ada,5.8,41000
+411,Yani,2026-05-28,Satuan,Reguler,Tidak Ada,0.0,65000
+412,Rohmat,2026-05-29,Biasa,Reguler,Tidak Ada,10.6,74000
+413,Febri,2026-05-29,Biasa,Reguler,Tidak Ada,7.1,50000
+414,Ana,2026-05-29,Satuan,Reguler,Tidak Ada,0.0,75000
+415,Rifhani,2026-05-29,"Biasa, Satuan",Reguler,Tidak Ada,4.6,47000
+416,Bona,2026-05-29,Biasa,Khusus,Setrika,6.5,39000
+417,Tania,2026-05-29,Biasa,Khusus,Setrika,10.3,62000
+418,Tety,2026-05-29,Satuan,Reguler,Tidak Ada,0.0,28000
+419,Citra,2026-05-29,Satuan,Reguler,Tidak Ada,0.0,68000
+420,Arum,2026-05-29,Biasa,Reguler,Tidak Ada,10.6,74000
+421,Deni,2026-05-29,Biasa,Reguler,Tidak Ada,3.0,21000
+422,Husni,2026-05-29,"Biasa, Satuan",Reguler,Tidak Ada,7.0,77000
+423,Bona,2026-05-29,Biasa,Reguler,Tidak Ada,6.0,42000
+424,Isni,2026-05-29,Biasa,Khusus,Setrika,8.8,53000
+425,Deni,2026-05-29,Biasa,Reguler,Tidak Ada,12.0,84000
+426,Purba,2026-05-29,Satuan,Reguler,Tidak Ada,0.0,28000
+427,Arin,2026-05-30,Biasa,Reguler,Tidak Ada,3.0,21000
+428,Robby,2026-05-30,Biasa,Reguler,Tidak Ada,8.4,59000
+429,Hanif,2026-05-30,Biasa,Reguler,Tidak Ada,3.0,21000
+430,Fajar Agraria,2026-05-30,Satuan,Kilat,Tidak Ada,0.0,102000
+431,Dimas,2026-05-30,Biasa,Reguler,Tidak Ada,5.6,40000
+432,Euce,2026-05-30,Biasa,Reguler,Tidak Ada,6.6,46000
+433,Raedy,2026-05-30,Biasa,Reguler,Tidak Ada,5.0,35000
+434,Martin,2026-05-30,Biasa,Khusus,Setrika,5.0,30000
+435,Marsita,2026-05-30,Satuan,Reguler,Tidak Ada,0.0,25000
+436,Taufik,2026-05-30,Biasa,Reguler,Tidak Ada,13.0,91000
+437,Teza,2026-05-30,Biasa,Reguler,Tidak Ada,3.6,43000
+438,Vira,2026-05-30,"Biasa, Satuan",Reguler,Tidak Ada,7.2,95000
+439,Wahyu,2026-05-31,Biasa,Reguler,Tidak Ada,6.0,42000
+440,Desy,2026-05-31,Biasa,Reguler,Tidak Ada,3.0,21000
+441,Ana,2026-05-31,Satuan,Reguler,Tidak Ada,0.0,130000
+442,Yani,2026-05-31,Satuan,Reguler,Tidak Ada,0.0,35000
+443,Hari,2026-05-31,Biasa,Reguler,Tidak Ada,10.6,74000
+444,Tety,2026-05-31,Biasa,Reguler,Tidak Ada,4.0,28000
+445,Rere,2026-05-31,Biasa,Reguler,Tidak Ada,6.0,42000
+446,Nisa,2026-05-31,"Biasa, Satuan",Reguler,Tidak Ada,8.3,86000
+447,Rini Agraria,2026-05-31,Biasa,Reguler,Tidak Ada,4.3,30000
+448,Riki,2026-05-31,Biasa,Express,Tidak Ada,3.0,30000
+449,Desi,2026-05-31,Biasa,Reguler,Tidak Ada,3.0,21000
+450,Tania,2026-05-31,Biasa,Khusus,Setrika,5.8,35000
+451,Febri,2026-05-31,Biasa,Reguler,Tidak Ada,4.7,33000
+452,Rizky,2026-05-31,Biasa,Kilat,Tidak Ada,5.8,35000
+453,Ibnu,2026-05-31,Biasa,Reguler,Tidak Ada,7.5,45000
+454,Anton,2026-05-31,Satuan,Reguler,Tidak Ada,0.0,171000
+455,Ana,2026-06-01,Satuan,Reguler,Tidak Ada,0.0,155000
+456,Wahyu,2026-06-01,"Biasa, Satuan",Reguler,Tidak Ada,6.2,77000
+457,Roby,2026-06-01,Biasa,Reguler,Tidak Ada,9.6,67000
+458,Faiz,2026-06-01,Biasa,Reguler,Tidak Ada,6.0,42000
+459,Martin,2026-06-01,Biasa,Kilat,Tidak Ada,3.0,60000
+460,Vira,2026-06-01,Biasa,Reguler,Tidak Ada,4.2,29000
+461,Tety,2026-06-01,Biasa,Reguler,Tidak Ada,4.2,30000
+462,Revan,2026-06-01,Biasa,Reguler,Tidak Ada,4.2,30000
+463,Haniva,2026-06-01,"Biasa, Satuan",Reguler,Tidak Ada,7.0,94000
+464,Silvi,2026-06-01,Biasa,Express,Setrika,3.4,27000
+465,Anton,2026-06-01,"Biasa, Satuan",Reguler,Tidak Ada,3.0,127000
+466,Vera,2026-06-01,"Biasa, Satuan",Reguler,Tidak Ada,4.5,81000
+467,Nur,2026-06-01,Biasa,Reguler,Tidak Ada,3.0,21000
+468,Bagus,2026-06-01,Biasa,Khusus,Setrika,10.8,56000
+469,Amar,2026-06-01,Biasa,Reguler,Tidak Ada,5.0,35000
+470,Anisa,2026-06-01,Biasa,Reguler,Tidak Ada,5.1,36000
+471,Deni,2026-06-01,Biasa,Reguler,Tidak Ada,3.2,22000
+472,Dinda,2026-06-02,"Biasa, Satuan",Reguler,Tidak Ada,8.7,76000
+473,Febri,2026-06-02,Biasa,Reguler,Tidak Ada,5.6,39000
+474,Yuda,2026-06-02,Biasa,Reguler,Tidak Ada,3.7,23000
+475,Rifhani,2026-06-02,Biasa,Reguler,Tidak Ada,3.0,21000
+476,Dimas,2026-06-02,Biasa,Reguler,Tidak Ada,6.5,45000
+477,Martin,2026-06-02,Biasa,Reguler,Tidak Ada,12.6,114000
+478,Tety,2026-06-02,Biasa,Reguler,Tidak Ada,3.7,26000
+479,Husni,2026-06-02,Satuan,Reguler,Tidak Ada,0.0,68000
+480,Toni,2026-06-02,Satuan,Reguler,Tidak Ada,0.0,30000
+481,Herman,2026-06-02,Biasa,Reguler,Tidak Ada,5.2,37000
+482,Riza,2026-06-03,Biasa,Reguler,Tidak Ada,4.8,34000
+483,Bella,2026-06-03,Satuan,Reguler,Tidak Ada,0.0,51000
+484,Fajar Agraria,2026-06-03,Biasa,Kilat,Tidak Ada,8.5,129000
+485,Emil,2026-06-03,Satuan,Reguler,Tidak Ada,0.0,15000
+486,Yani,2026-06-03,Satuan,Reguler,Tidak Ada,0.0,206000
+487,Rere,2026-06-03,Satuan,Reguler,Tidak Ada,0.0,60000
+488,Rini,2026-06-03,"Biasa, Satuan",Reguler,Tidak Ada,5.8,55000
+489,Octo,2026-06-03,"Biasa, Satuan",Reguler,Tidak Ada,14.1,129000
+490,Ibnu,2026-06-03,Biasa,Khusus,Setrika,7.9,39500
+491,Hamid,2026-06-03,Biasa,Reguler,Tidak Ada,4.0,28000
+492,Tety,2026-06-03,Biasa,Reguler,Tidak Ada,3.6,25000
+493,Shinta,2026-06-04,Biasa,Reguler,Tidak Ada,3.4,24000
+494,Rini Agraria,2026-06-04,Biasa,Reguler,Tidak Ada,8.0,56000
+495,Nisa,2026-06-04,Biasa,Reguler,Tidak Ada,4.7,33000
+496,Zulfa,2026-06-04,Biasa,Reguler,Tidak Ada,9.7,68000
+497,Ades,2026-06-04,Biasa,Reguler,Tidak Ada,10.0,70000
+498,Ades,2026-06-04,Satuan,Reguler,Tidak Ada,0.0,50000
+499,Ades,2026-06-04,Satuan,Reguler,Tidak Ada,0.0,30000
+500,Ades,2026-06-04,Satuan,Reguler,Tidak Ada,0.0,65000
+501,Ades,2026-06-04,Satuan,Reguler,Tidak Ada,0.0,81000
+502,Nainggolan,2026-06-04,Biasa,Khusus,Setrika,6.6,33000
+503,Isni,2026-06-04,Biasa,Khusus,Setrika,11.0,55000
+504,Iis,2026-06-04,Biasa,Reguler,Tidak Ada,7.6,53000
+505,Rio,2026-06-04,"Biasa, Satuan",Reguler,Setrika,10.0,95000
+506,Fani,2026-06-04,Biasa,Express,Tidak Ada,5.6,71000
+507,Kiki,2026-06-05,Biasa,Reguler,Tidak Ada,4.4,31000
+508,Tri,2026-06-05,Biasa,Reguler,Tidak Ada,6.6,46000
+509,Ewin,2026-06-05,Biasa,Reguler,Tidak Ada,4.1,29000
+510,Fadli,2026-06-05,Biasa,Reguler,Tidak Ada,7.4,52000
+511,Citra,2026-06-05,Biasa,Reguler,Tidak Ada,7.0,49000
+512,Husni,2026-06-05,"Biasa, Satuan",Reguler,Tidak Ada,7.0,73000
+513,Rohmat,2026-06-05,Biasa,Reguler,Tidak Ada,10.0,70000
+514,Ibnu,2026-06-05,Biasa,Khusus,Setrika,6.4,32000
+515,Hanif,2026-06-05,"Biasa, Satuan",Reguler,Tidak Ada,3.0,66000
+516,Febri,2026-06-06,Biasa,Reguler,Tidak Ada,9.2,64000
+517,Raedy,2026-06-06,Biasa,Reguler,Tidak Ada,5.7,40000
+518,Fajar Wisma,2026-06-06,Biasa,Reguler,Tidak Ada,6.3,44000
+519,Haniva,2026-06-06,"Biasa, Satuan",Reguler,Tidak Ada,9.6,77000
+520,Ana,2026-06-06,Satuan,Reguler,Tidak Ada,0.0,45000
+521,Anton,2026-06-06,Satuan,Reguler,Tidak Ada,0.0,120000
+522,Arum,2026-06-06,"Biasa, Satuan",Reguler,Tidak Ada,8.5,69000
+523,Tania,2026-06-06,Biasa,Reguler,Tidak Ada,5.4,27000
+524,Tety,2026-06-06,"Biasa, Satuan",Reguler,Tidak Ada,4.4,69000
+525,Mila,2026-06-06,"Biasa, Satuan",Reguler,Tidak Ada,7.0,69000
+526,Bona,2026-06-06,"Biasa, Satuan",Reguler,Tidak Ada,5.0,83000
+527,Herman,2026-06-06,Biasa,Reguler,Tidak Ada,7.0,49000
+528,Amar,2026-06-07,Biasa,Reguler,Tidak Ada,3.6,25000
+529,Faiz,2026-06-07,Biasa,Reguler,Tidak Ada,5.7,40000
+530,Agung,2026-06-07,Biasa,Reguler,Tidak Ada,3.6,25000
+531,Wahyu,2026-06-07,Biasa,Reguler,Tidak Ada,7.0,49000
+532,Mulia,2026-06-07,Biasa,Reguler,Tidak Ada,4.9,34000
+533,Rini Agraria,2026-06-07,Biasa,Reguler,Tidak Ada,6.2,44000
+534,Miftah,2026-06-07,Satuan,Khusus,Setrika,0.0,20000
+535,Peni,2026-06-07,"Biasa, Satuan",Reguler,Tidak Ada,7.4,67000
+536,Rizky,2026-06-07,Biasa,Reguler,Tidak Ada,5.4,38000
+537,Sahrul,2026-06-07,Biasa,Kilat,Tidak Ada,7.8,93000
+538,Abdul,2026-06-08,"Biasa, Satuan",Reguler,Tidak Ada,13.0,106000
+539,Safa,2026-06-08,Biasa,Reguler,Tidak Ada,5.4,38000
+540,Haniva,2026-06-08,Biasa,Reguler,Tidak Ada,6.8,48000
+541,Riza,2026-06-08,Biasa,Reguler,Tidak Ada,4.0,28000
+542,Bellia,2026-06-08,Biasa,Reguler,Tidak Ada,3.7,26000
+543,Rifhani,2026-06-08,Biasa,Reguler,Tidak Ada,4.8,34000
+544,Lukman,2026-06-08,Biasa,Reguler,Setrika,6.4,60000
+545,Irsyad,2026-06-08,Biasa,Reguler,Tidak Ada,5.2,40000
+546,Fajar Agraria,2026-06-08,Biasa,Kilat,Tidak Ada,8.5,102000
+547,Dimas,2026-06-08,Biasa,Reguler,Tidak Ada,9.7,68000
+548,Tety,2026-06-08,Biasa,Reguler,Tidak Ada,3.7,26000
+549,Vani,2026-06-08,Biasa,Reguler,Tidak Ada,6.0,42000
+550,Ewin,2026-06-08,"Biasa, Satuan",Reguler,Tidak Ada,3.2,53000
+551,Eceu,2026-06-08,Biasa,Reguler,Tidak Ada,7.6,53000
+552,Anton,2026-06-08,Biasa,Reguler,Tidak Ada,4.0,28000
+553,Riki,2026-06-08,Biasa,Reguler,Tidak Ada,8.4,58000
+554,Iis,2026-06-08,Biasa,Reguler,Tidak Ada,9.2,64000
+555,Taufiq,2026-06-08,"Biasa, Satuan",Reguler,Tidak Ada,11.0,92000
+556,Sari,2026-06-08,"Biasa, Satuan",Reguler,Tidak Ada,3.0,96000
+557,Nisa,2026-06-08,Biasa,Reguler,Tidak Ada,8.2,57000
+558,Dedi,2026-06-08,Biasa,Express,Tidak Ada,3.0,30000
+559,Tania,2026-06-08,Biasa,Khusus,Setrika,5.0,25000
+560,Tania,2026-06-08,Biasa,Khusus,Setrika Express,3.5,24000
+561,Febri,2026-06-08,"Biasa, Satuan",Reguler,Tidak Ada,4.2,60000
+562,Andra,2026-06-08,Biasa,Reguler,Tidak Ada,6.8,48000
+563,Intan,2026-06-08,Satuan,Reguler,Tidak Ada,0.0,40000
+564,Deni,2026-06-09,Biasa,Reguler,Tidak Ada,3.0,21000
+565,Roby,2026-06-09,Biasa,Reguler,Tidak Ada,11.3,91000
+566,Tri,2026-06-09,Biasa,Reguler,Tidak Ada,4.4,31000
+567,Vera,2026-06-09,Biasa,Reguler,Tidak Ada,4.3,30000
+568,Bagus,2026-06-09,Biasa,Khusus,Setrika,7.8,39000
+569,Indra,2026-06-09,Biasa,Kilat,Tidak Ada,3.0,36000
+570,Rini Agraria,2026-06-09,Biasa,Reguler,Tidak Ada,4.4,31000
+571,Yani,2026-06-09,Satuan,Reguler,Tidak Ada,0.0,92000
+572,Yadi,2026-06-09,Biasa,Reguler,Tidak Ada,7.4,52000
+573,Dede Kinderfield,2026-06-09,Satuan,Reguler,Tidak Ada,0.0,70000
+574,Cila,2026-06-09,Satuan,Reguler,Tidak Ada,0.0,24000
+575,Ilham,2026-06-09,"Biasa, Satuan",Reguler,Tidak Ada,18.0,141000
+576,Dinda,2026-06-09,Biasa,Reguler,Tidak Ada,6.0,42000
+577,Tety,2026-06-09,Biasa,Reguler,Tidak Ada,3.8,27000
+578,Jajang,2026-06-09,Biasa,Reguler,Tidak Ada,3.6,25000
+579,Franky,2026-06-09,Biasa,Reguler,Tidak Ada,4.0,28000
+580,Haris,2026-06-09,Biasa,Kilat,Tidak Ada,3.3,40000
+581,Adam,2026-06-09,Biasa,Reguler,Tidak Ada,11.3,79000
+582,Husni,2026-06-09,Biasa,Reguler,Tidak Ada,9.4,66000
+583,Adam Poni,2026-06-09,Biasa,Kilat,Tidak Ada,5.1,62000
+584,Purba,2026-06-09,Satuan,Reguler,Tidak Ada,0.0,35000
+585,Ana,2026-06-10,Satuan,Reguler,Tidak Ada,0.0,60000
+586,Destri,2026-06-10,Biasa,Reguler,Tidak Ada,4.8,35000
+587,Tety,2026-06-10,Biasa,Reguler,Tidak Ada,3.7,26000
+588,Martin,2026-06-10,Satuan,Reguler,Tidak Ada,0.0,119000
+589,Ibnu,2026-06-10,Biasa,Khusus,Setrika,9.4,47000
+590,Anton,2026-06-10,"Biasa, Satuan",Reguler,Tidak Ada,6.0,62000
+591,Eko,2026-06-10,Biasa,Khusus,Setrika,10.5,52500
+592,Rosita,2026-06-11,Satuan,Reguler,Tidak Ada,0.0,30000
+593,Herman,2026-06-11,"Biasa, Satuan",Reguler,Tidak Ada,5.2,56000
+594,Iis,2026-06-11,Biasa,Reguler,Tidak Ada,4.2,29000
+595,Shafa,2026-06-11,Biasa,Reguler,Tidak Ada,3.7,26000
+596,Sasongko,2026-06-11,"Biasa, Satuan",Reguler,Tidak Ada,3.0,36000
+597,Rizky,2026-06-11,Biasa,Reguler,Tidak Ada,3.7,26000
+598,Azhar,2026-06-11,Biasa,Reguler,Tidak Ada,7.0,49000
+599,Eko,2026-06-11,Satuan,Reguler,Tidak Ada,0.0,56000
+600,Fadli,2026-06-11,Biasa,Reguler,Tidak Ada,5.0,35000
+601,Zulfa,2026-06-11,Biasa,Reguler,Tidak Ada,11.3,79000
+602,Anton,2026-06-11,Biasa,Khusus,Setrika,6.6,33000
+603,Dedi,2026-06-11,Biasa,Express,Tidak Ada,3.0,30000
+604,Rere,2026-06-11,Satuan,Reguler,Tidak Ada,0.0,90000
+605,Memet,2026-06-12,Biasa,Reguler,Tidak Ada,3.0,21000
+606,Lutfi,2026-06-12,Biasa,Reguler,Tidak Ada,3.0,21000
+607,Fajar Agraria,2026-06-12,Biasa,Reguler,Tidak Ada,4.0,46000
+608,Raedy,2026-06-12,Biasa,Reguler,Tidak Ada,5.0,35000
+609,Nur,2026-06-12,Biasa,Reguler,Tidak Ada,5.0,35000
+610,Cila,2026-06-12,Satuan,Reguler,Tidak Ada,0.0,24000
+611,Shinta,2026-06-12,Biasa,Reguler,Tidak Ada,3.4,24000
+612,Anton,2026-06-12,"Biasa, Satuan",Reguler,Tidak Ada,4.3,54000
+613,Iwan,2026-06-12,Biasa,Reguler,Tidak Ada,3.0,21000
+614,Ata,2026-06-12,Biasa,Reguler,Tidak Ada,5.0,35000
+615,Tety,2026-06-12,Biasa,Reguler,Tidak Ada,3.3,23000
+616,Ibnu,2026-06-12,Biasa,Reguler,Tidak Ada,5.9,29500
+617,Nainggolan,2026-06-13,Biasa,Khusus,Setrika,8.0,40000
+618,Faisal,2026-06-13,Biasa,Kilat,Tidak Ada,5.5,66000
+619,Husni,2026-06-13,"Biasa, Satuan",Reguler,Tidak Ada,9.0,99000
+620,Fajar Wisma,2026-06-13,Biasa,Reguler,Tidak Ada,7.6,53000
+621,Abdul,2026-06-13,Biasa,Reguler,Tidak Ada,8.3,58000
+622,Citra,2026-06-13,Biasa,Reguler,Tidak Ada,5.6,40000
+623,Febri,2026-06-13,Biasa,Reguler,Tidak Ada,11.3,79000
+624,Mulia,2026-06-13,Biasa,Reguler,Tidak Ada,4.1,29000
+625,Sari,2026-06-13,Satuan,Reguler,Tidak Ada,0.0,25000
+626,Tety,2026-06-13,Satuan,Reguler,Tidak Ada,0.0,20000
+627,Peni,2026-06-13,Biasa,Reguler,Tidak Ada,5.2,36000
+628,Anton,2026-06-13,"Biasa, Satuan",Kilat,Tidak Ada,5.9,201000
+629,Dedi,2026-06-13,Biasa,Express,Tidak Ada,3.0,30000
+630,Deni,2026-06-13,Biasa,Reguler,Tidak Ada,3.0,21000
+631,Tri,2026-06-13,Biasa,Reguler,Tidak Ada,6.0,42000
+632,Zakaria,2026-06-13,Biasa,Reguler,Tidak Ada,10.0,70000
+633,Mia,2026-06-13,Biasa,Khusus,Setrika,8.6,43000
+634,Rini Agraria,2026-06-13,Biasa,Reguler,Tidak Ada,9.0,63000
+635,Salma,2026-06-13,Satuan,Reguler,Tidak Ada,0.0,50000
+636,Zakaria,2026-06-13,Biasa,Express,Tidak Ada,3.7,37000
+637,Hanif,2026-06-13,Biasa,Reguler,Tidak Ada,3.8,27000
+638,Arya,2026-06-13,"Biasa, Satuan",Reguler,Tidak Ada,8.0,66000
+639,Irsyad,2026-06-13,Biasa,Reguler,Tidak Ada,5.8,41000
+640,Bona,2026-06-13,Biasa,Reguler,Tidak Ada,5.2,37000
+641,Tania,2026-06-13,Biasa,Khusus,Setrika,6.4,32000
+642,Agung,2026-06-13,Biasa,Reguler,Tidak Ada,3.0,21000
+643,Rifhani,2026-06-13,Biasa,Kilat,Tidak Ada,5.0,60000
+644,Dewi,2026-06-13,Biasa,Reguler,Tidak Ada,3.7,26000
+645,Harim,2026-06-14,Biasa,Reguler,Tidak Ada,6.0,42000
+646,Rio,2026-06-14,Biasa,Reguler,Tidak Ada,8.0,46000
+647,Arum,2026-06-14,Biasa,Express,Tidak Ada,10.7,107000
+648,Tety,2026-06-14,Biasa,Reguler,Tidak Ada,3.6,25000
+649,Haniva,2026-06-14,Biasa,Express,Tidak Ada,10.3,102000
+650,Haniva,2026-06-14,Biasa,Kilat,Tidak Ada,3.0,45000
+651,Sasongko,2026-06-14,Biasa,Reguler,Tidak Ada,7.0,49000
+652,Tania,2026-06-14,Biasa,Reguler,Tidak Ada,4.4,22000
+653,Andra,2026-06-14,Biasa,Reguler,Tidak Ada,5.4,38000
+654,Iis,2026-06-14,Biasa,Reguler,Tidak Ada,6.0,42000
+655,Purba,2026-06-14,Satuan,Reguler,Tidak Ada,0.0,30000
+656,Isni,2026-06-14,Biasa,Reguler,Tidak Ada,5.8,29000
+657,Dimas,2026-06-14,Biasa,Reguler,Tidak Ada,6.4,45000
+658,Vani,2026-06-14,Biasa,Express,Tidak Ada,8.1,81000
+659,Wahyu,2026-06-14,Biasa,Reguler,Tidak Ada,5.0,35000
+660,Destri,2026-06-14,"Biasa, Satuan",Reguler,Tidak Ada,3.0,76000
+661,Vera,2026-06-14,Biasa,Reguler,Tidak Ada,5.0,35000
+662,Rohmat,2026-06-14,Biasa,Khusus,Setrika,9.0,45000
+663,Dahlia,2026-06-14,Satuan,Reguler,Tidak Ada,0.0,60000
+664,Ingo,2026-06-14,Satuan,Reguler,Tidak Ada,0.0,143000
+665,Dewi,2026-06-14,Satuan,Reguler,Tidak Ada,0.0,116000
+666,Ashar,2026-06-14,Biasa,Reguler,Tidak Ada,6.0,42000
+667,Toni,2026-06-14,Satuan,Reguler,Tidak Ada,0.0,30000
+668,Selfi,2026-06-14,Biasa,Khusus,Setrika,6.6,33000
+669,Martin,2026-06-14,Satuan,Reguler,Tidak Ada,0.0,196000
+670,Riki,2026-06-14,Biasa,Reguler,Tidak Ada,3.4,24000
+671,Tety,2026-06-15,Biasa,Reguler,Tidak Ada,4.6,32000
+672,Grace,2026-06-15,Biasa,Reguler,Tidak Ada,6.6,46000
+673,Zulfa,2026-06-15,Biasa,Express,Tidak Ada,5.6,56000
+674,Rere,2026-06-15,"Biasa, Satuan",Reguler,Tidak Ada,3.0,41000
+675,Pamuji,2026-06-15,Biasa,Khusus,Setrika,6.8,34000
+676,Faiz,2026-06-15,"Biasa, Satuan",Reguler,Tidak Ada,3.0,64000
+677,Intan,2026-06-15,Satuan,Reguler,Tidak Ada,0.0,95000
+678,Franky,2026-06-15,Biasa,Reguler,Tidak Ada,3.0,21000
+679,Anton,2026-06-15,Satuan,Reguler,Tidak Ada,0.0,160000
+680,Tania,2026-06-15,Biasa,Khusus,Setrika,4.8,24000
+681,Manan,2026-06-15,Satuan,Kilat,Tidak Ada,0.0,75000
+682,Taufik,2026-06-15,Biasa,Reguler,Tidak Ada,13.0,91000
+683,Robby,2026-06-16,Biasa,Reguler,Tidak Ada,11.4,80000
+684,Octo,2026-06-16,Biasa,Express,Tidak Ada,13.4,124000
+685,Ana,2026-06-16,Satuan,Reguler,Tidak Ada,0.0,170000
+686,Ewin,2026-06-16,Biasa,Reguler,Tidak Ada,4.0,28000
+687,Bagus,2026-06-16,Biasa,Khusus,Setrika,10.2,51000
+688,Sasongko,2026-06-16,"Biasa, Satuan",Reguler,Tidak Ada,3.0,36000
+689,Budi,2026-06-16,Satuan,Reguler,Tidak Ada,0.0,111000
+690,Rini Agraria,2026-06-16,Biasa,Reguler,Tidak Ada,5.8,44000
+691,Nisa,2026-06-16,Biasa,Reguler,Tidak Ada,6.0,42000
+692,Wahyu,2026-06-16,Biasa,Reguler,Tidak Ada,3.4,24000
+693,Ani,2026-06-16,Biasa,Reguler,Tidak Ada,3.3,23000
+694,Nur,2026-06-16,Biasa,Express,Tidak Ada,3.0,30000
+695,Febri,2026-06-16,"Biasa, Satuan",Express,Tidak Ada,5.0,55000
+696,Rere,2026-06-16,"Biasa, Satuan",Reguler,Tidak Ada,6.5,55000
+697,Citra,2026-06-16,"Biasa, Satuan",Reguler,Tidak Ada,5.5,62500
+698,Dinda,2026-06-16,"Biasa, Satuan",Reguler,Tidak Ada,6.0,63000
+699,Rizky,2026-06-16,Biasa,Reguler,Tidak Ada,4.0,28000
+700,Ibnu,2026-06-16,Biasa,Khusus,Setrika,6.7,33500
+701,Iis,2026-06-16,Satuan,Reguler,Tidak Ada,0.0,255000
+702,Ani,2026-06-16,Biasa,Khusus,Setrika,6.9,34500
+703,Iwan,2026-06-16,Biasa,Reguler,Tidak Ada,3.0,21000
+704,Husni,2026-06-17,Biasa,Express,Tidak Ada,7.7,77000
+705,Abdul,2026-06-17,Biasa,Express,Tidak Ada,8.5,100000
+706,Riza,2026-06-17,Biasa,Express,Tidak Ada,6.3,75600
+707,Bellia,2026-06-17,Biasa,Express,Tidak Ada,4.5,45000
+708,Rifhani,2026-06-17,Biasa,Express,Tidak Ada,3.2,32000
+709,Deni,2026-06-17,Biasa,Express,Tidak Ada,3.0,30000
+710,Fajar Agraria,2026-06-17,Biasa,Reguler,Tidak Ada,9.0,135000
+711,Hanif,2026-06-17,Biasa,Express,Tidak Ada,3.0,30000
+712,Amar,2026-06-17,Biasa,Express,Tidak Ada,4.5,45000
+713,Shafa,2026-06-17,Biasa,Express,Tidak Ada,4.7,47000
+714,Nainggolan,2026-06-17,Biasa,Express,Tidak Ada,5.6,40000
+715,Herman,2026-06-17,Biasa,Express,Tidak Ada,4.0,95000
+716,Tety,2026-06-17,Biasa,Express,Tidak Ada,4.2,42000
+717,Martin,2026-06-17,"Biasa, Satuan",Reguler,Tidak Ada,6.5,85000
+718,Destri,2026-06-17,Satuan,Reguler,Tidak Ada,0.0,50000
+719,Peni,2026-06-17,"Biasa, Satuan",Reguler,Setrika,4.6,56000
+720,Nisa,2026-06-17,"Biasa, Satuan",Reguler,Tidak Ada,8.0,150000
+721,Husni,2026-06-17,"Biasa, Satuan",Reguler,Tidak Ada,5.6,56000
+722,Ana,2026-06-17,Biasa,Express,Tidak Ada,5.3,53000
+723,Salma,2026-06-17,"Biasa, Satuan",Reguler,Tidak Ada,6.0,140000
+724,Raedy,2026-06-17,Biasa,Reguler,Tidak Ada,5.0,60000
+725,Edi,2026-06-17,Biasa,Express,Tidak Ada,3.0,30000
+726,Irsyad,2026-06-17,Biasa,Express,Tidak Ada,5.8,58000
+727,Taufik,2026-06-24,Biasa,Express,Tidak Ada,10.8,108000
+728,Nisa,2026-06-24,Biasa,Express,Tidak Ada,8.4,84000
+729,Rini Agraria,2026-06-24,Biasa,Express,Tidak Ada,5.8,58000
+730,Tety,2026-06-24,Biasa,Express,Tidak Ada,5.4,54000
+731,Eceu,2026-06-24,Biasa,Express,Tidak Ada,6.0,60000
+732,Selfi,2026-06-24,Biasa,Express,Tidak Ada,7.0,70000
+733,Selfi,2026-06-24,Biasa,Khusus,Setrika Express,7.0,49000
+734,Husni,2026-06-24,Biasa,Express,Tidak Ada,7.7,77000
+735,Sari,2026-06-24,"Biasa, Satuan",Reguler,Tidak Ada,14.0,180000
+736,Febri,2026-06-24,"Biasa, Satuan",Reguler,Tidak Ada,9.6,156000
+737,Mila,2026-06-24,Biasa,Express,Tidak Ada,5.8,58000
+738,Ana,2026-06-24,Biasa,Khusus,Setrika Express,8.2,57000
+739,Herman,2026-06-25,"Biasa, Satuan",Reguler,Tidak Ada,11.8,168000
+740,Dimas,2026-06-25,Biasa,Reguler,Tidak Ada,7.8,54000
+741,Husni,2026-06-25,Biasa,Express,Tidak Ada,7.8,78000
+742,Zulfa,2026-06-25,Biasa,Express,Tidak Ada,4.5,45000
+743,Irsyad,2026-06-25,Biasa,Reguler,Tidak Ada,4.5,40000
+744,Ewin,2026-06-25,"Biasa, Satuan",Reguler,Tidak Ada,8.0,125000
+745,Toni,2026-06-25,Biasa,Khusus,Setrika Kilat,14.0,140000
+746,Tania,2026-06-25,Biasa,Khusus,Setrika Express,7.0,49000
+747,Tri,2026-06-25,Biasa,Express,Tidak Ada,8.5,85000
+748,Deni,2026-06-26,Biasa,Reguler,Tidak Ada,3.0,21000
+749,Abdul,2026-06-26,Biasa,Reguler,Tidak Ada,14.4,101000
+750,Citra,2026-06-26,Biasa,Reguler,Tidak Ada,9.3,65000
+751,Robby,2026-06-26,Biasa,Reguler,Tidak Ada,15.0,105000
+752,Iwan,2026-06-26,Biasa,Reguler,Charge,3.0,31000
+753,Bagus,2026-06-26,Biasa,Khusus,Setrika,15.0,75000
+754,Rini Agraria,2026-06-26,Biasa,Reguler,Tidak Ada,7.7,54000
+755,Sasongko,2026-06-26,Biasa,Reguler,Tidak Ada,9.0,63000
+756,Rohmat,2026-06-26,Biasa,Reguler,Tidak Ada,16.0,112000
+757,Tania,2026-06-26,Biasa,Khusus,Setrika,6.8,34000
+758,Mia,2026-06-26,"Biasa, Satuan",Reguler,Tidak Ada,6.3,59000
+759,Cila,2026-06-26,Satuan,Reguler,Tidak Ada,0.0,48000
+760,Marsita,2026-06-26,"Biasa, Satuan",Reguler,Tidak Ada,4.0,43000
+761,Helvah,2026-06-26,"Biasa, Satuan",Express,Tidak Ada,8.9,89000
+762,Pamuji,2026-06-27,Satuan,Reguler,Setrika,0.0,76000
+763,Rizky,2026-06-27,Biasa,Reguler,Tidak Ada,6.7,47000
+764,Andra,2026-06-27,Biasa,Reguler,Tidak Ada,6.8,48000
+765,Ana,2026-06-27,Satuan,Reguler,Tidak Ada,0.0,110000
+766,Raedy,2026-06-27,Biasa,Reguler,Tidak Ada,5.8,40000
+767,Iis,2026-06-27,Biasa,Reguler,Setrika,13.4,78000
+768,Harry,2026-06-27,Biasa,Reguler,Tidak Ada,6.7,47000
+769,Hanif,2026-06-27,Biasa,Reguler,Tidak Ada,3.0,21000
+770,Bona,2026-06-27,Biasa,Reguler,Tidak Ada,7.7,54000
+771,Ades,2026-06-28,Biasa,Khusus,Setrika,12.0,60000
+772,Fadil,2026-06-28,Satuan,Reguler,Tidak Ada,0.0,30000
+773,Ades,2026-06-28,Satuan,Reguler,Tidak Ada,0.0,55000
+774,Ades,2026-06-28,"Biasa, Satuan",Reguler,Tidak Ada,4.0,43000
+775,Ades,2026-06-28,Biasa,Reguler,Tidak Ada,5.8,41000
+776,Ades,2026-06-28,Satuan,Reguler,Tidak Ada,0.0,60000
+777,Mulia,2026-06-28,Biasa,Reguler,Tidak Ada,3.2,22000
+778,Herman,2026-06-28,Satuan,Reguler,Cuci Kering,0.0,25000
+779,Nainggolan,2026-06-28,Biasa,Khusus,Setrika,8.0,40000
+780,Taufik,2026-06-28,Biasa,Reguler,Tidak Ada,7.8,54000
+781,Peni,2026-06-28,Biasa,Reguler,Tidak Ada,7.3,52000
+782,Ibnu,2026-06-28,Satuan,Reguler,Tidak Ada,0.0,75000
+783,Zainatul,2026-06-28,Biasa,Reguler,Tidak Ada,3.0,21000
+784,Arum,2026-06-28,"Biasa, Satuan",Reguler,Tidak Ada,10.6,89000
+785,Febri,2026-06-28,Biasa,Reguler,Tidak Ada,7.4,52000
+786,Rini Wisma,2026-06-28,Biasa,Reguler,Tidak Ada,7.7,54000
+787,Mustofa,2026-06-28,Satuan,Reguler,Tidak Ada,0.0,65000
+788,Bellia,2026-06-28,"Biasa, Satuan",Reguler,Tidak Ada,3.0,36000
+789,Riza,2026-06-28,Biasa,Reguler,Tidak Ada,4.0,28000
+790,Amar,2026-06-28,Biasa,Reguler,Tidak Ada,4.0,28000
+791,Vera,2026-06-29,Biasa,Reguler,Tidak Ada,6.2,43000
+792,Ana,2026-06-29,Satuan,Reguler,Tidak Ada,0.0,79000
+793,Deni,2026-06-29,Biasa,Reguler,Tidak Ada,3.0,21000
+794,Sasongko,2026-06-29,Biasa,Reguler,Tidak Ada,6.0,42000
+795,Irsyad,2026-06-29,Biasa,Reguler,Tidak Ada,5.3,37000
+796,Franky,2026-06-29,Biasa,Reguler,Tidak Ada,4.6,32000
+797,Rere,2026-06-29,"Biasa, Satuan",Reguler,Tidak Ada,8.0,111000
+798,Hanifa,2026-06-29,Biasa,Reguler,Tidak Ada,6.3,44000
+799,Ewin,2026-06-29,"Biasa, Satuan",Reguler,Tidak Ada,7.4,62000
+800,Martin,2026-06-29,Biasa,Reguler,Tidak Ada,7.7,180000
+801,Toni,2026-06-29,Satuan,Reguler,Tidak Ada,0.0,45000
+802,Tania,2026-06-29,"Biasa, Satuan",Reguler,Tidak Ada,4.6,44000
+803,Eni,2026-06-29,Satuan,Reguler,Tidak Ada,0.0,250000
+804,Sdn 07,2026-06-29,Biasa,Reguler,Tidak Ada,7.0,49000
+805,Yani,2026-06-30,Satuan,Reguler,Tidak Ada,0.0,180000
+806,Adam,2026-06-30,Biasa,Reguler,Tidak Ada,9.0,63000
+807,Ana,2026-06-30,Satuan,Reguler,Setrika,0.0,85000
+808,Dinda,2026-06-30,Biasa,Reguler,Tidak Ada,8.0,56000
+809,Rere,2026-06-30,Satuan,Reguler,Tidak Ada,0.0,169000
+810,Destri,2026-06-30,"Biasa, Satuan",Reguler,Tidak Ada,3.6,45000
+811,Nisa,2026-06-30,Biasa,Reguler,Tidak Ada,11.0,77000
+812,Ani,2026-06-30,Biasa,Reguler,Tidak Ada,3.4,24000
+813,Ilham,2026-06-30,Biasa,Reguler,Tidak Ada,10.3,72000
+814,Iva Pandu,2026-06-30,Biasa,Reguler,Tidak Ada,5.7,40000
+815,Anton,2026-06-30,"Biasa, Satuan",Reguler,Tidak Ada,4.6,76000
+816,Iis,2026-06-30,Biasa,Reguler,Tidak Ada,4.0,28000
+817,Husni,2026-06-30,Biasa,Reguler,Tidak Ada,9.5,66000
+818,Ibnu,2026-06-30,Satuan,Khusus,Setrika,0.0,55000
+819,Martin,2026-06-30,Satuan,Reguler,Tidak Ada,0.0,75000
+820,Febri,2026-06-30,Biasa,Reguler,Tidak Ada,6.0,42000
+821,Ana,2026-06-30,Biasa,Khusus,Setrika,5.2,26000
+822,Gito 87,2026-06-30,Biasa,Reguler,Tidak Ada,4.6,32000
+823,Herman,2026-06-30,Biasa,Reguler,Tidak Ada,7.0,49000
+824,Dimas,2026-06-30,Biasa,Reguler,Tidak Ada,6.3,44000
+825,Yusuf,2026-06-30,"Biasa, Satuan",Reguler,Tidak Ada,3.0,136000
+826,Eni,2026-06-30,Biasa,Reguler,Tidak Ada,3.0,21000
+827,Shafa,2026-06-30,Biasa,Reguler,Tidak Ada,5.7,40000
+828,Nia,2026-07-01,"Biasa, Satuan",Reguler,Tidak Ada,7.9,105000
+829,Sasongko,2026-07-01,Biasa,Reguler,Tidak Ada,3.0,21000
+830,Bagus,2026-07-01,Biasa,Khusus,Setrika,7.6,46000
+831,Nisa,2026-07-01,"Biasa, Satuan",Reguler,Tidak Ada,6.6,61000
+832,Dimas,2026-07-01,"Biasa, Satuan",Reguler,Tidak Ada,10.0,80000
+833,Zakaria,2026-07-02,Biasa,Reguler,Tidak Ada,14.0,98000
+834,Andika,2026-07-02,Biasa,Express,Tidak Ada,4.5,45000
+835,Bima,2026-07-02,Satuan,Reguler,Tidak Ada,0.0,40000
+836,Deni,2026-07-02,Biasa,Reguler,Tidak Ada,7.6,53000
+837,Lintang,2026-07-02,"Biasa, Satuan",Reguler,Tidak Ada,5.3,62000
+838,Nur,2026-07-02,"Biasa, Satuan",Reguler,Tidak Ada,8.0,81000
+839,Yani,2026-07-02,Satuan,Reguler,Tidak Ada,0.0,35000
+840,Anton,2026-07-02,Satuan,Reguler,Tidak Ada,0.0,85000
+841,Sandra,2026-07-02,"Biasa, Satuan",Reguler,Tidak Ada,5.9,86000
+842,Vika,2026-07-02,Biasa,Reguler,Tidak Ada,6.6,46000
+843,Citra,2026-07-02,Biasa,Reguler,Treatment,5.0,45000
+844,Ingo,2026-07-02,Biasa,Express,Treatment,7.3,87000
+845,Tania,2026-07-02,Biasa,Khusus,Setrika,8.4,51000
+846,Ani,2026-07-02,Biasa,Reguler,Tidak Ada,5.7,40000
+847,Sarah,2026-07-02,Biasa,Reguler,Tidak Ada,3.0,21000
+848,Mila,2026-07-02,"Biasa, Satuan",Reguler,Tidak Ada,4.0,42000
+849,Tety,2026-07-02,Satuan,Reguler,Tidak Ada,0.0,45000
+850,Herman,2026-07-03,Biasa,Reguler,Tidak Ada,13.6,95000
+851,Iis,2026-07-03,Biasa,Reguler,Tidak Ada,7.8,54000
+852,Nisa,2026-07-03,Satuan,Reguler,Tidak Ada,0.0,56000
+853,Sahrul,2026-07-03,Biasa,Reguler,Tidak Ada,7.3,51000
+854,Febri,2026-07-03,Biasa,Reguler,Tidak Ada,8.2,57000
+855,Abdul,2026-07-03,Biasa,Reguler,Tidak Ada,11.5,81000
+856,Dessy,2026-07-03,Biasa,Reguler,Tidak Ada,3.2,23000
+857,Ingo,2026-07-03,Satuan,Reguler,Tidak Ada,0.0,55000
+858,Husni,2026-07-03,"Biasa, Satuan",Reguler,Tidak Ada,11.6,109000
+859,Bona,2026-07-03,Biasa,Reguler,Tidak Ada,7.2,43000
+860,Bona,2026-07-03,Biasa,Reguler,Tidak Ada,4.5,31000
+861,Salma,2026-07-04,Biasa,Reguler,Tidak Ada,6.0,42000
+862,Mulia,2026-07-04,Biasa,Reguler,Tidak Ada,3.7,26000
+863,Riza,2026-07-04,Biasa,Reguler,Tidak Ada,4.7,33000
+864,Bellia,2026-07-04,Biasa,Reguler,Tidak Ada,4.7,33000
+865,Anton,2026-07-04,Biasa,Reguler,Tidak Ada,3.0,36000
+866,Herman,2026-07-04,Satuan,Reguler,Tidak Ada,0.0,20000
+867,Rizky,2026-07-04,Biasa,Reguler,Tidak Ada,5.6,39000
+868,Tri,2026-07-04,Biasa,Kilat,Tidak Ada,4.6,55000
+869,Tri,2026-07-04,Satuan,Reguler,Tidak Ada,0.0,40000
+870,Sasongko,2026-07-04,Biasa,Reguler,Tidak Ada,3.0,31000
+871,Manan,2026-07-04,Biasa,Kilat,Tidak Ada,3.0,36000
+872,Fajar Wisma,2026-07-04,Biasa,Express,Tidak Ada,5.5,55000
+873,Rere,2026-07-04,"Biasa, Satuan",Reguler,Tidak Ada,4.8,64000
+874,Vani,2026-07-04,Biasa,Reguler,Tidak Ada,7.5,52000
+875,Deni,2026-07-04,Biasa,Reguler,Tidak Ada,11.7,82000
+876,Arya,2026-07-04,Biasa,Reguler,Tidak Ada,3.0,21000
+877,Rini Agraria,2026-07-04,Biasa,Reguler,Tidak Ada,7.5,53000
+878,Nisa,2026-07-04,Biasa,Reguler,Tidak Ada,7.0,49000
+879,Tety,2026-07-04,Biasa,Reguler,Tidak Ada,3.0,21000
+880,Anton,2026-07-04,"Biasa, Satuan",Express,Tidak Ada,4.1,83000
+881,Irsyad,2026-07-04,Biasa,Reguler,Tidak Ada,5.3,37000
+882,Cila,2026-07-04,Satuan,Reguler,Tidak Ada,0.0,28000
+883,Arin,2026-07-05,Biasa,Reguler,Tidak Ada,13.0,105000
+884,Taufik,2026-07-05,"Biasa, Satuan",Reguler,Tidak Ada,5.0,35000
+885,Iis,2026-07-05,Biasa,Reguler,Tidak Ada,3.8,26000
+886,Tety,2026-07-05,Biasa,Reguler,Tidak Ada,6.3,44000
+887,Sandra,2026-07-05,Biasa,Reguler,Tidak Ada,6.3,44000
+888,Ewin,2026-07-05,"Biasa, Satuan",Reguler,Tidak Ada,3.7,41000
+889,Rere,2026-07-05,"Biasa, Satuan",Reguler,Tidak Ada,3.0,46000
+890,Raedy,2026-07-05,"Biasa, Satuan",Reguler,Tidak Ada,5.6,60000
+891,Deni,2026-07-05,Biasa,Reguler,Tidak Ada,10.1,71000
+892,Herman,2026-07-05,Biasa,Reguler,Tidak Ada,6.0,42000
+893,Uncle,2026-07-05,Biasa,Reguler,Tidak Ada,6.7,47000
+894,Desiri,2026-07-05,Satuan,Reguler,Tidak Ada,0.0,25000
+895,Hari,2026-07-05,"Biasa, Satuan",Reguler,Tidak Ada,10.8,91000
+896,William,2026-07-06,Biasa,Reguler,Tidak Ada,6.0,32000
+897,Mia,2026-07-06,"Biasa, Satuan",Reguler,Tidak Ada,6.0,67000
+898,Ima,2026-07-06,Satuan,Reguler,Tidak Ada,0.0,65000
+899,Destri,2026-07-06,Satuan,Reguler,Tidak Ada,0.0,15000
+900,Rini Agraria,2026-07-06,Satuan,Reguler,Tidak Ada,0.0,50000
+901,Audra,2026-07-06,Biasa,Reguler,Tidak Ada,6.7,47000
+902,Tri,2026-07-06,Biasa,Reguler,Tidak Ada,8.5,60000
+903,Iwan,2026-07-06,Biasa,Reguler,Tidak Ada,3.0,21000
+904,Faiz,2026-07-06,Biasa,Reguler,Tidak Ada,6.3,44000
+905,Martin,2026-07-06,"Biasa, Satuan",Reguler,Tidak Ada,10.0,188000
+906,Vika,2026-07-06,Biasa,Reguler,Tidak Ada,8.5,59000
+907,Fadli,2026-07-06,Biasa,Reguler,Tidak Ada,7.5,52000
+908,Syafa,2026-07-06,Biasa,Reguler,Tidak Ada,5.7,40000
+909,Ingo,2026-07-06,"Biasa, Satuan",Reguler,Tidak Ada,4.2,85000
+910,Manan,2026-07-06,"Biasa, Satuan",Kilat,Tidak Ada,3.0,46000
+911,Yani,2026-07-06,Satuan,Reguler,Tidak Ada,0.0,14000
+912,Bagus,2026-07-06,Biasa,Khusus,Setrika,11.7,70000
+913,Pamuji,2026-07-07,Biasa,Khusus,Setrika,5.2,31000
+914,Tania,2026-07-07,Biasa,Khusus,Setrika,6.2,37000
+915,Husni,2026-07-07,"Biasa, Satuan",Reguler,Tidak Ada,8.0,66000
+916,Dinda,2026-07-07,Biasa,Reguler,Tidak Ada,5.6,39000
+917,Rere,2026-07-07,"Biasa, Satuan",Reguler,Tidak Ada,5.3,52000
+918,Dimas,2026-07-07,Biasa,Reguler,Tidak Ada,8.0,56000
+919,Rio,2026-07-07,Biasa,Reguler,Tidak Ada,4.2,25000
+920,Tety,2026-07-07,"Biasa, Satuan",Reguler,Tidak Ada,3.7,26000
+921,Anton,2026-07-07,"Biasa, Satuan",Reguler,Tidak Ada,6.0,84000
+922,Herman,2026-07-07,Biasa,Reguler,Tidak Ada,9.3,65000
+923,Deni,2026-07-07,Biasa,Reguler,Tidak Ada,6.6,45000
+924,Ibnu,2026-07-07,Biasa,Khusus,Setrika,13.0,78000
+925,Toni,2026-07-07,Satuan,Reguler,Tidak Ada,0.0,65000
+926,Purba,2026-07-07,Satuan,Reguler,Tidak Ada,0.0,60000
+927,Fajar Agraria,2026-07-08,Biasa,Kilat,Tidak Ada,10.6,128000
+928,Rere,2026-07-08,Biasa,Reguler,Treatment,3.6,35000
+929,Destri,2026-07-08,Satuan,Reguler,Tidak Ada,0.0,85000
+930,Deni,2026-07-08,"Biasa, Satuan",Reguler,Tidak Ada,7.2,75000
+931,Ani,2026-07-08,Biasa,Reguler,Tidak Ada,5.7,40000
+932,Rizky,2026-07-08,Biasa,Reguler,Tidak Ada,3.9,27000
+933,Mansita,2026-07-08,Satuan,Reguler,Tidak Ada,0.0,12000
+934,Sandra,2026-07-08,Biasa,Reguler,Tidak Ada,3.7,26000
+935,Vira,2026-07-08,Biasa,Reguler,Tidak Ada,7.5,82500
+936,Sari,2026-07-08,Biasa,Reguler,Tidak Ada,7.3,96000
+937,Sasongko,2026-07-09,"Biasa, Satuan",Reguler,Tidak Ada,3.0,46000
+938,Febri,2026-07-09,Biasa,Reguler,Tidak Ada,8.0,56000
+939,Rere,2026-07-09,"Biasa, Satuan",Reguler,Tidak Ada,4.2,60000
+940,Eceu,2026-07-09,Biasa,Reguler,Tidak Ada,8.0,56000
+941,Citra,2026-07-09,Biasa,Reguler,Treatment,6.2,54000
+942,Dessy,2026-07-09,Biasa,Reguler,Tidak Ada,4.2,29000
+943,Herman,2026-07-09,"Biasa, Satuan",Reguler,Tidak Ada,4.6,95000
+944,Tri,2026-07-09,Biasa,Kilat,Tidak Ada,3.0,36000
+945,Tri,2026-07-09,Satuan,Reguler,Tidak Ada,0.0,130000
+946,Revan,2026-07-09,Biasa,Reguler,Tidak Ada,8.7,61000
+947,Bona,2026-07-09,Biasa,Khusus,Setrika,5.0,30000
+948,Rini Agraria,2026-07-09,Biasa,Reguler,Tidak Ada,7.4,52000
+949,Nisa,2026-07-09,Biasa,Reguler,Tidak Ada,10.6,74000
+950,Rifhani,2026-07-10,Biasa,Reguler,Tidak Ada,6.5,45000
+951,Tety,2026-07-10,Biasa,Reguler,Tidak Ada,3.6,25000
+952,Iis,2026-07-10,Biasa,Reguler,Tidak Ada,6.7,47000
+953,Ilham,2026-07-10,Biasa,Reguler,Tidak Ada,13.0,91000
+954,Abdul,2026-07-10,Biasa,Reguler,Tidak Ada,8.3,58000
+955,Uika,2026-07-10,Biasa,Reguler,Tidak Ada,7.7,54000
+956,Rere,2026-07-10,"Biasa, Satuan",Reguler,Tidak Ada,3.2,66000
+957,Raedy,2026-07-10,Biasa,Reguler,Tidak Ada,4.2,29000
+958,Husni,2026-07-10,Satuan,Reguler,Tidak Ada,0.0,77000
+959,Anton,2026-07-10,Satuan,Reguler,Tidak Ada,0.0,63000
+960,Eko,2026-07-10,Biasa,Khusus,Setrika,13.6,82000
+961,Hari,2026-07-10,Biasa,Reguler,Tidak Ada,7.2,50000
+962,Bona,2026-07-11,"Biasa, Satuan",Reguler,Tidak Ada,6.5,105500
+963,Mulia,2026-07-11,Biasa,Reguler,Tidak Ada,3.0,21000
+964,Wahyu,2026-07-11,Biasa,Reguler,Tidak Ada,10.0,70000
+965,Fajar Wisma,2026-07-11,Biasa,Kilat,Tidak Ada,5.6,56000
+966,Vani,2026-07-11,Biasa,Reguler,Tidak Ada,8.0,56000
+967,Arin,2026-07-11,Biasa,Reguler,Tidak Ada,3.0,21000
+968,Tania,2026-07-11,Biasa,Khusus,Setrika,5.7,34000
+969,Deni,2026-07-11,Biasa,Reguler,Tidak Ada,8.5,60000
+970,Lukman,2026-07-11,Biasa,Khusus,Setrika,6.3,37500
+971,Taufik,2026-07-11,Biasa,Reguler,Tidak Ada,11.0,77000
+972,Deni,2026-07-12,Biasa,Reguler,Tidak Ada,12.3,86000
+973,Isni,2026-07-12,Biasa,Khusus,Setrika,9.9,59000
+974,Mia,2026-07-12,Biasa,Reguler,Tidak Ada,7.0,49000
+975,Mila,2026-07-12,"Biasa, Satuan",Reguler,Tidak Ada,7.0,63000
+976,Uncle,2026-07-12,Biasa,Reguler,Tidak Ada,4.6,32000
+977,Ibnu,2026-07-12,Satuan,Reguler,Tidak Ada,0.0,123000
+978,Hanif,2026-07-12,Biasa,Reguler,Tidak Ada,4.0,28000
+979,Tety,2026-07-12,Biasa,Reguler,Tidak Ada,4.2,29000
+980,Andra,2026-07-12,Biasa,Reguler,Tidak Ada,7.0,49000
+981,Yusuf,2026-07-12,"Biasa, Satuan",Reguler,Tidak Ada,6.0,108000
+982,Yani,2026-07-12,Satuan,Reguler,Tidak Ada,0.0,35000
+983,Herman,2026-07-12,Biasa,Reguler,Tidak Ada,6.5,45000
+984,Vera,2026-07-12,Biasa,Reguler,Tidak Ada,9.2,64000
+985,Aldin,2026-07-12,Satuan,Reguler,Tidak Ada,0.0,15000
+986,Bella,2026-07-12,Biasa,Reguler,Tidak Ada,5.0,35000
+987,Riza,2026-07-12,Biasa,Reguler,Tidak Ada,4.8,33000
+988,Dedi,2026-07-12,Biasa,Reguler,Tidak Ada,4.3,30000
+989,Fadil,2026-07-12,Biasa,Kilat,Tidak Ada,6.7,67500
+990,Fiki,2026-07-12,Biasa,Kilat,Tidak Ada,4.0,47500
+991,Anton,2026-07-12,"Biasa, Satuan",Reguler,Tidak Ada,4.0,42000
+992,Tania,2026-07-13,Biasa,Khusus,Setrika,4.0,24000
+993,Irsyad,2026-07-13,Biasa,Reguler,Tidak Ada,9.3,65000
+994,Pamuji,2026-07-13,Biasa,Khusus,Setrika,3.8,23000
+995,Arya,2026-07-13,Biasa,Reguler,Tidak Ada,3.7,26000
+996,Tety,2026-07-13,Biasa,Reguler,Tidak Ada,3.4,24000
+997,Rini Agraria,2026-07-13,Biasa,Reguler,Tidak Ada,5.0,35000
+998,Dimas,2026-07-13,Biasa,Reguler,Tidak Ada,6.9,48000
+999,Rizky,2026-07-13,Biasa,Reguler,Tidak Ada,5.5,39000
+1000,Dinda,2026-07-13,Biasa,Reguler,Tidak Ada,6.3,44000
+1001,Sandra,2026-07-13,"Biasa, Satuan",Reguler,Tidak Ada,5.2,61000
+1002,Raedy,2026-07-13,Biasa,Reguler,Tidak Ada,4.7,30000
+1003,Tri,2026-07-13,Satuan,Reguler,Tidak Ada,0.0,60000
+1004,Rohmat,2026-07-13,Biasa,Reguler,Tidak Ada,14.0,98000
+1005,Ani,2026-07-13,Biasa,Reguler,Tidak Ada,4.5,32000
+1006,Anton,2026-07-13,Satuan,Express,Tidak Ada,0.0,180000
+1007,Ades,2026-07-13,Biasa,Reguler,Tidak Ada,10.0,70000
+1008,Ades,2026-07-13,Satuan,Reguler,Tidak Ada,0.0,50000
+1009,Ades,2026-07-13,Satuan,Reguler,Tidak Ada,0.0,45000
+1010,Husni,2026-07-13,Biasa,Reguler,Tidak Ada,6.0,42000
+1011,Ibnu,2026-07-13,Biasa,Khusus,Setrika,6.7,40000
+1012,Faiz,2026-07-13,Biasa,Reguler,Tidak Ada,6.0,42000
+1013,Zakaria,2026-07-14,Biasa,Express,Tidak Ada,3.0,36000
+1014,Febri,2026-07-14,Biasa,Reguler,Tidak Ada,9.0,63000
+1015,Martin,2026-07-14,"Biasa, Satuan",Reguler,Tidak Ada,7.6,131000
+1016,Tania,2026-07-14,Biasa,Khusus,Setrika,5.4,33000
+1017,Tania,2026-07-14,Satuan,Reguler,Tidak Ada,0.0,120000
+1018,Budi,2026-07-14,Satuan,Reguler,Tidak Ada,0.0,42500
+1019,Tri,2026-07-14,"Biasa, Satuan",Express,Tidak Ada,3.0,131000
+1020,Tri,2026-07-14,Biasa,Reguler,Tidak Ada,3.0,21000
+1021,Tri,2026-07-14,Satuan,Reguler,Tidak Ada,0.0,40000
+1022,Iis,2026-07-14,Biasa,Reguler,Tidak Ada,5.9,41000
+1023,Tri,2026-07-14,Biasa,Reguler,Tidak Ada,8.0,56000
+1024,Deni,2026-07-15,Biasa,Reguler,Tidak Ada,11.0,77000
+1025,Hadi,2026-07-15,"Biasa, Satuan",Reguler,Tidak Ada,15.0,120000
+1026,Deni,2026-07-15,Biasa,Reguler,Tidak Ada,10.3,72000
+1027,Adam,2026-07-15,Biasa,Reguler,Tidak Ada,10.0,70000
+1028,Sasongko,2026-07-15,Biasa,Reguler,Treatment,6.0,52000
+1029,Rere,2026-07-15,Biasa,Reguler,Treatment,8.1,67000
+1030,Vika,2026-07-15,Biasa,Reguler,Tidak Ada,10.3,72000
+1031,Octo,2026-07-15,"Biasa, Satuan",Reguler,Tidak Ada,12.0,147000
+1032,Hani,2026-07-16,Biasa,Reguler,Tidak Ada,6.2,43000
+1033,William,2026-07-16,"Biasa, Satuan",Reguler,Tidak Ada,4.0,43000
+1034,Salma,2026-07-16,Satuan,Reguler,Tidak Ada,0.0,60000
+1035,Herman,2026-07-16,Satuan,Reguler,Tidak Ada,0.0,56000
+1036,Rere,2026-07-16,Biasa,Reguler,Treatment,3.0,31000
+1037,Vira,2026-07-16,Biasa,Reguler,Tidak Ada,3.1,36000
+1038,Tety,2026-07-16,"Biasa, Satuan",Reguler,Tidak Ada,3.4,59000
+1039,Irsyad,2026-07-16,Biasa,Reguler,Tidak Ada,3.4,24000
+1040,Anton,2026-07-16,Satuan,Reguler,Tidak Ada,0.0,64000
+1041,Yani,2026-07-16,Satuan,Reguler,Tidak Ada,0.0,60000
+1042,Nisa,2026-07-16,Biasa,Reguler,Tidak Ada,8.4,59000
+1043,Tania,2026-07-16,Biasa,Khusus,Setrika,5.0,30000
+1044,Rini Agraria,2026-07-17,Biasa,Reguler,Tidak Ada,10.5,73500
+1045,Rini Agraria,2026-07-17,"Biasa, Satuan",Reguler,Tidak Ada,6.0,102000
+1046,Ani,2026-07-17,Biasa,Reguler,Tidak Ada,5.6,39000
+1047,Vania,2026-07-17,Biasa,Reguler,Tidak Ada,3.0,21000
+1048,Fajar Agraria,2026-07-17,Biasa,Reguler,Tidak Ada,12.5,150000
+1049,Rere,2026-07-17,"Biasa, Satuan",Reguler,Tidak Ada,3.0,56000
+1050,Raedy,2026-07-17,Biasa,Reguler,Tidak Ada,6.0,42000
+1051,Febri,2026-07-17,Biasa,Reguler,Tidak Ada,8.0,56000
+1052,Citra,2026-07-17,"Biasa, Satuan",Reguler,Tidak Ada,6.0,82000
+1053,Toni,2026-07-17,Satuan,Reguler,Tidak Ada,0.0,30000
+1054,Mia,2026-07-17,Biasa,Reguler,Tidak Ada,6.0,42000
+1055,Bona,2026-07-17,Biasa,Khusus,Setrika,6.5,39000
+1056,Uncle,2026-07-17,Biasa,Reguler,Tidak Ada,3.6,25000
+1057,Abel,2026-07-17,Biasa,Reguler,Tidak Ada,8.2,57000
+1058,Husni,2026-07-17,"Biasa, Satuan",Reguler,Tidak Ada,9.6,81000
+1059,Melly,2026-07-17,Biasa,Reguler,Tidak Ada,3.6,25000
+1060,Bona,2026-07-17,Biasa,Reguler,Tidak Ada,3.0,21000
+1061,Amar,2026-07-17,Biasa,Reguler,Tidak Ada,4.4,31000
+1062,Selfi,2026-07-17,Biasa,Reguler,Tidak Ada,3.0,21000
+1063,Mila,2026-07-18,"Biasa, Satuan",Reguler,Tidak Ada,4.4,45000
+1064,Sandra,2026-07-18,Biasa,Reguler,Tidak Ada,5.7,40000
+1065,Fajar Wisma,2026-07-18,Biasa,Express,Tidak Ada,3.6,36000
+1066,Ewin,2026-07-18,Biasa,Reguler,Tidak Ada,3.4,24000
+1067,Vani,2026-07-18,"Biasa, Satuan",Reguler,Tidak Ada,6.4,75000
+1068,Wahyu,2026-07-18,Biasa,Reguler,Tidak Ada,7.0,49000
+1069,Tety,2026-07-18,Satuan,Reguler,Tidak Ada,0.0,20000
+1070,Mulia,2026-07-18,Biasa,Reguler,Tidak Ada,3.2,22000
+1071,Andra,2026-07-18,Biasa,Reguler,Tidak Ada,6.0,42000
+1072,Iis,2026-07-18,Biasa,Reguler,Tidak Ada,6.8,47000
+1073,Taufiq,2026-07-18,Biasa,Reguler,Tidak Ada,4.2,78000
+1074,Teza,2026-07-18,Biasa,Kilat,Tidak Ada,3.0,36000
+1075,Martin,2026-07-18,"Biasa, Satuan",Reguler,Tidak Ada,6.6,95000
+1076,Arin,2026-07-18,Biasa,Reguler,Tidak Ada,3.4,24000
+1077,Franky,2026-07-19,Biasa,Reguler,Tidak Ada,7.0,49000
+1078,Tania,2026-07-19,Biasa,Khusus,Setrika Express,5.0,40000
+1079,Tania,2026-07-19,Biasa,Reguler,Tidak Ada,4.2,25000
+1080,Tety,2026-07-19,Biasa,Reguler,Tidak Ada,4.7,33000
+1081,Hanif,2026-07-19,Biasa,Reguler,Tidak Ada,3.2,22000
+1082,Ilham,2026-07-19,"Biasa, Satuan",Reguler,Tidak Ada,11.0,102000
+1083,Vera,2026-07-19,Biasa,Reguler,Tidak Ada,3.4,24000
+1084,Deni,2026-07-19,Biasa,Reguler,Tidak Ada,12.0,84000
+1085,Riza,2026-07-19,"Biasa, Satuan",Reguler,Tidak Ada,5.0,50000
+1086,Bellia,2026-07-19,Satuan,Reguler,Tidak Ada,0.0,43000
+1087,Ibnu,2026-07-19,Biasa,Khusus,Setrika,12.0,72000
+1088,Arya,2026-07-19,Biasa,Reguler,Tidak Ada,3.0,21000
+1089,Eko,2026-07-19,Satuan,Reguler,Tidak Ada,0.0,60000
+1090,Tety,2026-07-19,Biasa,Reguler,Tidak Ada,4.3,30000
+1091,Herman,2026-07-20,"Biasa, Satuan",Reguler,Tidak Ada,7.0,89000
+1092,Nisa,2026-07-20,Biasa,Reguler,Tidak Ada,5.7,40000
+1093,Sasongko,2026-07-20,"Biasa, Satuan",Reguler,Tidak Ada,4.0,68000
+1094,Anton,2026-07-20,Satuan,Reguler,Tidak Ada,0.0,83000
+1095,Irsyad,2026-07-20,Biasa,Reguler,Tidak Ada,3.3,23000
+1096,Iwan,2026-07-20,Biasa,Reguler,Tidak Ada,3.7,26000
+1097,Bagus,2026-07-20,Biasa,Khusus,Setrika,14.2,85000
+1098,Teza,2026-07-20,Satuan,Reguler,Tidak Ada,0.0,70000
+1099,Dimas,2026-07-20,Biasa,Reguler,Tidak Ada,8.6,60000
+1100,Melly,2026-07-20,Biasa,Reguler,Tidak Ada,3.0,21000
+1101,Rere,2026-07-20,Biasa,Reguler,Treatment,5.5,48000
+1102,Vika,2026-07-20,Biasa,Reguler,Tidak Ada,9.9,69000
+1103,Faiz,2026-07-20,Biasa,Reguler,Tidak Ada,6.3,44000
+1104,Yadi,2026-07-20,Biasa,Reguler,Tidak Ada,7.0,49000
+1105,Dinda,2026-07-20,Biasa,Reguler,Tidak Ada,6.4,124000
+1106,Tri,2026-07-20,Satuan,Kilat,Tidak Ada,0.0,95000
+1107,Rio,2026-07-20,Biasa,Khusus,Setrika,8.8,53000
+1108,Rio,2026-07-20,"Biasa, Satuan",Reguler,Tidak Ada,3.0,61000
+1109,Destri,2026-07-20,Satuan,Reguler,Tidak Ada,0.0,20000
+1110,Dessy,2026-07-20,Biasa,Reguler,Tidak Ada,3.0,21000
+1111,Dessy,2026-07-21,Biasa,Reguler,Tidak Ada,3.0,21000
+1112,Fajar Agraria,2026-07-21,Biasa,Kilat,Tidak Ada,5.2,82000
+1113,Deni,2026-07-21,Biasa,Reguler,Tidak Ada,6.8,47000
+1114,Sahrul,2026-07-21,Biasa,Express,Tidak Ada,6.5,65000
+1115,Arin,2026-07-21,"Biasa, Satuan",Reguler,Tidak Ada,3.0,41000
+1116,Husni,2026-07-21,Biasa,Reguler,Tidak Ada,8.5,59000
+1117,Rini Wisma,2026-07-21,Biasa,Reguler,Tidak Ada,7.3,51000
+1118,Alen,2026-07-21,Biasa,Reguler,Tidak Ada,22.2,155000
+1119,Anton,2026-07-21,"Biasa, Satuan",Reguler,Tidak Ada,3.0,55000
+1120,Tety,2026-07-21,Satuan,Reguler,Tidak Ada,0.0,20000
+1121,Hari,2026-07-21,Biasa,Reguler,Tidak Ada,10.2,71000
+1122,Resti,2026-07-22,Satuan,Reguler,Tidak Ada,0.0,55000
+1123,Mia,2026-07-22,Biasa,Reguler,Tidak Ada,7.0,49000
+1124,Rere,2026-07-22,Biasa,Reguler,Tidak Ada,5.0,45000
+1125,Sandra,2026-07-22,Biasa,Reguler,Tidak Ada,8.0,56000
+1126,Tety,2026-07-22,Biasa,Reguler,Tidak Ada,3.0,21000
+1127,Marsita,2026-07-22,"Biasa, Satuan",Reguler,Tidak Ada,3.0,35000
+1128,Deny,2026-07-22,Biasa,Reguler,Tidak Ada,11.0,77000
+1129,Deny,2026-07-22,Biasa,Reguler,Tidak Ada,5.3,37000
+1130,Raedy,2026-07-23,Biasa,Reguler,Tidak Ada,8.0,56000
+1131,Herman,2026-07-23,Biasa,Reguler,Tidak Ada,5.3,37000
+1132,Febri,2026-07-23,Biasa,Reguler,Tidak Ada,8.7,61000
+1133,Ewin,2026-07-23,Biasa,Reguler,Tidak Ada,3.6,25000
+1134,Tri,2026-07-23,Satuan,Reguler,Tidak Ada,0.0,40000
+1135,Iis,2026-07-23,Biasa,Reguler,Tidak Ada,5.6,39000
+1136,Rini Agraria,2026-07-23,Biasa,Reguler,Tidak Ada,6.1,43000
+1137,Onet,2026-07-23,Satuan,Reguler,Tidak Ada,0.0,20000
+1138,Bona,2026-07-23,Biasa,Reguler,Tidak Ada,7.5,45000
+1139,Budi,2026-07-24,Satuan,Reguler,Tidak Ada,0.0,64000
+1140,William,2026-07-24,Biasa,Reguler,Tidak Ada,6.0,42000
+1141,Husni,2026-07-24,Biasa,Reguler,Tidak Ada,6.6,46000
+1142,Citra,2026-07-24,Biasa,Reguler,Treatment,5.7,50000
+1143,Raedy,2026-07-24,Biasa,Reguler,Tidak Ada,4.0,28000
+1144,Abdul,2026-07-24,Biasa,Reguler,Tidak Ada,9.5,66000
+1145,Elly,2026-07-24,Biasa,Reguler,Tidak Ada,6.5,45000
+1146,Eko,2026-07-24,Biasa,Reguler,Tidak Ada,14.0,84000
+1147,Amar,2026-07-24,Biasa,Reguler,Tidak Ada,3.4,24000
+1148,Fajar Wisma,2026-07-24,Biasa,Reguler,Tidak Ada,4.6,32000
+1149,Tri,2026-07-24,Biasa,Reguler,Tidak Ada,8.3,58000
+1150,Bona,2026-07-24,"Biasa, Satuan",Reguler,Tidak Ada,6.7,57000
+1151,Mulia,2026-07-24,Biasa,Reguler,Tidak Ada,3.0,21000
+1152,Selfi,2026-07-25,Biasa,Express,Tidak Ada,3.0,30000
+1153,Rifhani,2026-07-25,Biasa,Express,Tidak Ada,5.6,56000
+1154,Wahyu,2026-07-25,Biasa,Reguler,Tidak Ada,7.0,49000
+1155,Febri,2026-07-25,Satuan,Reguler,Tidak Ada,0.0,30000
+1156,Isni,2026-07-25,Biasa,Reguler,Setrika,10.6,64000
+1157,Mia,2026-07-25,"Biasa, Satuan",Reguler,Tidak Ada,4.3,90000
+1158,Hanif,2026-07-25,Biasa,Reguler,Tidak Ada,3.8,27000
+1159,Sasongko,2026-07-25,"Biasa, Satuan",Reguler,Tidak Ada,7.0,59000
+1160,Vani,2026-07-25,Biasa,Reguler,Tidak Ada,8.2,57000
+1161,Vika,2026-07-25,Biasa,Reguler,Tidak Ada,8.0,56000
+1162,Uncle,2026-07-25,Biasa,Reguler,Tidak Ada,3.2,22000
+1163,Amora,2026-07-25,Biasa,Reguler,Tidak Ada,6.1,43000
+1164,Taufik,2026-07-25,"Biasa, Satuan",Reguler,Tidak Ada,11.0,92000
+1165,Feri,2026-07-25,Biasa,Kilat,Tidak Ada,3.0,36000
+1166,Rere,2026-07-25,Biasa,Reguler,Treatment,8.0,66000
+1167,Raedy,2026-07-25,Biasa,Reguler,Tidak Ada,5.0,35000
+1168,Fadli,2026-07-25,Biasa,Reguler,Tidak Ada,8.0,56000
+1169,Tania,2026-07-25,Biasa,Khusus,Setrika Kilat,6.0,60000
+1170,Tania,2026-07-25,Biasa,Khusus,Setrika,5.3,32000
+1171,Dimas,2026-07-26,Biasa,Reguler,Tidak Ada,7.3,51000
+1172,Eceu,2026-07-26,Biasa,Reguler,Tidak Ada,6.8,48000
+1173,Sandra,2026-07-26,Satuan,Reguler,Tidak Ada,0.0,50000
+1174,Tety,2026-07-26,Biasa,Reguler,Tidak Ada,6.4,44000
+1175,Faiz,2026-07-26,Biasa,Reguler,Tidak Ada,6.5,45500
+1176,Rifhani,2026-07-26,Satuan,Reguler,Tidak Ada,0.0,66000
+1177,Ibnu,2026-07-26,Biasa,Khusus,Setrika,9.8,59000
+1178,Riza,2026-07-26,Biasa,Reguler,Tidak Ada,4.3,30000
+1179,Bellia,2026-07-26,Biasa,Reguler,Tidak Ada,3.5,24500
+1180,Pamuji,2026-07-26,Biasa,Khusus,Setrika,6.2,37500
+1181,Arya,2026-07-26,Biasa,Reguler,Tidak Ada,3.0,21000
+1182,Deni,2026-07-27,"Biasa, Satuan",Reguler,Tidak Ada,16.0,122000
+1183,Nisa,2026-07-27,Biasa,Reguler,Tidak Ada,5.4,38000
+1184,Febri,2026-07-27,Biasa,Reguler,Tidak Ada,10.0,70000
+1185,Sandra,2026-07-27,Biasa,Reguler,Tidak Ada,6.4,45000
+1186,Dinda,2026-07-27,Biasa,Reguler,Tidak Ada,5.5,39000
+1187,Ilham,2026-07-27,Biasa,Reguler,Tidak Ada,14.0,98000
+1188,Martin,2026-07-27,"Biasa, Satuan",Reguler,Tidak Ada,8.7,198000
+1189,Rizky,2026-07-27,Biasa,Reguler,Tidak Ada,3.4,24000
+1190,Mila,2026-07-27,"Biasa, Satuan",Reguler,Tidak Ada,6.0,70000
+1191,Leman,2026-07-27,Biasa,Reguler,Tidak Ada,9.6,66000
+1192,Harris,2026-07-27,Biasa,Kilat,Tidak Ada,3.0,36000
+1193,Iis,2026-07-27,Biasa,Reguler,Tidak Ada,6.6,46000
+1194,Vera,2026-07-27,Biasa,Reguler,Tidak Ada,4.0,28000
+1195,Amar,2026-07-28,Biasa,Reguler,Tidak Ada,4.3,30000
+1196,Destri,2026-07-28,Satuan,Reguler,Tidak Ada,0.0,20000
+1197,Husni,2026-07-28,"Biasa, Satuan",Reguler,Tidak Ada,8.1,107000
+1198,Melly,2026-07-28,Biasa,Reguler,Tidak Ada,3.0,21000
+1199,Adam,2026-07-28,Biasa,Reguler,Tidak Ada,10.0,70000
+1200,Yusuf,2026-07-28,Biasa,Reguler,Tidak Ada,8.0,56000
+1201,Octo,2026-07-28,Biasa,Reguler,Tidak Ada,10.4,83000
+1202,Rere,2026-07-28,Biasa,Reguler,Tidak Ada,5.0,35000
+1203,Irsyad,2026-07-28,Biasa,Reguler,Tidak Ada,6.2,36000
+1204,Tania,2026-07-28,Biasa,Khusus,Setrika,4.0,24000
+1205,Iva Pandu,2026-07-28,Satuan,Reguler,Tidak Ada,0.0,110000
+1206,Tety,2026-07-28,Biasa,Reguler,Tidak Ada,5.7,40000
+1207,Destri,2026-07-28,Satuan,Reguler,Tidak Ada,0.0,25000
+1208,Ingo,2026-07-29,Biasa,Express,Tidak Ada,8.0,80000
+1209,Ani,2026-07-29,Biasa,Reguler,Tidak Ada,6.5,45000
+1210,Sasongko,2026-07-29,"Biasa, Satuan",Reguler,Tidak Ada,5.0,75000
+1211,Tania,2026-07-29,Biasa,Khusus,Setrika,4.0,24000
+1212,Dewi,2026-07-29,Satuan,Reguler,Tidak Ada,0.0,35000
+1213,Denny,2026-07-29,Biasa,Reguler,Tidak Ada,11.0,77000
+1214,Ghofar,2026-07-29,Satuan,Reguler,Tidak Ada,0.0,40000
+1215,Hari,2026-07-29,Satuan,Reguler,Tidak Ada,0.0,73000
+1216,Rohmat,2026-07-29,Biasa,Reguler,Tidak Ada,12.0,84000
+1217,Bona,2026-07-29,Biasa,Khusus,Setrika,6.5,39000
+1218,Ibnu,2026-07-30,Satuan,Reguler,Tidak Ada,0.0,30000
+1219,Reni,2026-07-30,Biasa,Reguler,Tidak Ada,8.0,56000
+1220,Vika,2026-07-30,Biasa,Reguler,Tidak Ada,9.0,63000
+1221,Citra,2026-07-30,Biasa,Reguler,Tidak Ada,5.5,38000
+1222,Raedy,2026-07-30,Biasa,Reguler,Tidak Ada,4.7,33000
+1223,Rere,2026-07-30,Biasa,Reguler,Treatment,5.0,45000
+1224,Mia,2026-07-30,"Biasa, Satuan",Reguler,Tidak Ada,8.0,146000
+1225,Adnan,2026-07-30,Satuan,Reguler,Tidak Ada,0.0,64000
+1226,Bagus,2026-07-30,Biasa,Khusus,Setrika,9.0,54000
+1227,Herman,2026-07-30,Biasa,Reguler,Tidak Ada,8.6,60000
+1228,Desy,2026-07-30,Satuan,Reguler,Tidak Ada,0.0,40000
+1229,Sandra,2026-07-30,Biasa,Reguler,Tidak Ada,3.7,26000
+1230,Iis,2026-07-30,Satuan,Reguler,Tidak Ada,0.0,39000
+1231,Lutfi,2026-07-31,Biasa,Reguler,Tidak Ada,3.4,24000
+1232,Shafa,2026-07-31,Biasa,Reguler,Tidak Ada,6.0,42000
+1233,Fajar Wisma,2026-07-31,Biasa,Reguler,Tidak Ada,4.6,59000
+1234,Tety,2026-07-31,Biasa,Reguler,Tidak Ada,3.8,27000
+1235,Ewin,2026-07-31,Biasa,Reguler,Tidak Ada,4.0,28000
+1236,Husni,2026-07-31,"Biasa, Satuan",Reguler,Tidak Ada,11.0,91000
+1237,Rere,2026-07-31,"Biasa, Satuan",Reguler,Tidak Ada,3.0,56000
+1238,Dimas,2026-07-31,Biasa,Reguler,Tidak Ada,7.5,52000
+1239,Budi,2026-07-31,Satuan,Reguler,Tidak Ada,0.0,20000
+1240,Melly,2026-07-31,"Biasa, Satuan",Reguler,Tidak Ada,6.0,57000
+1241,Dessy,2026-07-31,Biasa,Reguler,Tidak Ada,5.3,37000
+1242,Denny,2026-07-31,Biasa,Reguler,Tidak Ada,9.7,68000
+1243,Yani,2026-07-31,Satuan,Reguler,Tidak Ada,0.0,49000
+1244,Deni,2026-07-31,"Biasa, Satuan",Reguler,Tidak Ada,11.5,100000
+1245,Ibnu,2026-07-31,Satuan,Reguler,Tidak Ada,0.0,105000
+1246,Ibnu,2026-08-01,Satuan,Reguler,Tidak Ada,0.0,30000
+1247,Peni,2026-08-01,"Biasa, Satuan",Reguler,Tidak Ada,11.4,115000
+1248,Ana,2026-08-01,Satuan,Reguler,Tidak Ada,0.0,115000
+1249,Abdul,2026-08-01,Biasa,Reguler,Tidak Ada,9.9,69500
+1250,Anton,2026-08-01,"Biasa, Satuan",Reguler,Tidak Ada,11.0,142000
+1251,Jajang,2026-08-02,Satuan,Kilat,Tidak Ada,0.0,63500
+1252,Nur,2026-08-02,Biasa,Reguler,Tidak Ada,7.6,53000
+1253,Sdn 07,2026-08-02,Biasa,Reguler,Tidak Ada,14.0,98000
+1254,Rizky,2026-08-02,Biasa,Reguler,Tidak Ada,7.7,54000
+1255,Citra,2026-08-02,Biasa,Reguler,Tidak Ada,6.2,73000
+1256,Raedy,2026-08-02,Biasa,Reguler,Tidak Ada,4.6,32000
+1257,Febri,2026-08-02,"Biasa, Satuan",Reguler,Tidak Ada,0.0,73000
+1258,Hanif,2026-08-02,Biasa,Reguler,Tidak Ada,3.0,21000
+1259,Tety,2026-08-02,Biasa,Reguler,Tidak Ada,4.4,31000
+1260,Putri,2026-08-02,Biasa,Reguler,Tidak Ada,5.8,40500
+1261,Husni,2026-08-02,"Biasa, Satuan",Reguler,Tidak Ada,8.0,80000
+1262,Haniva,2026-08-02,Biasa,Reguler,Tidak Ada,6.6,46000
+1263,Iis,2026-08-02,Biasa,Khusus,Setrika,7.5,37500
+1264,Ibnu,2026-08-02,Biasa,Khusus,Setrika,5.4,27000
+1265,Budi,2026-08-02,Satuan,Reguler,Tidak Ada,0.0,43500
+1266,Bona,2026-08-02,Biasa,Reguler,Tidak Ada,4.4,31000
+1267,Grace,2026-08-02,Biasa,Reguler,Tidak Ada,9.1,64000
+1268,Destri,2026-08-02,Satuan,Reguler,Tidak Ada,0.0,40000
+1269,Marsita,2026-08-02,Satuan,Reguler,Tidak Ada,0.0,20000
+1270,Arsyad,2026-08-02,Biasa,Reguler,Tidak Ada,7.5,52500
+1271,Iis,2026-08-02,Biasa,Reguler,Tidak Ada,6.3,44000
+1272,Ana,2026-08-03,Biasa,Khusus,Setrika,4.2,21000
+1273,Sigit,2026-08-03,Biasa,Reguler,Tidak Ada,3.7,26000
+1274,Dimas,2026-08-03,Biasa,Reguler,Tidak Ada,7.7,54000
+1275,Zakaria,2026-08-03,Biasa,Reguler,Tidak Ada,9.5,66500
+1276,Ani-Deni,2026-08-03,"Biasa, Satuan",Reguler,Tidak Ada,6.0,57000
+1277,Tety,2026-08-03,Biasa,Express,Tidak Ada,3.5,35000
+1278,Iwan,2026-08-03,Biasa,Reguler,Tidak Ada,3.0,21000
+1279,Vera,2026-08-03,Biasa,Reguler,Tidak Ada,5.7,37000
+1280,Ades,2026-08-04,Biasa,Reguler,Tidak Ada,6.4,44000
+1281,Tania,2026-08-04,Biasa,Khusus,Setrika,8.0,40000
+1282,Wahyu,2026-08-04,Biasa,Reguler,Tidak Ada,7.0,49000
+1283,Ades,2026-08-04,Satuan,Reguler,Tidak Ada,0.0,90000
+1284,Ades,2026-08-04,"Biasa, Satuan",Reguler,Tidak Ada,7.2,90000
+1285,Ades,2026-08-04,Satuan,Reguler,Tidak Ada,0.0,110000
+1286,Gita,2026-08-04,Satuan,Reguler,Tidak Ada,0.0,30000
+1287,Azhar,2026-08-04,Biasa,Reguler,Tidak Ada,8.8,62000
+1288,Tety,2026-08-04,"Biasa, Satuan",Reguler,Tidak Ada,4.2,48000
+1289,Ilham,2026-08-04,Biasa,Reguler,Tidak Ada,17.0,119000
+1290,Rini Agraria,2026-08-04,Biasa,Reguler,Tidak Ada,13.6,130000
+1291,Nisa,2026-08-04,Biasa,Reguler,Tidak Ada,17.0,159000
+1292,Ibnu,2026-08-04,Biasa,Khusus,Setrika,5.7,28500
+1293,Nainggolan,2026-08-04,Biasa,Khusus,Setrika,5.3,26500
+1294,Sandra,2026-08-04,"Biasa, Satuan",Reguler,Tidak Ada,3.5,79000
+1295,Putri,2026-08-04,Biasa,Khusus,Setrika Express,7.0,70000
+1296,Ana,2026-08-04,Biasa,Reguler,Setrika,5.0,25000
+1297,Destri,2026-08-05,Biasa,Reguler,Tidak Ada,4.1,29000
+1298,Ewin,2026-08-05,Biasa,Reguler,Tidak Ada,5.0,35000
+1299,Dinda,2026-08-05,Biasa,Reguler,Tidak Ada,7.0,49000
+1300,Febri,2026-08-05,Biasa,Reguler,Tidak Ada,7.0,49000
+1301,Haniva,2026-08-05,Biasa,Reguler,Tidak Ada,4.4,31000
+1302,Husni,2026-08-05,Biasa,Reguler,Tidak Ada,6.7,47000
+1303,Fajar Agraria,2026-08-05,Biasa,Kilat,Tidak Ada,7.9,95000
+1304,Iis,2026-08-05,Satuan,Reguler,Tidak Ada,0.0,109000
+1305,Iis,2026-08-05,"Biasa, Satuan",Reguler,Tidak Ada,5.0,95000
+1306,Ogto,2026-08-05,"Biasa, Satuan",Reguler,Tidak Ada,12.0,154000
+1307,Nurija,2026-08-05,Satuan,Reguler,Tidak Ada,0.0,35000
+1308,Nur,2026-08-05,Biasa,Reguler,Tidak Ada,3.9,27000
+1309,Arya,2026-08-05,Biasa,Reguler,Tidak Ada,3.4,24000
+1310,Temy,2026-08-05,"Biasa, Satuan",Reguler,Tidak Ada,10.0,114000
+1311,Tania,2026-08-05,Biasa,Reguler,Setrika,3.0,51000
+1312,Mia,2026-08-05,Biasa,Reguler,Tidak Ada,9.4,66000
+1313,Mila,2026-08-05,Satuan,Reguler,Tidak Ada,0.0,66000
+1314,Anton,2026-08-05,Satuan,Reguler,Tidak Ada,0.0,132000
+1315,Cila,2026-08-05,Satuan,Reguler,Tidak Ada,0.0,105000
+1316,Lutfi,2026-08-05,Biasa,Reguler,Tidak Ada,3.0,21000
+1317,Robby,2026-08-06,Biasa,Reguler,Tidak Ada,10.8,76000
+1318,Yohan,2026-08-06,Biasa,Reguler,Tidak Ada,6.7,73000
+1319,Arum,2026-08-06,"Biasa, Satuan",Reguler,Tidak Ada,11.0,92000
+1320,Martin,2026-08-06,Satuan,Reguler,Tidak Ada,0.0,125000
+1321,Putri,2026-08-06,Biasa,Reguler,Tidak Ada,7.8,55000
+1322,Ibnu,2026-08-06,Biasa,Khusus,Setrika,6.8,34000
+1323,Ana,2026-08-06,Biasa,Khusus,Setrika,6.4,32000
+1324,Eko,2026-08-07,Biasa,Khusus,Setrika,8.6,43000
+1325,Bagus,2026-08-07,Biasa,Khusus,Setrika,10.5,52500
+1326,Herman,2026-08-07,Biasa,Reguler,Tidak Ada,8.0,56000
+1327,Tania,2026-08-07,Biasa,Khusus,Setrika,6.4,32000
+1328,Rini Wisma,2026-08-07,"Biasa, Satuan",Reguler,Tidak Ada,6.0,60000
+1329,Febri,2026-08-07,Biasa,Reguler,Tidak Ada,5.6,40000
+1330,Zulfa,2026-08-07,"Biasa, Satuan",Reguler,Tidak Ada,10.0,90000
+1331,Yusuf,2026-08-07,Biasa,Reguler,Tidak Ada,6.0,42000
+1332,Tety,2026-08-07,"Biasa, Satuan",Reguler,Tidak Ada,4.8,64000
+1333,Nisa,2026-08-07,Satuan,Reguler,Tidak Ada,0.0,50000
+1334,Tety,2026-08-07,Satuan,Reguler,Tidak Ada,0.0,40000
+1335,Martin,2026-08-07,Biasa,Kilat,Tidak Ada,3.0,36000
+1336,Ingo,2026-08-07,Biasa,Express,Tidak Ada,5.0,50000
+1337,Yani,2026-08-07,Satuan,Reguler,Tidak Ada,0.0,67000
+1338,Anton,2026-08-07,Biasa,Khusus,Setrika,3.0,15000
+1339,Irsyad,2026-08-07,Biasa,Reguler,Tidak Ada,4.9,34000
+1340,Amora,2026-08-08,Biasa,Reguler,Tidak Ada,6.3,43000
+1341,Rere,2026-08-08,Satuan,Reguler,Tidak Ada,0.0,95000
+1342,Vani,2026-08-08,Biasa,Reguler,Tidak Ada,6.0,42000
+1343,Deni,2026-08-08,Biasa,Reguler,Tidak Ada,3.0,21000
+1344,Nur,2026-08-08,Satuan,Reguler,Tidak Ada,0.0,35000
+1345,Destri,2026-08-08,Satuan,Reguler,Tidak Ada,0.0,12000
+1346,Hanif,2026-08-08,Biasa,Reguler,Tidak Ada,3.0,21000
+1347,Tania,2026-08-08,Biasa,Khusus,Setrika,6.4,32000
+1348,Rahmat,2026-08-08,Biasa,Reguler,Tidak Ada,9.2,64000
+1349,Iis,2026-08-08,Biasa,Reguler,Tidak Ada,5.4,36000
+1350,Dimas,2026-08-09,Biasa,Reguler,Tidak Ada,7.4,52000
+1351,Fajar Wisma,2026-08-09,Biasa,Reguler,Tidak Ada,5.3,37000
+1352,Raedy,2026-08-09,"Biasa, Satuan",Reguler,Tidak Ada,8.9,117000
+1353,Ibnu,2026-08-09,Biasa,Khusus,Setrika,6.0,30000
+1354,Tety,2026-08-09,Biasa,Reguler,Tidak Ada,5.2,36000
+1355,Ana,2026-08-09,Biasa,Khusus,Setrika,5.6,28000
+1356,Husni,2026-08-09,"Biasa, Satuan",Reguler,Tidak Ada,8.4,84000
+1357,Bona,2026-08-09,Biasa,Reguler,Tidak Ada,6.3,44000
+1358,Rizky,2026-08-09,Biasa,Reguler,Tidak Ada,6.0,42000
+1359,Faiz,2026-08-10,Biasa,Reguler,Tidak Ada,5.2,37000
+1360,Wahyu,2026-08-10,Biasa,Reguler,Tidak Ada,5.0,35000
+1361,Tri,2026-08-10,Biasa,Reguler,Tidak Ada,5.6,40000
+1362,Ana,2026-08-10,Biasa,Khusus,Setrika,4.0,20000
+1363,Herman,2026-08-10,"Biasa, Satuan",Reguler,Tidak Ada,6.0,101000
+1364,Ani,2026-08-10,Biasa,Reguler,Tidak Ada,3.5,24000
+1365,Citra,2026-08-10,Biasa,Reguler,Tidak Ada,5.2,37000
+1366,Haniva,2026-08-10,Biasa,Reguler,Tidak Ada,10.0,70000
+1367,Mulia,2026-08-10,Biasa,Reguler,Tidak Ada,3.2,22500
+1368,Arya,2026-08-10,Biasa,Reguler,Tidak Ada,4.8,34000
+1369,Temy,2026-08-10,Biasa,Reguler,Setrika,5.7,60000
+1370,Anton,2026-08-10,"Biasa, Satuan",Reguler,Tidak Ada,5.0,98000
+1371,Taufik,2026-08-10,"Biasa, Satuan",Reguler,Tidak Ada,10.5,88000
+1372,Vira Dolog,2026-08-10,"Biasa, Satuan",Reguler,Tidak Ada,5.8,76000
+1373,Rini Agraria,2026-08-10,Biasa,Reguler,Tidak Ada,8.4,88000
+1374,Usman,2026-08-10,Satuan,Reguler,Tidak Ada,0.0,20000
+1375,Ismi,2026-08-10,Biasa,Khusus,Setrika,9.0,45000
+1376,Deni,2026-08-10,Biasa,Reguler,Tidak Ada,3.0,21000
+1377,Bellia,2026-08-11,Biasa,Reguler,Tidak Ada,5.3,37000
+1378,Budi,2026-08-11,Satuan,Reguler,Tidak Ada,0.0,64000
+1379,Riza,2026-08-11,"Biasa, Satuan",Reguler,Tidak Ada,4.7,68000
+1380,Rifhani,2026-08-11,Biasa,Reguler,Tidak Ada,5.3,37000
+1381,Pamuji,2026-08-11,Biasa,Khusus,Setrika,6.4,32000
+1382,Tety,2026-08-11,Biasa,Reguler,Tidak Ada,5.5,39000
+1383,Abdul,2026-08-11,Biasa,Reguler,Tidak Ada,14.2,99000
+1384,Eceu,2026-08-11,Biasa,Reguler,Tidak Ada,6.0,42000
+1385,Destri,2026-08-11,"Biasa, Satuan",Reguler,Tidak Ada,3.6,45000
+1386,Yusuf,2026-08-11,"Biasa, Satuan",Reguler,Tidak Ada,5.0,65000
+1387,Iwan,2026-08-11,Biasa,Reguler,Tidak Ada,3.0,21000
+1388,Robby,2026-08-11,"Biasa, Satuan",Reguler,Tidak Ada,10.0,115000
+1389,Arum,2026-08-11,Biasa,Reguler,Tidak Ada,8.3,58000
+1390,Tania,2026-08-12,Satuan,Reguler,Tidak Ada,0.0,94000
+1391,Mila,2026-08-12,Biasa,Reguler,Tidak Ada,3.0,21000
+1392,Husni,2026-08-12,Biasa,Reguler,Tidak Ada,6.6,46000
+1393,Iis,2026-08-12,Biasa,Reguler,Tidak Ada,8.5,60000
+1394,Febri,2026-08-12,Biasa,Reguler,Tidak Ada,7.0,49000
+1395,Martin,2026-08-12,"Biasa, Satuan",Reguler,Tidak Ada,8.2,114500
+1396,Irsyad,2026-08-13,Biasa,Reguler,Tidak Ada,3.4,24000
+1397,Ana,2026-08-13,Biasa,Khusus,Setrika,9.0,45000
+1398,Nurija,2026-08-13,Biasa,Reguler,Tidak Ada,7.9,55000
+1399,Yadi,2026-08-13,Biasa,Reguler,Tidak Ada,7.4,52000
+1400,Sigit,2026-08-13,Biasa,Reguler,Tidak Ada,3.0,21000
+1401,Haniva,2026-08-13,Biasa,Reguler,Tidak Ada,4.0,28000
+1402,Rini Agraria,2026-08-13,"Biasa, Satuan",Reguler,Tidak Ada,5.4,68000
+1403,Anton,2026-08-13,"Biasa, Satuan",Express,Tidak Ada,7.0,106000
+1404,Muhtar,2026-08-13,Biasa,Reguler,Tidak Ada,3.0,21000
+1405,Dewi Destri,2026-08-13,Biasa,Khusus,Setrika,3.0,15000
+1406,Hanif,2026-08-13,Biasa,Reguler,Tidak Ada,3.0,21000
+1407,Sandra,2026-08-13,Biasa,Reguler,Tidak Ada,5.6,39000
+1408,Tania,2026-08-13,Satuan,Reguler,Setrika,0.0,82000
+1409,Tety,2026-08-13,Biasa,Reguler,Tidak Ada,5.8,40000
+1410,Misnan,2026-08-14,Biasa,Reguler,Tidak Ada,3.6,25500
+1411,Budi Ngerinoh,2026-08-14,Biasa,Reguler,Tidak Ada,8.0,40000
+1412,Dimas,2026-08-14,Biasa,Reguler,Tidak Ada,5.4,38000
+1413,Ani,2026-08-14,Biasa,Reguler,Tidak Ada,4.0,28000
+1414,Zulfa,2026-08-14,Biasa,Reguler,Tidak Ada,7.9,55500
+1415,Ilham,2026-08-14,Biasa,Reguler,Tidak Ada,11.6,81000
+1416,Iwan,2026-08-14,Biasa,Reguler,Tidak Ada,5.0,35000
+1417,Haniva,2026-08-14,Biasa,Reguler,Tidak Ada,6.2,82500
+1418,Intan,2026-08-14,Satuan,Reguler,Tidak Ada,0.0,162000
+1419,Mac,2026-08-14,Satuan,Express,Tidak Ada,0.0,65000
+1420,Emil,2026-08-14,Satuan,Reguler,Tidak Ada,0.0,30000
+1421,Agung,2026-08-15,Biasa,Reguler,Tidak Ada,3.4,24000
+1422,Andra,2026-08-15,Biasa,Reguler,Tidak Ada,6.3,44000
+1423,Herman,2026-08-15,Biasa,Reguler,Tidak Ada,8.2,58000
+1424,Ingo,2026-08-15,"Biasa, Satuan",Reguler,Tidak Ada,7.0,99000
+1425,Fajar Agraria,2026-08-15,Biasa,Kilat,Tidak Ada,8.0,96000
+1426,Adam,2026-08-15,Biasa,Reguler,Tidak Ada,8.0,56000
+1427,Destri,2026-08-15,Biasa,Reguler,Tidak Ada,4.6,32000
+1428,Iis,2026-08-15,Biasa,Reguler,Tidak Ada,8.3,53000
+1429,Nainggolan,2026-08-15,Biasa,Khusus,Setrika,6.6,33000
+1430,Haniva,2026-08-15,Biasa,Kilat,Tidak Ada,3.0,36000
+1431,Febri,2026-08-15,Biasa,Reguler,Tidak Ada,7.6,53000
+1432,Fajar Wisma,2026-08-15,Biasa,Reguler,Tidak Ada,5.7,40000
+1433,Mila,2026-08-15,Satuan,Reguler,Tidak Ada,0.0,60000
+1434,Deni,2026-08-15,Biasa,Reguler,Tidak Ada,3.0,21000
+1435,Tania,2026-08-15,Biasa,Reguler,Setrika,4.0,44000
+1436,Ibnu,2026-08-15,Biasa,Khusus,Setrika,8.9,44500
+1437,Franky,2026-08-16,Biasa,Reguler,Tidak Ada,3.3,23000
+1438,Lukman,2026-08-16,Satuan,Reguler,Tidak Ada,0.0,61500
+1439,Rini Agraria,2026-08-16,Biasa,Reguler,Tidak Ada,8.8,62000
+1440,Tety,2026-08-16,Biasa,Reguler,Tidak Ada,4.7,33000
+1441,Bagus,2026-08-16,Biasa,Khusus,Setrika,9.3,46000
+1442,Vani,2026-08-16,Biasa,Reguler,Tidak Ada,6.0,42000
+1443,Grace,2026-08-16,Biasa,Reguler,Tidak Ada,10.8,76000
+1444,Sahrul,2026-08-16,Biasa,Reguler,Tidak Ada,9.0,63000
+1445,Faiz,2026-08-16,Biasa,Reguler,Tidak Ada,4.7,33000
+1446,Amar,2026-08-16,Biasa,Reguler,Tidak Ada,4.4,31000
+1447,Temy,2026-08-16,Biasa,Reguler,Tidak Ada,10.4,103000
+1448,Sandra,2026-08-16,Biasa,Reguler,Tidak Ada,4.3,30000
+1449,Ewin,2026-08-16,"Biasa, Satuan",Reguler,Tidak Ada,5.1,51000
+1450,Husni,2026-08-16,"Biasa, Satuan",Reguler,Tidak Ada,8.0,80000
+1451,Ana,2026-08-16,Biasa,Reguler,Tidak Ada,6.0,30000
+1452,Abdul,2026-08-16,Biasa,Reguler,Tidak Ada,10.6,74000
+1453,Bona,2026-08-16,Biasa,Reguler,Tidak Ada,5.0,35000
+1454,Vira Dolog,2026-08-16,Biasa,Reguler,Tidak Ada,5.1,36000
+1455,Tety,2026-08-16,Satuan,Reguler,Tidak Ada,0.0,25000
+1456,Iwan,2026-08-16,Biasa,Reguler,Tidak Ada,3.0,21000
+1457,Anton,2026-08-17,"Biasa, Satuan",Reguler,Tidak Ada,4.0,114000
+1458,Wahyu,2026-08-17,Biasa,Reguler,Tidak Ada,5.0,35000
+1459,Mulia,2026-08-17,Biasa,Reguler,Tidak Ada,3.0,21000
+1460,Sigit,2026-08-17,Biasa,Reguler,Tidak Ada,3.0,21000
+1461,Ana,2026-08-17,Satuan,Reguler,Tidak Ada,0.0,105000
+1462,Ana,2026-08-17,Satuan,Reguler,Tidak Ada,0.0,32000
+1463,Nur,2026-08-17,Biasa,Reguler,Tidak Ada,7.6,53000
+1464,Fadli,2026-08-17,Biasa,Reguler,Tidak Ada,8.9,62000
+1465,Tania,2026-08-17,Biasa,Khusus,Setrika,4.4,22000
+1466,Arum,2026-08-17,Biasa,Reguler,Tidak Ada,6.6,46000
+1467,Tety,2026-08-17,Biasa,Reguler,Tidak Ada,3.9,27000
+1468,Taufik,2026-08-17,"Biasa, Satuan",Reguler,Tidak Ada,10.0,85000
+1469,Iis,2026-08-17,Biasa,Reguler,Tidak Ada,6.0,42000
+1470,Ali + Rah,2026-08-17,"Biasa, Satuan",Reguler,Tidak Ada,2.0,20000
+1471,Rifhani,2026-08-17,Biasa,Reguler,Tidak Ada,5.0,35000
+1472,Tri,2026-08-17,Biasa,Reguler,Tidak Ada,6.7,46000
+1473,Ibnu,2026-08-17,Biasa,Khusus,Setrika,6.4,32000
+1474,Toni,2026-08-17,Satuan,Reguler,Tidak Ada,0.0,90000
+1475,Yusuf,2026-08-18,Biasa,Reguler,Tidak Ada,8.9,77000
+1476,Ana,2026-08-18,Biasa,Khusus,Setrika,5.0,25000
+1477,Dedy,2026-08-18,Biasa,Express,Tidak Ada,3.0,30000
+1478,Tety,2026-08-18,Biasa,Reguler,Tidak Ada,6.3,44000
+1479,Vera,2026-08-18,Biasa,Reguler,Tidak Ada,8.4,59000
+1480,Silvi,2026-08-18,Biasa,Khusus,Setrika,4.5,22500
+1481,Peni,2026-08-18,"Biasa, Satuan",Reguler,Tidak Ada,7.3,71000
+1482,Herman,2026-08-18,Biasa,Reguler,Tidak Ada,1.3,72000
+1483,Miftah,2026-08-19,Biasa,Reguler,Tidak Ada,3.0,20000
+1484,Robby,2026-08-19,Biasa,Reguler,Tidak Ada,13.1,91000
+1485,Rani Agraria,2026-08-19,Biasa,Reguler,Tidak Ada,9.0,63000
+1486,Martin,2026-08-19,"Biasa, Satuan",Reguler,Tidak Ada,8.2,212000
+1487,Haniva,2026-08-19,Biasa,Reguler,Tidak Ada,10.2,82000
+1488,Febri,2026-08-19,Biasa,Reguler,Tidak Ada,10.9,85000
+1489,Rini Wisma,2026-08-19,Biasa,Reguler,Tidak Ada,6.2,43000
+1490,Dinda,2026-08-19,Biasa,Reguler,Tidak Ada,9.6,67000
+1491,Tety,2026-08-19,Satuan,Reguler,Tidak Ada,0.0,30000
+1492,Husni,2026-08-19,Biasa,Reguler,Tidak Ada,5.3,37000
+1493,Anton,2026-08-19,"Biasa, Satuan",Reguler,Tidak Ada,3.3,79000
+1494,Tania,2026-08-19,"Biasa, Satuan",Reguler,Tidak Ada,3.0,46000
+1495,Riza,2026-08-19,Biasa,Reguler,Tidak Ada,5.2,36000
+1496,Vega,2026-08-20,Biasa,Reguler,Tidak Ada,4.6,32500
+1497,Mia,2026-08-20,Satuan,Reguler,Tidak Ada,0.0,75000
+1498,Deni,2026-08-20,Biasa,Reguler,Tidak Ada,3.0,21000
+1499,Hanif,2026-08-20,Biasa,Reguler,Tidak Ada,3.0,21000
+1500,Ana,2026-08-20,Biasa,Reguler,Tidak Ada,6.2,31000
+1501,Daniel,2026-08-20,Biasa,Reguler,Tidak Ada,8.0,56000
+1502,Ibnu,2026-08-20,Biasa,Khusus,Setrika,5.2,26000
+1503,Ewin,2026-08-20,Biasa,Reguler,Tidak Ada,3.0,21000
+1504,Jajang,2026-08-21,Biasa,Kilat,Tidak Ada,6.1,31000
+1505,Dimas,2026-08-21,Biasa,Reguler,Tidak Ada,7.3,51000
+1506,Raedy,2026-08-21,Biasa,Reguler,Tidak Ada,8.8,61000
+1507,Zulfa,2026-08-21,Biasa,Reguler,Tidak Ada,8.5,60000
+1508,Eceu,2026-08-21,Biasa,Reguler,Tidak Ada,6.1,43000
+1509,Iis,2026-08-21,Biasa,Reguler,Tidak Ada,7.6,53000
+1510,Dedi,2026-08-21,Biasa,Express,Tidak Ada,3.0,30000
+1511,Mila,2026-08-21,Biasa,Reguler,Tidak Ada,7.4,52000
+1512,Dewi / Ali,2026-08-21,Satuan,Reguler,Tidak Ada,0.0,35000
+1513,Yani / Siti,2026-08-21,Satuan,Reguler,Tidak Ada,0.0,50000
+1514,Zakaria,2026-08-21,Biasa,Reguler,Tidak Ada,11.0,77000
+1515,Tety,2026-08-21,Biasa,Reguler,Tidak Ada,6.7,47000
+1516,Rahmat,2026-08-21,Biasa,Reguler,Tidak Ada,10.0,70000
+1517,Tania,2026-08-21,Biasa,Khusus,Setrika,4.8,24000
+1518,Intan,2026-08-21,Satuan,Reguler,Tidak Ada,0.0,135000
+1519,Tety,2026-08-21,Satuan,Reguler,Tidak Ada,0.0,50000
+1520,Andra,2026-08-22,Biasa,Reguler,Tidak Ada,5.5,38500
+1521,Fajar Wisma,2026-08-22,Biasa,Kilat,Tidak Ada,4.2,50000
+1522,Sandra,2026-08-22,Biasa,Reguler,Tidak Ada,5.0,35000
+1523,Citra,2026-08-22,Biasa,Reguler,Tidak Ada,7.7,54000
+1524,Ades,2026-08-22,Biasa,Reguler,Tidak Ada,6.7,47000
+1525,Ades,2026-08-22,Satuan,Reguler,Tidak Ada,0.0,105000
+1526,Herman,2026-08-22,"Biasa, Satuan",Reguler,Tidak Ada,10.2,87000
+1527,Fadli,2026-08-22,Biasa,Reguler,Tidak Ada,6.6,42000
+1528,Dedi,2026-08-22,Biasa,Express,Tidak Ada,3.0,30000
+1529,Anton,2026-08-22,"Biasa, Satuan",Reguler,Tidak Ada,3.0,57000
+1530,Adnan,2026-08-22,Satuan,Reguler,Tidak Ada,0.0,92000
+1531,Ana,2026-08-23,Biasa,Khusus,Setrika,5.4,27000
+1532,Tania,2026-08-23,Biasa,Reguler,Setrika,3.0,36000
+1533,Rizky,2026-08-23,Biasa,Reguler,Tidak Ada,6.0,43000
+1534,Ata,2026-08-23,Biasa,Reguler,Tidak Ada,3.5,25000
+1535,Husni,2026-08-23,"Biasa, Satuan",Reguler,Tidak Ada,9.0,87000
+1536,Rio,2026-08-23,Biasa,Express,Setrika,11.4,78000
+1537,Nainggolan,2026-08-23,Biasa,Reguler,Setrika,6.4,45000
+1538,Febri,2026-08-23,Biasa,Reguler,Tidak Ada,8.5,60000
+1539,Fajar Agraria,2026-08-23,Biasa,Kilat,Tidak Ada,6.7,80500
+1540,Faiz,2026-08-23,Biasa,Reguler,Tidak Ada,5.0,35000
+1541,Salma,2026-08-23,Satuan,Reguler,Tidak Ada,0.0,50000
+1542,Tety,2026-08-23,"Biasa, Satuan",Reguler,Tidak Ada,3.3,79000
+1543,Ibnu,2026-08-23,Biasa,Reguler,Setrika,5.0,67500
+1544,Haniva,2026-08-23,Biasa,Reguler,Tidak Ada,6.4,45000
+1545,Abdul,2026-08-23,Biasa,Reguler,Tidak Ada,9.6,67000
+1546,Vira Dolog,2026-08-23,"Biasa, Satuan",Reguler,Tidak Ada,5.0,50000
+1547,Bona,2026-08-23,Biasa,Reguler,Tidak Ada,5.6,40000
+1548,Octo,2026-08-24,Biasa,Reguler,Tidak Ada,16.0,252000
+1549,Tri,2026-08-24,Biasa,Reguler,Tidak Ada,6.6,46000
+1550,Nur,2026-08-24,Biasa,Reguler,Tidak Ada,5.9,41000
+1551,Wahyu,2026-08-24,Biasa,Reguler,Tidak Ada,5.8,37000
+1552,Mulia,2026-08-24,Biasa,Reguler,Tidak Ada,4.8,34000
+1553,Isni,2026-08-24,Biasa,Reguler,Tidak Ada,9.9,49500
+1554,Vega,2026-08-24,Biasa,Reguler,Tidak Ada,3.0,21000
+1555,Taufik,2026-08-24,"Biasa, Satuan",Reguler,Tidak Ada,12.6,103000
+1556,Iis,2026-08-24,Biasa,Reguler,Tidak Ada,5.0,35000
+1557,Sahrul,2026-08-24,Biasa,Reguler,Tidak Ada,7.8,55000
+1558,Ani,2026-08-24,"Biasa, Satuan",Reguler,Tidak Ada,5.6,54000
+1559,Ilham,2026-08-24,"Biasa, Satuan",Reguler,Tidak Ada,14.0,128000
+1560,Raedy,2026-08-24,Biasa,Reguler,Tidak Ada,7.2,50000
+1561,Rere,2026-08-24,Satuan,Reguler,Tidak Ada,0.0,55000
+1562,Rini Agraria,2026-08-24,Biasa,Reguler,Tidak Ada,7.3,57000
+1563,Nisa,2026-08-24,Biasa,Reguler,Tidak Ada,5.3,37000
+1564,Ewin,2026-08-24,"Biasa, Satuan",Reguler,Tidak Ada,5.2,67000
+1565,Vani,2026-08-24,Biasa,Reguler,Tidak Ada,5.5,38500
+1566,Riza,2026-08-24,Biasa,Reguler,Tidak Ada,3.8,26000
+1567,Bellia,2026-08-24,Biasa,Reguler,Tidak Ada,4.8,34000
+1568,Budi,2026-08-24,Satuan,Reguler,Tidak Ada,0.0,40000
+1569,Rifhani,2026-08-24,Biasa,Reguler,Tidak Ada,4.5,31000
+1570,Bagus,2026-08-24,Biasa,Khusus,Setrika,8.7,43500
+1571,Eko,2026-08-25,Biasa,Reguler,Tidak Ada,10.1,55000
+1572,Vera,2026-08-25,Biasa,Reguler,Tidak Ada,6.2,43000
+1573,Sandra,2026-08-25,Biasa,Reguler,Tidak Ada,3.7,26000
+1574,Tety,2026-08-25,Biasa,Reguler,Tidak Ada,5.0,35000
+1575,Deni,2026-08-25,Biasa,Reguler,Tidak Ada,3.0,21000
+1576,Siti,2026-08-25,Satuan,Reguler,Tidak Ada,0.0,30000
+1577,Hanin,2026-08-25,Biasa,Express,Tidak Ada,8.2,82000
+1578,Putri,2026-08-25,Biasa,Express,Tidak Ada,5.0,50000
+1579,Eta,2026-08-25,Biasa,Reguler,Cuci Kering,5.2,26000
+1580,Mia,2026-08-25,Satuan,Reguler,Tidak Ada,0.0,25000
+1581,Marsita,2026-08-25,Satuan,Reguler,Tidak Ada,0.0,67000
+1582,Sigit,2026-08-25,Biasa,Reguler,Tidak Ada,3.0,21000
+1583,Tania,2026-08-26,Biasa,Reguler,Tidak Ada,8.6,61000
+1584,Herman,2026-08-26,Biasa,Reguler,Tidak Ada,6.4,45000
+1585,Robby,2026-08-26,Biasa,Reguler,Tidak Ada,12.0,129000
+1586,Rio,2026-08-26,Biasa,Reguler,Tidak Ada,3.0,21000
+1587,Yusuf,2026-08-26,Satuan,Reguler,Tidak Ada,0.0,135000
+1588,Dinda,2026-08-26,Biasa,Reguler,Tidak Ada,9.6,67000
+1589,Taufik,2026-08-26,Satuan,Reguler,Tidak Ada,0.0,30000
+1590,Mila,2026-08-26,Biasa,Reguler,Tidak Ada,5.7,40000
+1591,Hanif,2026-08-26,Biasa,Reguler,Tidak Ada,3.0,21000
+1592,Nur,2026-08-26,Biasa,Reguler,Tidak Ada,3.0,21000
+1593,Sumarto,2026-08-26,Satuan,Reguler,Tidak Ada,0.0,54000
+1594,Sari,2026-08-26,Satuan,Reguler,Tidak Ada,0.0,50000
+1595,Iwan Grab,2026-08-26,Biasa,Reguler,Tidak Ada,3.6,25000
+1596,Husni,2026-08-26,Biasa,Reguler,Tidak Ada,5.3,37000
+1597,Ayu / Rini,2026-08-26,Satuan,Reguler,Tidak Ada,0.0,20000
+1598,Peni,2026-08-27,Biasa,Reguler,Tidak Ada,4.6,32000
+1599,Febri,2026-08-27,Biasa,Reguler,Tidak Ada,10.3,72000
+1600,Dimas,2026-08-27,Biasa,Reguler,Tidak Ada,6.6,46000
+1601,Grace,2026-08-27,"Biasa, Satuan",Reguler,Tidak Ada,7.1,65000
+1602,Tania,2026-08-27,Biasa,Reguler,Tidak Ada,3.7,26000
+1603,Tety,2026-08-27,Biasa,Reguler,Tidak Ada,5.3,37000
+1604,Ana,2026-08-27,Biasa,Khusus,Setrika,10.0,50000
+1605,Intan,2026-08-27,Satuan,Reguler,Tidak Ada,0.0,35000
+1606,Anton,2026-08-27,"Biasa, Satuan",Reguler,Tidak Ada,6.0,66000
+1607,Ewin,2026-08-27,Biasa,Reguler,Tidak Ada,3.0,21000
+1608,Rini Wisma,2026-08-27,Biasa,Reguler,Tidak Ada,5.8,50000
+1609,Herman,2026-08-27,Satuan,Reguler,Tidak Ada,0.0,80000
+1610,Sari,2026-08-27,Biasa,Express,Tidak Ada,3.0,30000
+1611,Iis,2026-08-27,Biasa,Reguler,Tidak Ada,8.7,61000
+1612,Bombom,2026-08-28,Biasa,Express,Cuci Lipat,5.0,35000
+1613,Tania,2026-08-28,Biasa,Khusus,Setrika,3.2,16000
+1614,Zulfa,2026-08-28,Biasa,Reguler,Tidak Ada,10.6,74000
+1615,Arum,2026-08-28,"Biasa, Satuan",Reguler,Tidak Ada,7.0,79000
+1616,Sandra,2026-08-28,Biasa,Reguler,Tidak Ada,5.4,38000
+1617,Pandu,2026-08-28,Satuan,Reguler,Tidak Ada,0.0,49000
+1618,Fadli,2026-08-28,Biasa,Reguler,Tidak Ada,5.0,35000
+1619,Nainggolan,2026-08-28,Biasa,Khusus,Setrika,5.8,29000
+1620,Rohmat,2026-08-28,Biasa,Reguler,Tidak Ada,9.0,63000
+1621,Ricky,2026-08-28,Biasa,Reguler,Tidak Ada,3.8,27000
+1622,Octo,2026-08-28,Biasa,Kilat,Tidak Ada,3.0,36000
+1623,Ana,2026-08-29,Biasa,Reguler,Tidak Ada,5.6,28000
+1624,Franky,2026-08-29,Biasa,Reguler,Tidak Ada,4.0,28000
+1625,Andra,2026-08-29,Biasa,Reguler,Tidak Ada,5.9,41000
+1626,Rini Agraria,2026-08-29,Biasa,Reguler,Tidak Ada,6.7,47000
+1627,Febri,2026-08-29,Satuan,Reguler,Tidak Ada,0.0,30000
+1628,Fajar Wisma,2026-08-29,Biasa,Kilat,Tidak Ada,4.0,48000
+1629,Husni,2026-08-29,"Biasa, Satuan",Reguler,Tidak Ada,7.5,88000
+1630,Deni,2026-08-29,Biasa,Reguler,Tidak Ada,3.0,21000
+1631,Ibnu,2026-08-29,Biasa,Khusus,Setrika,7.3,36500
+1632,Dedi,2026-08-29,Biasa,Express,Tidak Ada,3.6,36000
+1633,Irsyad,2026-08-29,Biasa,Reguler,Tidak Ada,6.5,45500
+1634,Tety,2026-08-29,Satuan,Reguler,Tidak Ada,0.0,39000
+1635,Martin,2026-08-30,"Biasa, Satuan",Reguler,Tidak Ada,10.3,191000
+1636,Citra,2026-08-30,Biasa,Reguler,Tidak Ada,5.6,36000
+1637,Febri,2026-08-30,Biasa,Reguler,Tidak Ada,6.4,45000
+1638,Raedy,2026-08-30,Biasa,Reguler,Tidak Ada,4.7,33000
+1639,Tety,2026-08-30,Biasa,Reguler,Tidak Ada,5.2,36000
+1640,Ani,2026-08-30,Biasa,Reguler,Tidak Ada,7.2,50000
+1641,Ana,2026-08-30,Biasa,Khusus,Setrika,4.8,24000
+1642,Ibnu,2026-08-30,Satuan,Reguler,Tidak Ada,0.0,30000
+1643,Destri,2026-08-30,Biasa,Reguler,Tidak Ada,4.0,28000
+1644,Herman,2026-08-30,Biasa,Reguler,Tidak Ada,6.7,47000
+1645,Thoriq,2026-08-30,Biasa,Kilat,Tidak Ada,3.0,36000
+1646,Bona,2026-08-30,Biasa,Reguler,Tidak Ada,9.5,61000
+1647,Mulia,2026-08-30,"Biasa, Satuan",Reguler,Tidak Ada,3.1,37000
+1648,Rifhani,2026-08-30,Biasa,Reguler,Tidak Ada,5.3,37000
+1649,Abdul,2026-08-30,Biasa,Reguler,Tidak Ada,9.0,63000
+1650,Vera,2026-08-31,Biasa,Reguler,Tidak Ada,5.6,40000
+1651,Misnan,2026-08-31,Biasa,Reguler,Tidak Ada,4.0,28000
+1652,Wahyu,2026-08-31,Biasa,Reguler,Tidak Ada,4.3,30000
+1653,Yani / Siti,2026-08-31,Satuan,Reguler,Tidak Ada,0.0,27000
+1654,Faiz,2026-08-31,Biasa,Reguler,Tidak Ada,5.7,40000
+1655,Octo,2026-08-31,Satuan,Reguler,Tidak Ada,0.0,49000
+1656,Taufik,2026-08-31,"Biasa, Satuan",Reguler,Tidak Ada,12.4,102000
+1657,Sahrul,2026-08-31,Biasa,Reguler,Tidak Ada,5.3,37000
+1658,Tania,2026-08-31,Biasa,Reguler,Tidak Ada,5.7,60000
+1659,Adam,2026-08-31,Biasa,Reguler,Tidak Ada,10.0,70000
+1660,Vega,2026-08-31,Biasa,Reguler,Tidak Ada,6.6,46000
+1661,Arum,2026-08-31,Biasa,Reguler,Tidak Ada,9.2,65000
+1662,Vani,2026-08-31,Biasa,Reguler,Tidak Ada,6.7,48000
+1663,Haniva,2026-08-31,Biasa,Reguler,Tidak Ada,8.5,59000
+1664,Bellia,2026-08-31,Biasa,Reguler,Tidak Ada,4.3,30000
+1665,Dewi Alex,2026-08-31,Satuan,Reguler,Tidak Ada,0.0,60000
+1666,Hari,2026-09-01,"Biasa, Satuan",Reguler,Tidak Ada,3.7,36000
+1667,Tatang,2026-09-01,Biasa,Reguler,Tidak Ada,3.0,21000
+1668,Irsyad,2026-09-01,Biasa,Reguler,Tidak Ada,4.2,29000
+1669,Desiri,2026-09-01,Satuan,Reguler,Tidak Ada,0.0,22000
+1670,Rere,2026-09-01,Biasa,Reguler,Treatment,3.0,31000
+1671,Febri,2026-09-01,"Biasa, Satuan",Reguler,Tidak Ada,7.0,94000
+1672,Toto,2026-09-01,Biasa,Kilat,Tidak Ada,3.0,36000
+1673,Husni,2026-09-01,"Biasa, Satuan",Reguler,Tidak Ada,8.0,84000
+1674,Sandra,2026-09-01,Biasa,Reguler,Tidak Ada,6.3,44000
+1675,Anton,2026-09-01,Satuan,Reguler,Tidak Ada,0.0,107000
+1676,Peni,2026-09-01,"Biasa, Satuan",Reguler,Tidak Ada,7.6,63000
+1677,Rini,2026-09-01,Biasa,Reguler,Tidak Ada,6.2,43000
+1678,Teva,2026-09-01,"Biasa, Satuan",Reguler,Tidak Ada,3.0,66000
+1679,William,2026-09-01,"Biasa, Satuan",Reguler,Tidak Ada,3.8,42000
+1680,Rio,2026-09-01,Biasa,Khusus,Setrika,7.1,43000
+1681,Fajar Agraria,2026-09-02,"Biasa, Satuan",Reguler,Tidak Ada,10.2,132000
+1682,Dimas,2026-09-02,Biasa,Reguler,Tidak Ada,8.7,61000
+1683,Iis,2026-09-02,Biasa,Reguler,Tidak Ada,6.4,45000
+1684,Rere,2026-09-02,Biasa,Reguler,Tidak Ada,3.0,21000
+1685,Bagus,2026-09-02,Biasa,Khusus,Setrika,10.8,65000
+1686,Isni,2026-09-02,Biasa,Reguler,Tidak Ada,8.8,53000
+1687,Tania,2026-09-02,Biasa,Reguler,Tidak Ada,4.2,25000
+1688,Lukman,2026-09-02,Satuan,Khusus,Setrika,0.0,24000
+1689,Toto,2026-09-03,Biasa,Kilat,Tidak Ada,3.0,36000
+1690,Herman,2026-09-03,Biasa,Reguler,Setrika,6.6,71000
+1691,Yusuf,2026-09-03,Biasa,Reguler,Tidak Ada,7.0,49000
+1692,Mia,2026-09-03,"Biasa, Satuan",Reguler,Tidak Ada,7.5,60000
+1693,Sasongko,2026-09-03,"Biasa, Satuan",Reguler,Tidak Ada,7.5,77000
+1694,Rini,2026-09-03,"Biasa, Satuan",Reguler,Tidak Ada,4.0,68000
+1695,Deni,2026-09-03,Biasa,Reguler,Tidak Ada,8.6,61000
+1696,Leman,2026-09-03,"Biasa, Satuan",Reguler,Treatment,14.0,106000
+1697,Yani,2026-09-03,Satuan,Reguler,Tidak Ada,0.0,35000
+1698,Rere,2026-09-04,Biasa,Reguler,Treatment,6.3,54000
+1699,Citra,2026-09-04,Biasa,Reguler,Tidak Ada,9.8,68000
+1700,Febri,2026-09-04,Biasa,Reguler,Treatment,7.3,61000
+1701,Fajar,2026-09-04,Biasa,Reguler,Tidak Ada,5.1,35000
+1702,Anggarani,2026-09-04,Biasa,Reguler,Tidak Ada,4.3,30000
+1703,Fadil,2026-09-04,Biasa,Reguler,Tidak Ada,11.6,81000
+1704,Sri,2026-09-04,"Biasa, Satuan",Reguler,Tidak Ada,3.2,142000
+1705,Deni,2026-09-04,Biasa,Reguler,Tidak Ada,3.0,21000
+1706,Tety,2026-09-04,Biasa,Reguler,Tidak Ada,3.3,23000
+1707,Anton,2026-09-04,Biasa,Kilat,Tidak Ada,3.0,111000
+1708,Marsita,2026-09-04,Satuan,Reguler,Tidak Ada,0.0,12000
+1709,Husni,2026-09-04,Biasa,Reguler,Tidak Ada,11.3,79000
+1710,Ilham,2026-09-04,Biasa,Reguler,Tidak Ada,14.3,99500
+1711,Iwan,2026-09-04,Biasa,Reguler,Tidak Ada,3.0,21000
+1712,Selfi,2026-09-05,Biasa,Reguler,Tidak Ada,4.0,28000
+1713,Mulia,2026-09-05,Biasa,Reguler,Tidak Ada,3.0,21000
+1714,Melly,2026-09-05,Biasa,Reguler,Tidak Ada,3.7,26000
+1715,Rifhani,2026-09-05,"Biasa, Satuan",Reguler,Tidak Ada,5.0,50000
+1716,Fajar Agraria,2026-09-05,Satuan,Reguler,Tidak Ada,0.0,99000
+1717,Abdul,2026-09-05,Satuan,Reguler,Tidak Ada,0.0,44000
+1718,Vani,2026-09-05,Biasa,Reguler,Tidak Ada,7.0,49000
+1719,Ewin,2026-09-05,Biasa,Kilat,Tidak Ada,5.0,60000
+1720,Taufik,2026-09-05,Biasa,Reguler,Tidak Ada,10.6,74000
+1721,Arin,2026-09-05,Biasa,Reguler,Tidak Ada,3.0,21000
+1722,Mia,2026-09-05,Biasa,Reguler,Tidak Ada,3.0,21000
+1723,Sandra,2026-09-05,Biasa,Reguler,Tidak Ada,6.0,42000
+1724,Faiz,2026-09-05,Biasa,Reguler,Tidak Ada,6.7,47000
+1725,Sahrul,2026-09-05,Biasa,Reguler,Tidak Ada,6.0,42000
+1726,Uncle,2026-09-05,Biasa,Reguler,Tidak Ada,3.0,21000
+1727,Deni,2026-09-05,Biasa,Reguler,Tidak Ada,9.6,67000
+1728,Syifa,2026-09-05,Biasa,Kilat,Tidak Ada,6.5,65000
+1729,Wahyu,2026-09-05,Biasa,Express,Tidak Ada,3.0,30000
+1730,Herman,2026-09-05,Biasa,Reguler,Tidak Ada,7.0,42000
+1731,Onet,2026-09-05,Satuan,Reguler,Tidak Ada,0.0,112500
+1732,Tania,2026-09-06,Biasa,Reguler,Tidak Ada,4.0,24000
+1733,Tania,2026-09-06,Biasa,Kilat,Tidak Ada,6.5,52000
+1734,Hanif,2026-09-06,Biasa,Reguler,Tidak Ada,4.3,30000
+1735,Irsyad,2026-09-06,"Biasa, Satuan",Reguler,Tidak Ada,3.0,41000
+1736,Tety,2026-09-06,Biasa,Reguler,Tidak Ada,4.9,34000
+1737,Sasongko,2026-09-06,"Biasa, Satuan",Reguler,Tidak Ada,4.5,60000
+1738,Rere,2026-09-06,"Biasa, Satuan",Reguler,Tidak Ada,5.0,52000
+1739,Martin,2026-09-06,Satuan,Reguler,Tidak Ada,0.0,191000
+1740,Andra,2026-09-06,Biasa,Reguler,Tidak Ada,7.0,49000
+1741,Ibnu,2026-09-06,Biasa,Reguler,Tidak Ada,13.3,80000
+1742,Dedy,2026-09-06,Biasa,Reguler,Tidak Ada,4.3,30000
+1743,Anton,2026-09-06,"Biasa, Satuan",Reguler,Tidak Ada,3.0,165000
+1744,Hari,2026-09-06,Biasa,Reguler,Tidak Ada,9.0,63000
+1745,Mila,2026-09-06,Satuan,Reguler,Tidak Ada,0.0,46000
+1746,Lintang,2026-09-07,"Biasa, Satuan",Reguler,Tidak Ada,3.5,54000
+1747,Tatang,2026-09-07,Biasa,Reguler,Tidak Ada,3.0,21000
+1748,Riza,2026-09-07,Biasa,Reguler,Tidak Ada,5.0,35000
+1749,Bellia,2026-09-07,"Biasa, Satuan",Reguler,Tidak Ada,3.0,57000
+1750,Tri,2026-09-07,Biasa,Reguler,Tidak Ada,9.0,63000
+1751,Husni,2026-09-07,Biasa,Reguler,Tidak Ada,6.4,45000
+1752,Dinda,2026-09-07,Biasa,Reguler,Tidak Ada,5.6,39000
+1753,Raedy,2026-09-07,"Biasa, Satuan",Reguler,Tidak Ada,9.0,88000
+1754,Iis,2026-09-07,Biasa,Reguler,Tidak Ada,5.7,40000
+1755,Anasera,2026-09-07,Biasa,Reguler,Tidak Ada,4.6,32000
+1756,Dewi,2026-09-07,Satuan,Reguler,Tidak Ada,0.0,60000
+1757,Deni,2026-09-07,Biasa,Reguler,Tidak Ada,8.0,56000
+1758,Bagus,2026-09-08,"Biasa, Satuan",Reguler,Tidak Ada,7.0,56000
+1759,Revan,2026-09-08,Biasa,Reguler,Tidak Ada,6.3,44000
+1760,Yusuf,2026-09-08,"Biasa, Satuan",Reguler,Tidak Ada,5.8,61000
+1761,Dimas,2026-09-08,Biasa,Reguler,Tidak Ada,7.5,52000
+1762,Eceu,2026-09-08,Biasa,Reguler,Tidak Ada,5.0,35000
+1763,Sasongko,2026-09-08,Satuan,Reguler,Tidak Ada,0.0,25000
+1764,Wisma Sani,2026-09-08,Satuan,Reguler,Tidak Ada,0.0,0
+1765,Rere,2026-09-08,Biasa,Reguler,Treatment,7.2,61000
+1766,Sandra,2026-09-08,Satuan,Reguler,Tidak Ada,0.0,45000
+1767,Bona,2026-09-08,Biasa,Khusus,Setrika,8.4,50000
+1768,Uncle,2026-09-08,Biasa,Reguler,Tidak Ada,3.2,22000
+1769,Dewi,2026-09-09,Satuan,Reguler,Tidak Ada,0.0,30000
+1770,Budi,2026-09-09,Satuan,Reguler,Tidak Ada,0.0,43000
+1771,Sasongko,2026-09-09,Biasa,Reguler,Treatment,5.0,45000
+1772,Kautsar,2026-09-09,Biasa,Reguler,Tidak Ada,11.5,80000
+1773,Rio,2026-09-09,Biasa,Reguler,Setrika,7.0,45000
+1774,Rere,2026-09-09,"Biasa, Satuan",Reguler,Tidak Ada,3.0,46000
+1775,Tety,2026-09-09,Satuan,Reguler,Tidak Ada,0.0,15000
+1776,Muhtar,2026-09-09,Biasa,Reguler,Tidak Ada,4.0,28000
+1777,Rohmat,2026-09-09,Biasa,Reguler,Tidak Ada,12.0,84000
+1778,Deni,2026-09-09,"Biasa, Satuan",Reguler,Tidak Ada,13.5,109500
+1779,Octo,2026-09-09,Biasa,Reguler,Tidak Ada,12.0,84000
+1780,Iin,2026-09-09,Satuan,Reguler,Tidak Ada,0.0,15000
+1781,Rokiyah,2026-09-09,Satuan,Reguler,Tidak Ada,0.0,28000
+1782,Toto,2026-09-10,Biasa,Kilat,Tidak Ada,3.0,36000
+1783,Herman,2026-09-10,"Biasa, Satuan",Reguler,Tidak Ada,6.3,74000
+1784,Rizky,2026-09-10,Biasa,Reguler,Tidak Ada,8.2,57000
+1785,Fajar Agraria,2026-09-10,Satuan,Kilat,Tidak Ada,0.0,66000
+1786,Rati,2026-09-10,Satuan,Reguler,Tidak Ada,0.0,113000
+1787,Deni,2026-09-10,Satuan,Reguler,Tidak Ada,0.0,91000
+1788,Mia,2026-09-10,"Biasa, Satuan",Reguler,Tidak Ada,9.0,93000
+1789,Tety,2026-09-10,Biasa,Reguler,Tidak Ada,3.2,22000
+1790,Rere,2026-09-10,Biasa,Reguler,Tidak Ada,3.0,21000
+1791,Sanora,2026-09-10,Biasa,Reguler,Tidak Ada,7.0,49000
+1792,Citra,2026-09-10,Biasa,Reguler,Treatment,6.8,67000
+1793,Isowan,2026-09-10,Satuan,Reguler,Tidak Ada,0.0,110000
+1794,Yani,2026-09-10,Satuan,Reguler,Tidak Ada,0.0,14000
+1795,Cila,2026-09-10,Satuan,Reguler,Tidak Ada,0.0,76000
+1796,Tania,2026-09-10,Biasa,Khusus,Setrika,4.2,25000
+1797,Selfi,2026-09-11,Biasa,Reguler,Tidak Ada,3.0,21000
+1798,Wahyu,2026-09-11,Biasa,Reguler,Tidak Ada,12.0,84000
+1799,William,2026-09-11,Biasa,Reguler,Tidak Ada,5.0,35000
+1800,Sahrul,2026-09-11,Biasa,Reguler,Tidak Ada,5.2,36000
+1801,Anggarani,2026-09-11,Biasa,Reguler,Tidak Ada,5.0,35000
+1802,Ewin,2026-09-11,Biasa,Reguler,Tidak Ada,5.4,38000
+1803,Rere,2026-09-11,Biasa,Reguler,Tidak Ada,3.0,21000
+1804,Febri,2026-09-11,Biasa,Reguler,Tidak Ada,7.7,54000
+1805,Anton,2026-09-11,"Biasa, Satuan",Reguler,Tidak Ada,3.0,115000
+1806,Ingo,2026-09-11,"Biasa, Satuan",Express,Tidak Ada,9.5,105500
+1807,Sasongko,2026-09-11,Biasa,Reguler,Tidak Ada,5.0,45000
+1808,Tety,2026-09-11,Satuan,Reguler,Tidak Ada,0.0,20000
+1809,Husni,2026-09-11,"Biasa, Satuan",Reguler,Tidak Ada,10.0,98000
+1810,Pamuji,2026-09-11,Biasa,Khusus,Setrika,6.2,37000
+1811,Ali,2026-09-12,Biasa,Reguler,Tidak Ada,3.2,22000
+1812,Tatang,2026-09-12,Biasa,Reguler,Tidak Ada,3.0,21000
+1813,Amar,2026-09-12,Biasa,Reguler,Tidak Ada,4.2,30000
+1814,Iis,2026-09-12,Biasa,Reguler,Tidak Ada,6.0,42000
+1815,Hari,2026-09-12,"Biasa, Satuan",Reguler,Tidak Ada,10.8,91000
+1816,Peni,2026-09-12,"Biasa, Satuan",Reguler,Tidak Ada,4.2,75000
+1817,Anora,2026-09-12,Biasa,Reguler,Tidak Ada,6.5,45000
+1818,Mia,2026-09-12,Biasa,Reguler,Tidak Ada,3.3,23000
+1819,Faiz,2026-09-12,Biasa,Reguler,Tidak Ada,7.0,49000
+1820,Fadli,2026-09-12,Biasa,Reguler,Tidak Ada,7.2,50000
+1821,Vani,2026-09-12,Biasa,Reguler,Tidak Ada,7.0,49000
+1822,Fajar Wisma,2026-09-12,Biasa,Express,Tidak Ada,6.0,60000
+1823,Abdul,2026-09-12,Biasa,Reguler,Tidak Ada,3.6,25000
+1824,Mulia,2026-09-12,Biasa,Reguler,Tidak Ada,3.0,21000
+1825,Adam,2026-09-12,"Biasa, Satuan",Reguler,Tidak Ada,9.0,78000
+1826,Taufik,2026-09-12,"Biasa, Satuan",Reguler,Tidak Ada,11.2,88000
+1827,Isni,2026-09-12,Biasa,Khusus,Setrika,9.0,54000
+1828,Rifhani,2026-09-12,Biasa,Reguler,Tidak Ada,4.3,30000
+1829,Naomi,2026-09-12,Biasa,Reguler,Tidak Ada,6.0,42000
+1830,Hanif,2026-09-12,Biasa,Reguler,Tidak Ada,3.6,25000
+1831,Tety,2026-09-12,Biasa,Kilat,Tidak Ada,3.0,36000
+1832,Tety,2026-09-13,Biasa,Reguler,Tidak Ada,4.5,31500
+1833,Eko,2026-09-13,Biasa,Khusus,Setrika,13.0,78000
+1834,Ibnu,2026-09-13,Satuan,Reguler,Tidak Ada,0.0,105000
+1835,Tety,2026-09-13,Satuan,Reguler,Tidak Ada,0.0,20000
+1836,Nisa,2026-09-13,Biasa,Reguler,Tidak Ada,5.3,37000
+1837,Martin,2026-09-13,Biasa,Reguler,Tidak Ada,8.4,131000
+1838,Denny,2026-09-13,"Biasa, Satuan",Reguler,Tidak Ada,18.0,205000
+1839,Ibnu,2026-09-13,Biasa,Khusus,Setrika,11.7,70000
+1840,Belia,2026-09-13,Biasa,Reguler,Tidak Ada,4.4,31000
+1841,Riza,2026-09-13,Biasa,Reguler,Tidak Ada,4.4,31000
+1842,Tania,2026-09-13,Biasa,Khusus,Setrika Express,5.4,43000
+1843,Tania,2026-09-13,Biasa,Khusus,Setrika,8.0,48000
+1844,Vera,2026-09-14,Biasa,Reguler,Tidak Ada,11.3,79000
+1845,Herman,2026-09-14,"Biasa, Satuan",Reguler,Tidak Ada,8.0,86000
+1846,Nur,2026-09-14,Satuan,Reguler,Tidak Ada,0.0,15000
+1847,Lukman,2026-09-14,Biasa,Khusus,Setrika,7.0,52000
+1848,Lukman,2026-09-14,Biasa,Reguler,Tidak Ada,4.5,31500
+1849,Rizky,2026-09-14,"Biasa, Satuan",Reguler,Tidak Ada,4.4,41000
+1850,Sasongko,2026-09-14,Biasa,Reguler,Treatment,3.0,31000
+1851,Dimas,2026-09-14,Biasa,Reguler,Tidak Ada,9.3,65000
+1852,Yusuf,2026-09-14,Biasa,Reguler,Tidak Ada,7.7,54000
+1853,Hasui,2026-09-14,Biasa,Reguler,Tidak Ada,8.7,61000
+1854,Raedy,2026-09-14,Biasa,Reguler,Tidak Ada,6.0,42000
+1855,Sandra,2026-09-14,Biasa,Reguler,Tidak Ada,7.1,50000
+1856,Dinda,2026-09-14,Biasa,Reguler,Tidak Ada,5.3,37000
+1857,Rere,2026-09-14,Biasa,Reguler,Tidak Ada,5.7,40000
+1858,Ilham,2026-09-14,Biasa,Reguler,Tidak Ada,15.4,108000
+1859,Budi,2026-09-14,Satuan,Reguler,Tidak Ada,0.0,65000
+1860,Yani,2026-09-14,Satuan,Reguler,Tidak Ada,0.0,14000
+1861,Uncle,2026-09-14,Biasa,Reguler,Tidak Ada,3.8,27000
+1862,Amar,2026-09-15,Biasa,Reguler,Tidak Ada,3.7,26000
+1863,Mila,2026-09-15,"Biasa, Satuan",Reguler,Tidak Ada,5.0,49000
+1864,Bagus,2026-09-15,Biasa,Khusus,Setrika,11.7,70000
+1865,Rere,2026-09-15,"Biasa, Satuan",Reguler,Treatment,8.7,81000
+1866,Febri,2026-09-15,Biasa,Reguler,Tidak Ada,6.7,47000
+1867,Ata,2026-09-15,Biasa,Reguler,Tidak Ada,5.0,35000
+1868,Iis,2026-09-15,Biasa,Reguler,Tidak Ada,6.0,42000
+1869,Dessy,2026-09-15,Biasa,Reguler,Tidak Ada,3.6,25000
+1870,Nesty,2026-09-15,Satuan,Reguler,Tidak Ada,0.0,60000
+1871,Ika,2026-09-15,Satuan,Reguler,Tidak Ada,0.0,80000
+1872,Leman,2026-09-15,Biasa,Reguler,Tidak Ada,10.2,71000
+1873,Ades,2026-09-15,Biasa,Reguler,Tidak Ada,8.2,57000
+1874,Ades,2026-09-15,Satuan,Reguler,Tidak Ada,0.0,65000
+1875,Ades,2026-09-15,Satuan,Reguler,Tidak Ada,0.0,80000
+1876,Bona,2026-09-15,Biasa,Reguler,Tidak Ada,7.2,43000
+1877,Cila,2026-09-15,Satuan,Reguler,Tidak Ada,0.0,28000
+1878,Peni,2026-09-16,Biasa,Khusus,Setrika,3.0,18000
+1879,Deni,2026-09-16,"Biasa, Satuan",Reguler,Tidak Ada,3.0,45000
+1880,Tri,2026-09-16,Biasa,Reguler,Tidak Ada,10.0,70000
+1881,Iwan Grab,2026-09-16,Biasa,Reguler,Treatment,3.3,33000
+1882,Melly,2026-09-16,Biasa,Express,Tidak Ada,3.0,30000
+1883,Iin,2026-09-16,"Biasa, Satuan",Reguler,Setrika,7.0,92000
+1884,Anton,2026-09-16,"Biasa, Satuan",Reguler,Tidak Ada,5.0,91000
+1885,Eko,2026-09-16,Satuan,Reguler,Tidak Ada,0.0,60000
+1886,Denny,2026-09-16,Biasa,Reguler,Tidak Ada,10.2,71000
+1887,Mia,2026-09-17,Biasa,Reguler,Tidak Ada,8.0,56000
+1888,Sasongko,2026-09-17,"Biasa, Satuan",Reguler,Tidak Ada,5.0,60000
+1889,Sandra,2026-09-17,Biasa,Reguler,Tidak Ada,6.4,45000
+1890,Rere,2026-09-17,Biasa,Reguler,Treatment,7.2,60000
+1891,Eceu,2026-09-17,Biasa,Reguler,Tidak Ada,7.2,50000
+1892,Rioteo,2026-09-17,Biasa,Express,Tidak Ada,3.0,31000
+1893,Franky,2026-09-17,Biasa,Reguler,Tidak Ada,6.2,43000
+1894,Husni,2026-09-17,"Biasa, Satuan",Reguler,Tidak Ada,9.4,94000
+1895,Anasera,2026-09-17,Satuan,Reguler,Tidak Ada,0.0,48000
+1896,Marsita,2026-09-18,Satuan,Reguler,Tidak Ada,0.0,12000
+1897,Tania,2026-09-18,Biasa,Khusus,Setrika,3.0,18000
+1898,Fajar Agraria,2026-09-18,"Biasa, Satuan",Reguler,Tidak Ada,8.0,106000
+1899,Mila,2026-09-18,"Biasa, Satuan",Reguler,Tidak Ada,3.0,90000
+1900,Herman,2026-09-18,Biasa,Reguler,Tidak Ada,4.5,31500
+1901,Citra,2026-09-18,Satuan,Reguler,Tidak Ada,0.0,100000
+1902,Febri,2026-09-18,Satuan,Reguler,Treatment,0.0,55000
+1903,Fajar Wisma,2026-09-18,Biasa,Reguler,Tidak Ada,6.6,46000
+1904,Rere,2026-09-18,Satuan,Reguler,Tidak Ada,0.0,68000
+1905,Hanif,2026-09-18,Satuan,Kilat,Tidak Ada,0.0,110000
+1906,Anggarani,2026-09-18,Biasa,Reguler,Tidak Ada,5.2,36000
+1907,Hamud,2026-09-18,Satuan,Reguler,Tidak Ada,0.0,45000
+1908,Anton,2026-09-18,"Biasa, Satuan",Reguler,Tidak Ada,3.0,119000
+1909,Denny,2026-09-18,Biasa,Reguler,Tidak Ada,17.0,149000
+1910,Sdn 07,2026-09-18,"Biasa, Satuan",Reguler,Tidak Ada,8.9,127000
+1911,Bona,2026-09-18,"Biasa, Satuan",Reguler,Tidak Ada,5.5,74000
+1912,Muhtar,2026-09-19,Biasa,Reguler,Tidak Ada,5.0,35000
+1913,Irsyad,2026-09-19,Biasa,Reguler,Tidak Ada,5.6,39000
+1914,Melly,2026-09-19,"Biasa, Satuan",Reguler,Tidak Ada,3.0,56000
+1915,Yusuf,2026-09-19,Biasa,Reguler,Tidak Ada,9.9,69000
+1916,Taufik,2026-09-19,"Biasa, Satuan",Reguler,Tidak Ada,9.0,78000
+1917,Iis,2026-09-19,Biasa,Reguler,Tidak Ada,4.8,34000
+1918,Dewi,2026-09-19,Satuan,Reguler,Tidak Ada,0.0,65000
+1919,Ines,2026-09-19,Biasa,Reguler,Tidak Ada,3.0,21000
+1920,Vani,2026-09-19,Biasa,Reguler,Tidak Ada,8.4,59000
+1921,Abdul,2026-09-19,Biasa,Reguler,Tidak Ada,5.2,36000
+1922,Shahrul,2026-09-19,"Biasa, Satuan",Reguler,Tidak Ada,5.9,51000
+1923,Mulia,2026-09-19,Biasa,Reguler,Tidak Ada,3.0,21000
+1924,Franky,2026-09-19,Satuan,Reguler,Tidak Ada,0.0,40000
+1925,Cila,2026-09-19,Satuan,Reguler,Tidak Ada,0.0,28000
+1926,Tania,2026-09-19,Biasa,Khusus,Setrika Express,5.0,40000
+1927,Wahyu,2026-09-20,Biasa,Express,Tidak Ada,4.0,48000
+1928,Rere,2026-09-20,Biasa,Kilat,Tidak Ada,7.3,98000
+1929,Hari,2026-09-20,"Biasa, Satuan",Reguler,Tidak Ada,12.0,94000
+1930,Martin,2026-09-20,"Biasa, Satuan",Reguler,Tidak Ada,8.0,176000
+1931,Mia,2026-09-20,"Biasa, Satuan",Reguler,Tidak Ada,6.4,65000
+1932,Sasongko,2026-09-20,Biasa,Reguler,Treatment,5.2,46000
+1933,Amar,2026-09-20,Biasa,Reguler,Tidak Ada,5.4,38000
+1934,Faiz,2026-09-20,Biasa,Reguler,Tidak Ada,6.6,46000
+1935,Talita,2026-09-20,Biasa,Reguler,Tidak Ada,3.4,24000
+1936,Andra,2026-09-20,Biasa,Reguler,Tidak Ada,6.6,46000
+1937,Ibnu,2026-09-20,Biasa,Khusus,Setrika,10.8,65000
+1938,Vera,2026-09-20,Biasa,Reguler,Tidak Ada,5.9,41500
+1939,Bellia,2026-09-20,Biasa,Reguler,Tidak Ada,4.0,28000
+1940,Riza,2026-09-20,"Biasa, Satuan",Reguler,Tidak Ada,4.0,43000
+1941,Eko,2026-09-21,Biasa,Reguler,Tidak Ada,3.0,21000
+1942,William,2026-09-21,Biasa,Reguler,Tidak Ada,3.2,22000
+1943,Tety,2026-09-21,Biasa,Reguler,Tidak Ada,5.5,38500
+1944,Nisa,2026-09-21,Biasa,Reguler,Tidak Ada,8.5,59000
+1945,Rani Agraria,2026-09-21,Biasa,Reguler,Tidak Ada,7.4,52000
+1946,Sasongko,2026-09-21,Biasa,Reguler,Treatment,4.0,38000
+1947,Dimas,2026-09-21,Satuan,Reguler,Tidak Ada,0.0,60000
+1948,Husni,2026-09-21,"Biasa, Satuan",Reguler,Tidak Ada,12.0,134000
+1949,Rere,2026-09-21,Biasa,Reguler,Tidak Ada,8.4,59000
+1950,Raedy,2026-09-21,Biasa,Reguler,Tidak Ada,7.0,49000
+1951,Dinda,2026-09-21,Biasa,Reguler,Tidak Ada,7.0,49000
+1952,Iin,2026-09-21,Satuan,Reguler,Tidak Ada,0.0,71000
+1953,Bagus,2026-09-21,Biasa,Khusus,Setrika,11.0,66000
+1954,Denny,2026-09-21,Biasa,Reguler,Tidak Ada,8.6,60000
+1955,Rini Wisma,2026-09-21,"Biasa, Satuan",Reguler,Tidak Ada,6.0,57000
+1956,Ridito,2026-09-21,Biasa,Reguler,Tidak Ada,3.0,21000
+1957,Tania,2026-09-22,Biasa,Khusus,Setrika,7.0,42000
+1958,Mia,2026-09-22,Biasa,Reguler,Tidak Ada,5.6,39000
+1959,Toto,2026-09-22,Biasa,Kilat,Tidak Ada,3.0,36000
+1960,Denny,2026-09-22,"Biasa, Satuan",Reguler,Tidak Ada,8.9,92000
+1961,Vika,2026-09-22,Biasa,Express,Tidak Ada,6.2,68000
+1962,Deny,2026-09-22,Biasa,Reguler,Tidak Ada,3.0,21000
+1963,Rohmat,2026-09-22,Biasa,Reguler,Tidak Ada,11.5,81000
+1964,Rere,2026-09-22,Biasa,Reguler,Tidak Ada,5.8,40000
+1965,Uncle,2026-09-22,Biasa,Reguler,Tidak Ada,5.0,35000
+1966,Hanif,2026-09-22,Biasa,Express,Tidak Ada,3.2,32000
+1967,Eko,2026-09-22,Biasa,Khusus,Setrika,14.4,86000
+1968,Anton,2026-09-22,"Biasa, Satuan",Reguler,Tidak Ada,3.0,63000
+1969,Muhtar,2026-09-23,Biasa,Reguler,Tidak Ada,5.8,40500
+1970,Arin,2026-09-23,Biasa,Reguler,Treatment,4.3,40000
+1971,Sandra,2026-09-23,Biasa,Reguler,Tidak Ada,6.6,46000
+1972,Rere,2026-09-23,"Biasa, Satuan",Reguler,Tidak Ada,4.4,76000
+1973,Ibnu,2026-09-23,Biasa,Khusus,Setrika,5.3,32000
+1974,Herman,2026-09-24,Biasa,Reguler,Tidak Ada,9.3,65000
+1975,Husni,2026-09-24,"Biasa, Satuan",Reguler,Tidak Ada,8.3,86000
+1976,Rere,2026-09-24,Biasa,Reguler,Treatment,8.3,68000
+1977,Febri,2026-09-24,Biasa,Reguler,Treatment,9.5,76000
+1978,Denny,2026-09-24,Biasa,Reguler,Tidak Ada,10.8,72000
+1979,Ewin,2026-09-24,Biasa,Reguler,Tidak Ada,3.0,21000
+1980,Octo,2026-09-24,"Biasa, Satuan",Reguler,Tidak Ada,11.4,110000
+1981,Tania,2026-09-24,Biasa,Khusus,Setrika,6.5,39000
+1982,Anton,2026-09-24,"Biasa, Satuan",Reguler,Tidak Ada,3.0,69000
+1983,Bona,2026-09-24,Biasa,Khusus,Setrika,8.5,51000
+1984,Fajar Agraria,2026-09-25,Biasa,Kilat,Tidak Ada,5.0,60000
+1985,Rizky,2026-09-25,Biasa,Reguler,Tidak Ada,8.5,59500
+1986,Iwan Grab,2026-09-25,Biasa,Reguler,Tidak Ada,3.0,21000
+1987,Sasongko,2026-09-25,Biasa,Reguler,Tidak Ada,3.0,21000
+1988,Dimas,2026-09-25,Biasa,Reguler,Tidak Ada,4.8,34000
+1989,Anggarani,2026-09-25,Biasa,Reguler,Tidak Ada,5.0,35000
+1990,Citra,2026-09-25,Biasa,Reguler,Treatment,9.0,73000
+1991,Ilham,2026-09-25,Biasa,Reguler,Tidak Ada,19.5,136500
+1992,Yusuf,2026-09-25,Biasa,Reguler,Tidak Ada,8.0,56000
+1993,Amar,2026-09-25,Biasa,Reguler,Tidak Ada,4.4,31000
+1994,Dewi,2026-09-25,Satuan,Reguler,Tidak Ada,0.0,35000
+1995,Sdn 07,2026-09-25,Biasa,Reguler,Tidak Ada,14.0,98000
+1996,Mulia,2026-09-26,Biasa,Reguler,Tidak Ada,3.0,21000
+1997,Naomi,2026-09-26,Biasa,Reguler,Tidak Ada,3.0,21000
+1998,Selfi,2026-09-26,Biasa,Reguler,Tidak Ada,4.0,28000
+1999,Rere,2026-09-26,Biasa,Reguler,Treatment,4.3,40000
+2000,Sasongko,2026-09-26,"Biasa, Satuan",Reguler,Tidak Ada,3.0,46000
+2001,Iis,2026-09-26,Biasa,Reguler,Tidak Ada,6.2,43000
+2002,Peni,2026-09-26,"Biasa, Satuan",Reguler,Tidak Ada,6.0,77000
+2003,Deni,2026-09-26,"Biasa, Satuan",Reguler,Tidak Ada,6.2,63000
+2004,Taufik,2026-09-26,Biasa,Reguler,Tidak Ada,9.7,68000
+2005,Iin,2026-09-26,Satuan,Reguler,Tidak Ada,0.0,85000
+2006,Hari,2026-09-26,Biasa,Reguler,Tidak Ada,12.6,88000
+2007,Rioteo,2026-09-26,Satuan,Kilat,Tidak Ada,0.0,36000
+2008,Ingo,2026-09-26,Satuan,Express,Tidak Ada,0.0,150000
+2009,Vira Dolog,2026-09-26,"Biasa, Satuan",Reguler,Tidak Ada,5.0,60000
+2010,Fajar Wisma,2026-09-26,Biasa,Express,Tidak Ada,5.4,54000
+2011,Rere,2026-09-26,Biasa,Reguler,Tidak Ada,4.7,33000
+2012,Martin,2026-09-26,"Biasa, Satuan",Reguler,Tidak Ada,11.0,133000
+2013,Mia,2026-09-27,"Biasa, Satuan",Reguler,Tidak Ada,6.0,57000
+2014,Wahyu,2026-09-27,Biasa,Kilat,Tidak Ada,7.6,68000
+2015,Pamuji,2026-09-27,Biasa,Khusus,Setrika,7.0,42000
+2016,Tania,2026-09-27,Biasa,Khusus,Setrika Express,4.3,34000
+2017,William,2026-09-27,Biasa,Reguler,Tidak Ada,3.3,26000
+2018,Denny,2026-09-27,"Biasa, Satuan",Reguler,Tidak Ada,6.0,66000
+2019,Cila,2026-09-27,Satuan,Reguler,Tidak Ada,0.0,28000
+2020,Herman,2026-09-27,Biasa,Reguler,Tidak Ada,6.0,42000
+2021,Rere,2026-09-27,Satuan,Reguler,Tidak Ada,0.0,25000
+2022,Rifhani,2026-09-27,Biasa,Reguler,Tidak Ada,8.0,56000
+2023,Vani,2026-09-27,Biasa,Reguler,Tidak Ada,6.0,42000
+2024,Tety,2026-09-27,Biasa,Reguler,Tidak Ada,6.2,43000
+2025,Ibnu,2026-09-27,Biasa,Khusus,Setrika,7.0,42000
+2026,Talita,2026-09-27,Biasa,Reguler,Tidak Ada,3.0,21000
+2027,Faiz,2026-09-27,Biasa,Reguler,Tidak Ada,6.0,42000
+2028,Tania,2026-09-27,Biasa,Khusus,Setrika,4.4,26000
+2029,Riza,2026-09-28,Biasa,Reguler,Tidak Ada,4.9,34000
+2030,Bellia,2026-09-28,Biasa,Reguler,Tidak Ada,3.7,26000
+2031,Anton,2026-09-28,"Biasa, Satuan",Reguler,Tidak Ada,3.0,196000
+2032,Nur,2026-09-28,Biasa,Reguler,Tidak Ada,3.0,21000
+2033,Husni,2026-09-28,Biasa,Reguler,Tidak Ada,12.4,87000
+2034,Dinda,2026-09-28,Biasa,Reguler,Treatment,7.0,52000
+2035,Rere,2026-09-28,"Biasa, Satuan",Reguler,Tidak Ada,3.0,61000
+2036,Abdul,2026-09-28,Biasa,Reguler,Tidak Ada,6.0,42000
+2037,Raedy,2026-09-28,Biasa,Reguler,Treatment,8.6,70000
+2038,Ata,2026-09-28,Biasa,Reguler,Tidak Ada,6.0,42000
+2039,Eceu,2026-09-28,Biasa,Reguler,Tidak Ada,6.0,42000
+2040,Nisa,2026-09-28,Biasa,Reguler,Tidak Ada,6.6,46000
+2041,Tri,2026-09-28,Biasa,Reguler,Tidak Ada,9.0,63000
+2042,Dessy,2026-09-28,Biasa,Reguler,Tidak Ada,3.8,27000
+2043,Rio,2026-09-28,"Biasa, Satuan",Reguler,Setrika,17.0,123000
+2044,Leman,2026-09-28,Biasa,Reguler,Tidak Ada,9.3,65000
+2045,Tety,2026-09-28,Biasa,Reguler,Tidak Ada,3.5,25000
+2046,Bona,2026-09-28,Biasa,Reguler,Tidak Ada,8.0,56000
+2047,Tania,2026-09-28,Biasa,Khusus,Setrika,5.3,32000
+2048,Mila,2026-09-28,"Biasa, Satuan",Reguler,Tidak Ada,5.0,49000
+2049,Aldin,2026-09-28,Satuan,Reguler,Tidak Ada,0.0,0
+2050,Andra,2026-09-29,Biasa,Reguler,Tidak Ada,5.2,36000
+2051,Denny,2026-09-29,Biasa,Reguler,Tidak Ada,11.0,77000
+2052,Yani,2026-09-29,Satuan,Reguler,Tidak Ada,0.0,14000
+2053,Rini Agraria,2026-09-29,Satuan,Reguler,Tidak Ada,0.0,60000
+2054,Martin,2026-09-29,Biasa,Reguler,Tidak Ada,5.4,32000
+2055,Febri,2026-09-29,Biasa,Reguler,Tidak Ada,9.5,76000
+2056,Ridho,2026-09-29,Biasa,Kilat,Tidak Ada,3.0,36000
+2057,Uncle,2026-09-29,Biasa,Reguler,Tidak Ada,4.3,76000
+2058,Franky,2026-09-29,Biasa,Reguler,Tidak Ada,5.4,38000
+2059,Dimas,2026-09-29,Biasa,Reguler,Tidak Ada,7.7,54000
+2060,Budi,2026-09-29,Satuan,Reguler,Tidak Ada,0.0,35000
+2061,Ines,2026-09-29,Biasa,Reguler,Tidak Ada,3.0,21000
+2062,Sasongko,2026-09-29,Biasa,Reguler,Tidak Ada,4.7,43000
+2063,Ibnu,2026-09-29,Satuan,Reguler,Tidak Ada,0.0,30000
+2064,Anton,2026-09-29,Satuan,Reguler,Tidak Ada,0.0,70000
+2065,Rere,2026-09-29,Biasa,Reguler,Tidak Ada,9.0,35000
+2066,Bagus,2026-09-29,Biasa,Reguler,Tidak Ada,11.5,69000
+2067,Rohmat,2026-09-29,Biasa,Reguler,Tidak Ada,6.4,45000
+2068,Rah,2026-09-29,Satuan,Reguler,Tidak Ada,0.0,30000
