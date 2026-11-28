@@ -1,401 +1,302 @@
-# Forecasting Permintaan Harian UMKM Laundry Kiloan
+# Forecasting Permintaan Harian — JB Laundry (A26-CS042)
 
-Dokumen ini menjelaskan **secara lengkap apa yang dikerjakan di `forecasting_umkm.ipynb`**: dari pemeriksaan data, pembuatan fitur, pelatihan dan perbandingan model, sampai menghasilkan ramalan 7 hari ke depan yang siap dipakai aplikasi.
+Model prediksi harian untuk aplikasi UMKM laundry kiloan. Memperkirakan **berat cucian (kg)**, **jumlah transaksi**, dan **omzet (Rp)** untuk **1–7 hari ke depan**, lengkap dengan rentang ketidakpastian ±80%.
 
-Notebook meramal tiga hal untuk **1–7 hari ke depan**:
-- **Berat cucian harian (kg)** → target utama
-- **Jumlah transaksi harian**
-- **Omzet harian (Rp)**
+> **Status:** prototipe. Model menangkap pola mingguan, tetapi fluktuasi harian di luar pola itu belum bisa diprediksi dengan presisi tinggi (lihat [Hasil](#7-hasil) dan [Keterbatasan](#9-keterbatasan)).
 
 ---
 
 ## Daftar Isi
 
-1. [Gambaran Umum](#1-gambaran-umum)
-2. [Data yang Dipakai](#2-data-yang-dipakai)
-3. [Tahap 1 – Setup dan Load Data](#3-tahap-1--setup-dan-load-data)
-4. [Tahap 2 – Audit Kualitas Data](#4-tahap-2--audit-kualitas-data)
-5. [Tahap 3 – Exploratory Data Analysis](#5-tahap-3--exploratory-data-analysis-eda)
-6. [Tahap 4 – Pembersihan Hari Tutup](#6-tahap-4--pembersihan-hari-tutup)
-7. [Tahap 5 – Feature Engineering](#7-tahap-5--feature-engineering)
-8. [Tahap 6 – Baseline](#8-tahap-6--baseline)
-9. [Tahap 7 – Pelatihan dan Perbandingan Model](#9-tahap-7--pelatihan-dan-perbandingan-model)
-10. [Tahap 8 – Tuning Hyperparameter](#10-tahap-8--tuning-hyperparameter)
-11. [Tahap 9 – Evaluasi di Data Uji](#11-tahap-9--evaluasi-di-data-uji-september)
-12. [Tahap 10 – Interpretasi Model](#12-tahap-10--interpretasi-model)
-13. [Tahap 11 – Multi-Target](#13-tahap-11--multi-target)
-14. [Tahap 12 – Model Final dan Forecast 7 Hari](#14-tahap-12--model-final-dan-forecast-7-hari)
-15. [Ringkasan Hasil](#15-ringkasan-hasil)
-16. [Keterbatasan dan Hal yang Belum Dikerjakan](#16-keterbatasan-dan-hal-yang-belum-dikerjakan)
-17. [Cara Menjalankan](#17-cara-menjalankan)
-18. [Memakai Model di Aplikasi](#18-memakai-model-di-aplikasi)
-19. [Saran Pengembangan](#19-saran-pengembangan)
+1. [Struktur Folder](#1-struktur-folder)
+2. [Data](#2-data)
+3. [Hasil Audit Data](#3-hasil-audit-data)
+4. [Metodologi](#4-metodologi)
+5. [Seleksi Model (tanpa mengintip data uji)](#5-seleksi-model-tanpa-mengintip-data-uji)
+6. [Metrik](#6-metrik)
+7. [Hasil](#7-hasil)
+8. [Memakai Model: `predict.py`](#8-memakai-model-predictpy)
+9. [Keterbatasan](#9-keterbatasan)
+10. [Cara Menjalankan / Melatih Ulang](#10-cara-menjalankan--melatih-ulang)
+11. [Saran Pengembangan](#11-saran-pengembangan)
 
 ---
 
-## 1. Gambaran Umum
-
-Alur kerja notebook (36 sel, 12 tahap):
+## 1. Struktur Folder
 
 ```
-Load data → Audit data → EDA → Bersihkan hari tutup → Buat fitur
-      → Baseline → Latih 5 model ML + Holt-Winters (validasi time-series)
-      → Tuning → Evaluasi di September → Interpretasi
-      → Ulangi untuk 3 target → Latih ulang di semua data → Forecast 7 hari + simpan model
+data/forecast/
+├── dataset_forecasting_daily.csv   # data harian lengkap (master)
+├── forecast_train.csv              # 8 Mei – 31 Agu 2026 (116 hari)
+└── forecast_test.csv               # 1 – 29 Sep 2026 (29 hari)
+
+models/forecasting/
+├── forecasting_umkm.ipynb          # notebook: audit → EDA → modelling → simpan model
+├── predict.py                      # skrip inferensi mandiri (dipakai ai-service)
+├── demand_forecast_model.joblib    # artefak model (dibuat oleh notebook)
+├── requirements.txt                # scikit-learn==1.9.1 (sama dengan ai-service)
+└── README.md
 ```
 
-Prinsip yang dijaga sepanjang notebook:
+Notebook mencari folder data otomatis (`.`, `data/forecast`, `../data/forecast`, `../../data/forecast`), jadi bisa langsung dijalankan dari `models/forecasting/`.
 
-| Prinsip | Alasan |
-|---|---|
-| Pembagian data **berdasarkan waktu**, bukan acak | Di dunia nyata kita meramal masa depan dari masa lalu |
-| Semua fitur hanya memakai informasi yang **sudah tersedia saat prediksi dibuat** | Mencegah kebocoran data (*data leakage*) |
-| Setiap model **dibandingkan dengan baseline** sederhana | Model rumit baru layak dipakai jika benar-benar lebih baik |
-| Hasil dilaporkan **apa adanya** | Data terbatas; klaim berlebihan merugikan |
-
-## 2. Data yang Dipakai
+## 2. Data
 
 | File | Baris | Periode | Peran |
 |---|---|---|---|
-| `dataset_forecasting_daily.csv` | 152 | 1 Mei – 29 Sep 2026 | Data master. Notebook membangun fitur dari file ini. Kolom `Dataset_Split` menandai Train atau Test |
-| `forecast_train.csv` | 116 | 8 Mei – 31 Agu 2026 | Dipakai untuk **memverifikasi** konsistensi (tahap audit) |
-| `forecast_test.csv` | 29 | 1 – 29 Sep 2026 | Dipakai untuk **memverifikasi** konsistensi (tahap audit) |
+| `dataset_forecasting_daily.csv` | 152 | 1 Mei – 29 Sep 2026 | Master; kolom `Dataset_Split` menandai Train / Test |
+| `forecast_train.csv` | 116 | 8 Mei – 31 Agu 2026 | Diverifikasi identik dengan bagian Train di file daily |
+| `forecast_test.csv` | 29 | 1 – 29 Sep 2026 | Diverifikasi identik dengan bagian Test di file daily |
 
-Pembagian latih dan uji yang dipakai model: **Mei–Agustus (123 hari) untuk latih, September (29 hari) untuk uji**, mengikuti kolom `Dataset_Split`. Di tahap audit dibuktikan bahwa gabungan `forecast_train.csv` dan `forecast_test.csv` identik dengan file daily, sehingga pembagiannya sama.
+Pembagian: **Mei–Agustus = latih, September = uji** (urut waktu). Setelah 7 hari tutup dan 7 baris awal tanpa riwayat lag dibuang, data latih efektif = **109 baris**, data uji = **29 baris**.
 
-**Kolom data**
+Kamus kolom lengkap: lihat `DATA_DICTIONARY.md`.
 
-| Kelompok | Kolom |
-|---|---|
-| Target | `Total_Berat_kg` (utama), `Total_Transaksi`, `Total_Omzet_Rp` |
-| Komposisi order | `Order_Biasa`, `Order_Satuan`, `Order_Express_Kilat`, `Order_Layanan_Tambahan`, `Pelanggan_Unik` |
-| Kalender | `Tanggal`, `Hari_Ke`, `Nama_Hari`, `Is_Weekend`, `Tanggal_Bulan`, `Bulan` |
-| Fitur bawaan | `Lag_1_*`, `Lag_7_*`, `Rolling_Mean_7_*` untuk berat dan transaksi |
+## 3. Hasil Audit Data
 
-## 3. Tahap 1 – Setup dan Load Data
+**Sudah baik:** tidak ada missing value (selain NaN wajar di baris awal akibat lag), tidak ada duplikat, tidak ada tanggal hilang; split urut waktu dan tidak tumpang tindih; ketiga file konsisten; `Lag_*` dan `Rolling_Mean_7_*` bawaan benar dan tidak bocor.
 
-- Mengimpor library: pandas, numpy, matplotlib, seaborn, scikit-learn, statsmodels, LightGBM (opsional), joblib.
-- Mengatur `RANDOM_STATE = 42` agar hasil dapat diulang.
-- Di Google Colab, sel upload otomatis meminta ketiga CSV bila belum ada di folder kerja.
-- Membaca ketiga file dengan `parse_dates=["Tanggal"]`; data master diurutkan berdasarkan tanggal.
+**Ditangani:**
 
-## 4. Tahap 2 – Audit Kualitas Data
+| # | Temuan | Penanganan |
+|---|---|---|
+| 1 | 7 hari bernilai 0 (27 Mei, 18–23 Juni) | **Hari tutup operasional (tervalidasi, lihat `DATA_DICTIONARY.md`).** Target pada hari itu dijadikan `NaN`; tidak jadi target latih, diabaikan di lag/rolling. Dampaknya diukur lewat sensitivitas `TREAT_ZERO_AS_CLOSED` |
+| 2 | Kolom hari-yang-sama (`Total_Transaksi`, `Total_Omzet_Rp`, `Order_*`, `Pelanggan_Unik`) baru diketahui setelah hari berjalan | **Tidak dipakai sebagai fitur** (kebocoran data) |
+| 3 | Lag bawaan hanya `Lag_1` dan `Lag_7` | Fitur dibangun ulang agar bisa meramal sampai 7 hari |
+| 4 | Kategori `Order_*` tidak saling lepas (jumlahnya sama dengan `Total_Transaksi` hanya di 9% baris) | Tidak dijumlahkan |
+| 5 | Outlier rasio omzet/kg (mis. 17 Mei: ±Rp24.800/kg, normalnya ±Rp10.000) | Perlu dicek apakah salah catat berat |
+| 6 | Data pendek (±5 bulan) | Tidak ada pola tahunan/hari raya yang dapat dipelajari |
 
-Pertanyaan yang dijawab: *apakah data sudah tinggal pakai?*
+## 4. Metodologi
 
-| Pemeriksaan | Hasil |
-|---|---|
-| Missing value | Hanya NaN wajar di baris awal akibat lag (`Lag_1` 1 baris, `Lag_7` dan `Rolling_Mean_7` masing-masing 7 baris) |
-| Duplikat | 0 baris |
-| Tanggal hilang | Tidak ada, kalender 1 Mei – 29 Sep lengkap |
-| Split latih/uji | Urut waktu, tidak tumpang tindih |
-| Konsistensi antar-file | Train + Test identik dengan file daily |
-| Kebenaran `Lag_1` dan `Lag_7` | Benar |
-| `Rolling_Mean_7` | Dihitung dari data sampai **kemarin** saja (tidak bocor). Jika hari ini ikut dihitung, selisihnya mencapai 22,1 kg |
-| `Hari_Ke` dan `Is_Weekend` | Cocok dengan kalender sebenarnya |
-| `Pelanggan_Unik > Total_Transaksi` | 0 baris |
-| Jumlah `Order_Biasa + Satuan + Express` sama dengan `Total_Transaksi` | Hanya **9%** baris, artinya kategori order **tidak saling lepas** |
-| Hari dengan 0 transaksi | **7 hari**: 27 Mei, serta 18–23 Juni berturut-turut |
-| Rasio omzet per kg | Rata-rata ±Rp10.457; maksimum Rp24.848 pada 17 Mei (berat hanya 26,4 kg) → kandidat outlier |
+Alur notebook (55 sel; 14 di antaranya sel **Insight** yang menafsirkan output tiap tahap):
 
-**Kesimpulan audit:** data *hampir* siap pakai. Yang perlu ditindaklanjuti:
+1. **Setup** — library, cek versi scikit-learn terhadap `ai-service` (1.9.1), cari path CSV otomatis
+2. **Audit data** — missing, duplikat, kontinuitas tanggal, konsistensi antar-file, verifikasi lag/rolling, logika bisnis
+3. **EDA** — pola mingguan, tren bulanan, ACF, korelasi
+4. **Pembersihan** — hari tutup → `NaN` (saklar `TREAT_ZERO_AS_CLOSED`)
+5. **Feature engineering** — tiga paket fitur (di bawah)
+6. **Baseline** — rata-rata global, rata-rata per hari, seasonal naive
+7. **Modelling + ablasi fitur** — 5 model ML × 3 paket fitur, plus Holt-Winters
+8. **Sensitivitas hari tutup** — `TREAT_ZERO_AS_CLOSED` True vs False
+9. **Tuning** — `alpha` Ridge, Random Forest, Gradient Boosting
+10. **Seleksi model lewat CV** → uji sekali di September
+11. **Interpretasi** — permutation importance
+12. **Multi-target** — berat, transaksi, omzet
+13. **Model final** — latih ulang pada semua data, simpan `demand_forecast_model.joblib`, forecast 7 hari
 
-1. **Hari bernilai 0** dianggap hari tutup, bukan permintaan nol (ditangani di Tahap 4). *Perlu dikonfirmasi ke pemilik UMKM.*
-2. **Kolom hari-yang-sama tidak boleh jadi fitur**: `Total_Transaksi`, `Total_Omzet_Rp`, `Order_*`, `Pelanggan_Unik` baru diketahui setelah hari berjalan, sehingga memakainya untuk memprediksi hari itu adalah kebocoran data.
-3. **Lag bawaan hanya `Lag_1` dan `Lag_7`**; `Lag_1` hanya berguna untuk prediksi besok. Karena itu fitur dibangun ulang (Tahap 5).
-4. Kategori `Order_*` tidak boleh dijumlahkan untuk mendapat total transaksi.
-5. Outlier 17 Mei perlu dicek ke pemilik apakah salah catat.
-6. Data pendek (±5 bulan): tidak ada pola tahunan atau hari raya yang bisa dipelajari.
+### Paket fitur
 
-## 5. Tahap 3 – Exploratory Data Analysis (EDA)
+| Paket | Isi | Dipakai untuk |
+|---|---|---|
+| `CAL` | `dow`, `is_weekend`, `day_of_month`, `is_gajian` (tgl ≥25 atau ≤3), `dow_sin`, `dow_cos` | Pembanding (hanya kalender) |
+| **`H7`** (utama) | `CAL` + `lag_7`, `lag_14`, `lag_21`, `same_dow_mean`, `roll7_mean_s7`, `roll7_std_s7` | Ramalan **hingga 7 hari ke depan** tanpa prediksi berulang |
+| `H1` | `H7` + `lag_1`, `lag_2`, `roll7_mean_s1` | Ramalan **besok saja** |
 
-Visualisasi yang dibuat:
+Paket `H7` memakai lag **minimal 7 hari**: untuk meramal hari ke-h (h ≤ 7), semua fitur berasal dari data yang sudah ada hari ini, sehingga tidak perlu memakai prediksi sebagai masukan prediksi berikutnya (error tidak menumpuk).
 
-1. **Garis berat harian**, hari tutup ditandai merah, garis pemisah di 1 September.
-2. **Boxplot berat per hari dalam seminggu**, **bar rata-rata per bulan**, dan **histogram distribusi** (hanya hari buka).
-3. **ACF (autokorelasi)** sampai lag 28 untuk melihat musiman.
-4. **Heatmap korelasi** antar kolom numerik.
+### Pencegahan kebocoran data
 
-Rata-rata per hari (hari buka):
+- Pembagian berdasarkan **waktu**, validasi `TimeSeriesSplit`.
+- Hanya fitur kalender dan lag/rolling dari target itu sendiri; kolom hari-yang-sama dilarang.
+- Imputasi median **di dalam pipeline** (dihitung dari data latih saja).
+- **Model dipilih dari CV pada data latih**; data September hanya dipakai sekali untuk menguji model terpilih.
 
-| Hari | Berat (kg) | Transaksi | Omzet (Rp) |
+### Deret harus harian kontinu (`prepare_history`)
+
+`build_features()` memakai `shift(7/14/21)` per **baris**. Jika riwayat dari API tidak memuat baris hari tutup, shift akan bergeser ke tanggal yang salah. Karena itu:
+
+- `prepare_history()` melakukan `set_index("Tanggal").asfreq("D")` sehingga tanggal yang tidak dikirim ditambahkan sebagai `NaN`;
+- hari dengan `Total_Transaksi == 0` dijadikan `NaN`, duplikat dihapus, urutan dirapikan;
+- `build_features()` **menolak** deret dengan tanggal bolong (`ValueError`);
+- parameter `as_of` memaksa deret berakhir di tanggal tertentu (mis. hari ini) bila baris terakhir belum dikirim.
+
+Teruji: riwayat **dengan** dan **tanpa** baris hari tutup menghasilkan ramalan yang identik.
+
+## 5. Seleksi Model (tanpa mengintip data uji)
+
+**Validasi:** `TimeSeriesSplit(n_splits=4, test_size=14)` — empat lipatan, tiap lipatan menguji 14 hari ke depan; ukuran data latih per lipatan 53, 67, 81, 95 baris. (Skema lama 5 lipatan membuat lipatan pertama hanya berisi ±19 baris latih sehingga `CV_MAE` terlihat jauh lebih besar dan tidak adil untuk model linear.)
+
+**Aturan one-standard-error:**
+
+1. Hitung rata-rata MAE per lipatan (`CV_MAE`) dan *standard error*-nya (`CV_SE`) tiap kandidat.
+2. Kandidat dengan `CV_MAE` dalam rentang `CV_MAE_terbaik + CV_SE_terbaik` dianggap **setara**.
+3. Dari yang setara, pilih **yang paling sederhana** (Ridge < Random Forest/Extra Trees < boosting).
+
+Alasan: dengan ±100 baris data, selisih kecil hampir pasti noise; model sederhana lebih stabil dan mudah dijelaskan.
+
+**Tuning** (`GridSearchCV` + `TimeSeriesSplit` yang sama, paket `H7`):
+
+| Model | Ruang pencarian | Terbaik | CV MAE |
 |---|---|---|---|
-| Senin | 94,7 | 17,0 | 920.357 |
-| Selasa | 72,7 | 14,0 | 783.310 |
-| Rabu | 56,2 | 10,6 | 647.080 |
-| Kamis | 61,0 | 12,0 | 647.025 |
-| Jumat | 82,0 | 14,4 | 799.714 |
-| Sabtu | 83,0 | 15,5 | 801.786 |
-| Minggu | 85,4 | 16,1 | 839.929 |
+| **Ridge** | `alpha` ∈ {0,1; 1; 3; 5; 10; 30; 100; 300} | `alpha = 5` | 19,81 |
+| Random Forest | `n_estimators` {200, 400}, `max_depth` {3, 5, None}, `min_samples_leaf` {2, 4, 8} | 200, 3, 8 | 20,29 |
+| Gradient Boosting | `n_estimators` {100, 200}, `learning_rate` {0,03; 0,08}, `max_depth` {2, 3}, `subsample` {0,7; 1,0} | 100, 0,03, 2, 0,7 | 22,23 |
 
-**Temuan:** ada **pola mingguan yang jelas** (awal pekan ramai, Rabu–Kamis sepi). Inilah pola utama yang bisa dipelajari model. Berat, transaksi, dan jumlah pelanggan sangat berkorelasi (≈0,9–0,99), tetapi karena baru diketahui di hari yang sama, ketiganya tidak boleh dipakai sebagai fitur.
+Hasil seleksi (berat, paket `H7`):
 
-## 6. Tahap 4 – Pembersihan Hari Tutup
+| Kandidat | CV MAE | CV SE | Setara terbaik? |
+|---|---|---|---|
+| Extra Trees | 19,64 | 1,19 | ✅ |
+| **Ridge (tuned)** | **19,81** | 1,26 | ✅ → **dipilih** (paling sederhana) |
+| Random Forest (tuned) | 20,29 | 1,01 | ✅ |
+| Gradient Boosting (tuned) | 22,23 | 0,55 | ❌ |
+| LightGBM | 23,49 | 2,88 | ❌ |
 
-- Dibuat kolom `Is_Tutup = 1` untuk hari dengan `Total_Transaksi == 0`.
-- Nilai ketiga target pada hari tersebut diubah menjadi **`NaN`** (bukan 0), dalam DataFrame `clean`.
-- Akibatnya:
-  - Hari tutup **tidak dipakai sebagai target latih** (model tidak belajar "kadang tiba-tiba 0").
-  - Fitur lag dan rolling **mengabaikan** hari tutup.
-- Dikendalikan oleh saklar `TREAT_ZERO_AS_CLOSED = True`. Jika ternyata 18–23 Juni bukan tutup melainkan benar-benar sepi, ubah ke `False`.
-
-Dampak ke jumlah data: dari 123 hari latih, 7 hari tutup dibuang, lalu 7 baris awal (1–7 Mei) dibuang karena belum punya riwayat lag. **Data latih efektif = 109 baris, data uji = 29 baris.**
-
-## 7. Tahap 5 – Feature Engineering
-
-Fungsi `build_features(frame, target)` membuat fitur dari target yang sudah dibersihkan. Ada dua paket fitur.
-
-**Fitur kalender (selalu diketahui sebelumnya)**
-
-| Fitur | Penjelasan |
-|---|---|
-| `dow` | Hari dalam seminggu (0 = Senin … 6 = Minggu) |
-| `is_weekend` | 1 jika Sabtu atau Minggu |
-| `day_of_month` | Tanggal dalam bulan |
-| `is_gajian` | 1 jika tanggal ≥ 25 atau ≤ 3 (awal/akhir bulan) |
-| `dow_sin`, `dow_cos` | Representasi siklis hari agar Minggu dan Senin dianggap berdekatan |
-
-**Paket H7 (utama), aman untuk meramal hingga 7 hari ke depan**
-
-| Fitur | Penjelasan |
-|---|---|
-| `lag_7`, `lag_14`, `lag_21` | Nilai target 7, 14, 21 hari sebelumnya |
-| `same_dow_mean` | Rata-rata dari ketiga lag di atas (hari yang sama pada 3 minggu terakhir) |
-| `roll7_mean_s7` | Rata-rata 7 hari, **digeser 7 hari** (minimal 3 data) |
-| `roll7_std_s7` | Simpangan baku 7 hari, digeser 7 hari |
-
-**Paket H1 (pembanding), khusus meramal besok.** H7 ditambah `lag_1`, `lag_2`, dan `roll7_mean_s1` (rolling sampai kemarin).
-
-**Mengapa lag minimal 7 hari di paket H7?** Untuk meramal hari ke-h (h ≤ 7), fitur harus berasal dari data yang sudah ada hari ini. Lag 7 hari dari hari ke-7 jatuh tepat di hari ini, sehingga semua fitur H7 valid untuk satu minggu penuh **tanpa perlu meramal berulang** (prediksi yang dipakai sebagai masukan prediksi berikutnya, yang membuat error menumpuk).
-
-**Fitur yang sengaja tidak dipakai:** `Total_Transaksi`, `Total_Omzet_Rp`, `Order_*`, `Pelanggan_Unik` hari yang sama (kebocoran data), serta kolom `Lag_*` dan `Rolling_*` bawaan (digantikan versi buatan sendiri).
-
-Fungsi `make_dataset(target)` lalu menggabungkan target dan fitur, membuang baris tanpa riwayat dan baris hari tutup, dan memisahkan latih (Mei–Agu) dan uji (Sep).
-
-## 8. Tahap 6 – Baseline
-
-Baseline = tebakan sederhana yang **harus dikalahkan** model.
-
-| Baseline | Cara kerja |
-|---|---|
-| Rata-rata global | Selalu menebak rata-rata data latih |
-| Rata-rata per hari | Menebak rata-rata untuk hari yang sama (mis. semua Senin) dari data latih |
-| Seasonal naive (lag 7) | Menebak nilai persis 7 hari lalu |
-
-**Metrik** (fungsi `metrics()`):
+## 6. Metrik
 
 | Metrik | Arti |
 |---|---|
-| **MAE** | Rata-rata selisih absolut (kg). Mudah dipahami |
-| **RMSE** | Seperti MAE, tetapi menghukum selisih besar lebih berat |
-| **WAPE (%)** | Total selisih absolut dibagi total nilai aktual × 100. Aman saat ada nilai kecil |
-| **R²** | Proporsi variasi yang dijelaskan model. 0 = setara menebak rata-rata, 1 = sempurna |
+| **MAE** | Rata-rata selisih absolut (satuan target) |
+| **RMSE** | Seperti MAE, menghukum selisih besar lebih berat |
+| **MAPE_%** | Rata-rata selisih relatif terhadap nilai aktual. Baris dengan aktual = 0 dilewati; hari tutup sudah tidak ada di data latih/uji |
+| **WAPE_%** | Total selisih absolut ÷ total aktual × 100 (lebih stabil saat ada nilai kecil) |
+| **R²** | Proporsi variasi yang dijelaskan (0 = setara menebak rata-rata) |
 
-## 9. Tahap 7 – Pelatihan dan Perbandingan Model
+## 7. Hasil
 
-### Algoritma yang dilatih
+### 7.1 Model terpilih di data uji September (berat, 29 hari)
 
-| Kelompok | Algoritma | Konfigurasi awal |
-|---|---|---|
-| Linear | **Ridge Regression** | `alpha=5`, dengan `StandardScaler` |
-| Ensemble pohon | **Random Forest** | 300 pohon, `min_samples_leaf=3` |
-| | **Extra Trees** | 300 pohon, `min_samples_leaf=3` |
-| | **Gradient Boosting** | 200 pohon, `learning_rate=0.05`, `max_depth=3`, `subsample=0.8` |
-| | **LightGBM** | 200 pohon, `learning_rate=0.05`, `num_leaves=8`, `min_child_samples=5`, `subsample=0.8`, `colsample_bytree=0.8` |
-| Statistik klasik | **Holt-Winters** | Exponential smoothing aditif, musiman 7 hari, tanpa tren |
-
-Setiap model ML dibungkus **Pipeline** dengan `SimpleImputer(strategy="median")`. Missing fitur (misalnya `lag_7` yang kosong beberapa hari setelah libur) diisi median dari data latih, dilakukan di dalam pipeline agar tidak bocor.
-
-### Validasi
-
-- **`TimeSeriesSplit(n_splits=5)`**: setiap lipatan melatih di masa lalu dan menguji di masa setelahnya, bukan acak.
-- Skor `CV_MAE` dipakai untuk **membandingkan antar-model**. Nilainya tidak boleh dibandingkan langsung dengan `Test_MAE`, karena lipatan awal hanya dilatih dengan sedikit baris sehingga errornya lebih besar.
-- Setiap model ML dijalankan di **dua paket fitur** (H7 dan H1), lalu dilatih penuh di data latih dan diuji di September.
-
-### Holt-Winters
-
-Berbeda dari model fitur: tidak memakai fitur kalender atau lag, hanya deret waktu itu sendiri. Hari tutup diisi interpolasi agar deret kontinu, dilatih sampai 31 Agustus, lalu meramal **29 hari sekaligus** (lebih sulit dari ramalan 1–7 hari).
-
-### Hasil perbandingan (berat, data uji September)
-
-| Model | Test MAE (kg) | Test RMSE | WAPE (%) | R² | CV MAE |
+| Model | MAE (kg) | RMSE | MAPE_% | WAPE_% | R² |
 |---|---|---|---|---|---|
-| **Ridge [H7]** | **12,29** | 18,07 | 16,32 | 0,32 | 27,25 |
-| Baseline: rata-rata per hari | 12,34 | 16,49 | 16,39 | 0,44 | – |
-| Holt-Winters | 12,39 | 16,48 | 16,46 | 0,44 | – |
-| Ridge [H1] | 12,84 | 17,75 | 17,06 | 0,35 | 26,97 |
-| Random Forest [H7] | 13,79 | 18,84 | 18,32 | 0,27 | 24,64 |
-| Extra Trees [H1] | 13,92 | 19,07 | 18,49 | 0,25 | 23,51 |
-| Extra Trees [H7] | 14,46 | 20,73 | 19,20 | 0,11 | 23,25 |
-| Random Forest [H1] | 14,80 | 20,25 | 19,66 | 0,15 | 24,11 |
-| Gradient Boosting [H7] | 15,21 | 21,60 | 20,20 | 0,03 | 28,36 |
-| LightGBM [H7] | 15,49 | 20,93 | 20,57 | 0,09 | 30,53 |
-| Gradient Boosting [H1] | 16,31 | 22,16 | 21,67 | -0,02 | 26,63 |
-| Baseline: rata-rata global | 16,88 | 22,02 | 22,42 | 0,00 | – |
-| LightGBM [H1] | 17,39 | 23,23 | 23,10 | -0,12 | 26,64 |
-| Baseline: seasonal naive (lag 7) | 19,10 | 22,71 | 25,36 | -0,07 | – |
+| **Ridge (H7, alpha = 5)** | **12,29** | 18,07 | 19,89 | 16,32 | 0,32 |
+| Baseline: rata-rata per hari | 12,34 | 16,49 | 19,49 | 16,39 | 0,44 |
+| Holt-Winters (ramal 29 hari sekaligus) | 12,39 | 16,48 | 19,80 | 16,46 | 0,44 |
 
-> Angka dapat berbeda tipis antar-run pada model berbasis pohon yang acak.
+Rata-rata berat harian ±73 kg, sehingga MAE 12,29 kg ≈ 16% (WAPE).
 
-**Cara membaca:**
-- Model ML hanya **setara** dengan baseline "rata-rata per hari" (selisih 0,05 kg tidak bermakna), dan model yang lebih kompleks justru lebih buruk.
-- *Seasonal naive* lebih buruk dari rata-rata global: nilai satu minggu lalu terlalu berisik untuk dijadikan tebakan tunggal.
-- Pola mingguan menjelaskan sebagian besar yang bisa diprediksi; sisanya cenderung acak.
+### 7.2 Ablasi feature engineering: `CAL` vs `H7` vs `H1`
 
-## 10. Tahap 8 – Tuning Hyperparameter
+**Test MAE (kg)**
 
-`GridSearchCV` dengan `TimeSeriesSplit` dan skor MAE, pada paket fitur H7. Grid sengaja kecil karena data hanya ±100 baris (grid besar mudah overfit ke validasi).
-
-| Model | Ruang pencarian | Parameter terbaik | CV MAE | Test MAE | R² |
-|---|---|---|---|---|---|
-| Random Forest | `n_estimators` {200, 400}, `max_depth` {3, 5, None}, `min_samples_leaf` {2, 4, 8} | `n_estimators=200`, `max_depth=3`, `min_samples_leaf=8` | 23,02 | 14,20 | 0,29 |
-| Gradient Boosting | `n_estimators` {100, 200}, `learning_rate` {0,03; 0,08}, `max_depth` {2, 3}, `subsample` {0,7; 1,0} | `n_estimators=100`, `learning_rate=0,03`, `max_depth=2`, `subsample=0,7` | 25,87 | 14,86 | 0,19 |
-
-Parameter terbaik cenderung ke arah **model yang lebih sederhana** (pohon dangkal, daun besar, pembelajaran lambat). Ini sejalan dengan temuan bahwa data tidak punya cukup sinyal untuk model kompleks.
-
-## 11. Tahap 9 – Evaluasi di Data Uji (September)
-
-- Kandidat: model hasil tuning ditambah model default paket H7.
-- Model terbaik dipilih otomatis berdasarkan **Test MAE terendah** → **Ridge [H7], MAE 12,29 kg**.
-- Grafik yang dibuat: aktual vs prediksi selama September, histogram residual (aktual − prediksi), dan MAE per hari dalam seminggu.
-
-**Catatan metodologi:** karena model dipilih memakai data September, angka uji ini sedikit optimistis. Pendekatan yang lebih ketat: pilih model dari validasi silang, lalu pakai data uji sekali saja.
-
-## 12. Tahap 10 – Interpretasi Model
-
-Dihitung **permutation importance** pada model terbaik: setiap fitur diacak satu per satu, lalu dilihat seberapa besar MAE naik (30 kali pengulangan). Fitur dengan kenaikan error terbesar adalah yang paling dipakai model. Hasilnya berupa diagram batang di notebook.
-
-## 13. Tahap 11 – Multi-Target
-
-Pipeline yang sama dijalankan untuk ketiga target (paket H7). Untuk tiap target, semua model dicoba dan dipilih yang Test MAE-nya terendah, lalu dibandingkan dengan baseline "rata-rata per hari".
-
-| Target | Model terpilih | MAE model | MAE baseline | WAPE model | WAPE baseline | R² |
-|---|---|---|---|---|---|---|
-| Berat (kg) | Ridge | 12,29 | 12,34 | 16,32% | 16,39% | 0,32 |
-| Transaksi | Ridge | 2,88 | 2,70 | 20,72% | 19,46% | 0,16 |
-| Omzet (Rp) | Ridge | 151.582 | 158.317 | 20,11% | 21,00% | 0,16 |
-
-Untuk **transaksi**, baseline sederhana bahkan sedikit lebih baik dari model.
-
-## 14. Tahap 12 – Model Final dan Forecast 7 Hari
-
-1. **Rentang ketidakpastian.** Model (dilatih di data latih) dipakai meramal September; kuantil 10% dan 90% dari residualnya disimpan sebagai rentang ±80%:
-
-   | Target | Batas bawah | Batas atas |
-   |---|---|---|
-   | Berat (kg) | −20,7 | +12,1 |
-   | Transaksi | −4,3 | +4,1 |
-   | Omzet (Rp) | −229.355 | +292.151 |
-
-2. **Model final.** Tiap target dilatih ulang memakai **semua data** (Mei–September) agar memanfaatkan informasi terbaru.
-3. **Fungsi `forecast_next_days(history, n_days=7)`**:
-   - Menerima riwayat harian, menandai hari tutup sebagai `NaN`.
-   - Menambahkan baris tanggal masa depan, membangun fitur H7, lalu memprediksi.
-   - Hasil dipotong agar tidak negatif, ditambah kolom `_low` dan `_high` dari kuantil residual.
-   - Maksimum 7 hari (ada `assert`), karena fitur memakai lag minimal 7 hari.
-4. **Visualisasi** 6 minggu terakhir dan ramalan 7 hari dengan area rentang.
-5. **Penyimpanan** ke `umkm_forecast_model.joblib` dan `forecast_7_hari.csv` (otomatis diunduh di Colab).
-
-**Contoh ramalan berat** (data terakhir 29 September 2026):
-
-| Tanggal | Hari | Prediksi (kg) | Rentang 80% |
+| Model | CAL | H7 | H1 |
 |---|---|---|---|
-| 30 Sep | Rabu | 65,6 | 44,9 – 77,7 |
-| 1 Okt | Kamis | 51,3 | 30,6 – 63,4 |
-| 2 Okt | Jumat | 71,1 | 50,5 – 83,3 |
-| 3 Okt | Sabtu | 81,3 | 60,6 – 93,5 |
-| 4 Okt | Minggu | 82,7 | 62,0 – 94,9 |
-| 5 Okt | Senin | 87,7 | 67,0 – 99,8 |
-| 6 Okt | Selasa | 70,2 | 49,5 – 82,3 |
+| Ridge | 13,20 | **12,29** | 12,84 |
+| Random Forest | 14,96 | 13,80 | 14,80 |
+| Extra Trees | 15,22 | 14,46 | 13,92 |
+| Gradient Boosting | 18,04 | 15,00 | 15,23 |
+| LightGBM | 18,40 | 15,49 | 17,39 |
 
-## 15. Ringkasan Hasil
+**CV MAE (kg)**
 
-- Model **berhasil menangkap pola mingguan** (Senin ramai, Rabu–Kamis sepi).
-- **Model terbaik: Ridge (paket H7)**, MAE 12,29 kg ≈ 16% dari rata-rata berat harian (±73 kg), R² 0,32.
-- Model ML **tidak mengalahkan secara bermakna** baseline "rata-rata per hari" maupun Holt-Winters. Random Forest, Gradient Boosting, dan LightGBM bahkan lebih buruk.
-- Pemeriksaan tambahan di luar notebook, yaitu evaluasi *rolling-origin* (meramal 7 hari ke depan berulang kali, 91 titik uji Juli–September), memberi MAE sekitar 18 kg (WAPE sekitar 25%) untuk baseline per hari. Angka September kemungkinan **lebih optimistis** dari kemampuan sebenarnya.
-- Kesalahan terbesar terjadi pada lonjakan atau penurunan mendadak (mis. 12 Sep: aktual 121 kg vs perkiraan ±81; 28 Sep: 131 kg vs ±94) yang penyebabnya tidak ada di data.
+| Model | CAL | H7 | H1 |
+|---|---|---|---|
+| Ridge | **19,08** | 19,81 | 19,48 |
+| Random Forest | 22,11 | 21,38 | 20,20 |
+| Extra Trees | 20,42 | 19,64 | 19,82 |
+| Gradient Boosting | 28,49 | 24,44 | 21,57 |
+| LightGBM | 25,57 | 23,49 | 22,70 |
+
+**Temuan:**
+- Untuk **model pohon dan boosting**, lag/rolling membantu (terutama boosting: CV 28,5 → 24,4 pada H7 dan 21,6 pada H1).
+- Untuk **Ridge**, tambahan lag/rolling **tidak konsisten**: MAE uji membaik 0,9 kg (13,20 → 12,29), tetapi CV justru sedikit memburuk (19,08 → 19,81), dan selisihnya masih dalam kisaran *standard error* (±1,2). Artinya di luar pola hari-dalam-seminggu, lag belum menambah sinyal yang jelas. `H7` tetap dipakai karena dibutuhkan untuk meramal beberapa hari ke depan dan MAE ujinya terbaik, tetapi ini perlu dievaluasi ulang saat data bertambah.
+
+### 7.3 Sensitivitas `TREAT_ZERO_AS_CLOSED` (paket `H7`, Test MAE kg)
+
+| Model | `True` (hari tutup → NaN) | `False` (dibiarkan 0) |
+|---|---|---|
+| Ridge | **12,29** | 14,29 |
+| Baseline rata-rata per hari | **12,34** | 12,94 |
+| Random Forest | **13,80** | 14,87 |
+| Extra Trees | 14,46 | 14,69 |
+
+Memperlakukan hari nol sebagai hari tutup paling jelas menguntungkan **Ridge** (MAE 12,29 vs 14,29 kg; MAPE 19,89% vs 22,85%). Untuk metrik MAE, `True` setara atau lebih baik di semua model.
+
+Hasilnya **tidak seragam di semua metrik**. Pada baseline rata-rata per hari, MAE dan RMSE lebih baik dengan `True` (12,34 vs 12,94 kg), tetapi MAPE justru sedikit lebih baik dengan `False` (18,85% vs 19,49%). Penyebabnya, memasukkan hari nol menurunkan rata-rata prediksi dan MAPE cenderung menyukai prediksi yang lebih rendah, sehingga MAPE tidak boleh dibaca sendirian. `True` tetap dipakai karena setara atau lebih baik di MAE dan masuk akal secara bisnis (toko tutup bukan permintaan nol).
+
+Catatan: `CV_MAE` pada skenario `False` ikut memuat hari nol sebagai target validasi sehingga tidak sebanding; perbandingan yang adil adalah di data uji September yang tidak punya hari nol.
+
+### 7.4 Multi-target (dipilih dengan aturan CV yang sama)
+
+| Target | Model | MAE | RMSE | MAPE_% | WAPE_% | R² | MAE baseline hari | MAPE_% baseline |
+|---|---|---|---|---|---|---|---|---|
+| Berat (kg) | Ridge | 12,29 | 18,07 | 19,89 | 16,32 | 0,32 | 12,34 | 19,49 |
+| Transaksi | Ridge | 2,88 | 3,56 | 24,05 | 20,72 | 0,16 | 2,70 | 22,91 |
+| Omzet (Rp) | Ridge | 151.582 | 199.586 | 25,46 | 20,11 | 0,16 | 158.317 | 27,48 |
+
+Rentang ±80% (kuantil 10% dan 90% residual di September): berat −20,7 s/d +12,1 kg; transaksi −4,3 s/d +4,1; omzet −229.355 s/d +292.151 Rp.
+
+### 7.5 Cara membaca hasil
+
+- Model hanya **setara** dengan baseline "rata-rata per hari" (selisih 0,05 kg tidak bermakna); untuk transaksi, baseline bahkan sedikit lebih baik. Model yang lebih kompleks tidak membantu.
+- `CV_MAE` (±19,6–19,8 kg) jauh lebih besar dari MAE uji September (12,3 kg). Ini bukan overfit: September merupakan bulan yang relatif lebih mudah diprediksi, sedangkan CV mencakup banyak jendela 14 hari Mei–Agustus (termasuk periode setelah hari tutup dan lonjakan). Evaluasi *rolling-origin* tambahan (meramal 7 hari berulang kali, Juli–September) juga memberi MAE ≈ 18 kg. Jadi **kinerja nyata kemungkinan lebih dekat ke 18–20 kg (±25%) daripada 12 kg**.
+- Kesalahan terbesar ada pada lonjakan mendadak (mis. 12 Sep: aktual 121 kg vs perkiraan ±81; 28 Sep: 131 kg vs ±94), yang penyebabnya tidak ada di data.
 
 **Klaim yang jujur untuk laporan:**
+> *Model menangkap pola mingguan permintaan dan memprediksi berat cucian dengan selisih rata-rata sekitar 12–20 kg (±16–25%). Fluktuasi harian di luar pola mingguan belum dapat diprediksi karena data terbatas dan belum memuat faktor eksternal.*
 
-> *Model berhasil menangkap pola mingguan permintaan dan memprediksi berat cucian dengan selisih rata-rata sekitar 12–18 kg (±16–25%). Fluktuasi harian di luar pola mingguan belum dapat diprediksi karena data terbatas dan belum memuat faktor eksternal.*
+## 8. Memakai Model: `predict.py`
 
-## 16. Keterbatasan dan Hal yang Belum Dikerjakan
+`predict.py` berdiri sendiri (tidak perlu menyalin dari notebook). Bagian di antara `# ==== KODE BERSAMA` dan `# ==== AKHIR KODE BERSAMA` **identik** dengan sel Feature Engineering di notebook; jika salah satu diubah, ubah keduanya.
 
-**Keterbatasan data dan model**
-1. Data hanya ±5 bulan: pola tahunan dan hari raya tidak bisa dipelajari.
-2. Tidak ada fitur eksternal (promo, cuaca, tanggal merah, pelanggan langganan).
-3. Setelah pola mingguan dihilangkan, hampir tidak ada pola harian tersisa (autokorelasi residual mendekati 0).
-4. Ramalan hanya valid sampai **7 hari ke depan**.
-5. Pemilihan model memakai data September (lihat Tahap 9).
-6. Status hari tutup 18–23 Juni belum dikonfirmasi ke pemilik UMKM.
+```python
+from models.forecasting.predict import load_bundle, forecast_next_days
 
-**Hal yang belum ada di notebook ini**
-- **MAPE belum dihitung.** Metrik yang dipakai: MAE, RMSE, WAPE, R². Bila tugas mensyaratkan MAPE, tambahkan ke fungsi `metrics()`. Hari tutup tidak masuk data uji, jadi nilai nol tidak jadi masalah.
-- **Data dibaca dari file daily** lalu dipisah lewat `Dataset_Split`; `forecast_train.csv` dan `forecast_test.csv` hanya dipakai untuk verifikasi konsistensi. Hasilnya setara, tetapi bila tugas mensyaratkan membaca kedua file itu langsung, perlu penyesuaian kecil.
-- **Algoritma yang tidak dipakai:** XGBoost, Prophet, SARIMAX.
-- Evaluasi *rolling-origin* belum dimasukkan ke notebook.
+bundle = load_bundle()                              # demand_forecast_model.joblib di folder yang sama
+hasil  = forecast_next_days(riwayat_df, bundle, n_days=7)
+# opsional: as_of="2026-09-29" bila baris hari ini belum dikirim
+```
 
-## 17. Cara Menjalankan
-
-**Google Colab**
-1. Buka `forecasting_umkm.ipynb` di Colab.
-2. Jalankan sel pertama; saat muncul tombol **Choose Files**, unggah ketiga CSV.
-3. **Runtime → Run all**.
-4. Dua file hasil (`umkm_forecast_model.joblib`, `forecast_7_hari.csv`) terunduh otomatis. File di Colab bersifat sementara, jadi pastikan sudah tersimpan.
-
-**Lokal**
+CLI untuk uji cepat:
 ```bash
-pip install pandas numpy scikit-learn statsmodels lightgbm matplotlib seaborn joblib jupyter
-jupyter notebook forecasting_umkm.ipynb
+python predict.py --history riwayat.csv --days 7
 ```
-Taruh ketiga CSV di folder yang sama. LightGBM bersifat opsional.
 
-**Keluaran notebook**
+**Input** `riwayat_df`: kolom `Tanggal`, `Total_Berat_kg`, `Total_Transaksi`, `Total_Omzet_Rp`. Baris hari tutup boleh dikirim (transaksi = 0) atau tidak dikirim; keduanya memberi hasil sama. Minimal 14 hari riwayat; disarankan ≥ 28 hari.
 
-| Keluaran | Keterangan |
+**Output** (satu baris per hari): `Tanggal`, `Hari`, lalu untuk setiap target (`Total_Berat_kg`, `Total_Transaksi`, `Total_Omzet_Rp`) tiga kolom: nilai prediksi `X`, batas bawah `X_low`, dan batas atas `X_high` (rentang ±80%). Nilai dipotong agar tidak negatif.
+
+**Validasi bawaan:** `n_days` harus 1–7 (`ValueError`); riwayat < 14 hari ditolak; tanggal bolong pada `build_features` ditolak; duplikat tanggal diambil yang terakhir; urutan baris diacak tetap aman.
+
+**Isi bundle `demand_forecast_model.joblib`:**
+
+| Kunci | Isi |
 |---|---|
-| `umkm_forecast_model.joblib` | Model final 3 target, daftar fitur, kuantil residual |
-| `forecast_7_hari.csv` | Ramalan 7 hari + rentang |
-| Grafik | Hanya tampil di notebook, tidak disimpan sebagai file |
+| `models` | Pipeline Ridge per target |
+| `features` | Daftar fitur `H7` (urutan harus sama) |
+| `targets`, `model_names` | Tiga target dan nama modelnya |
+| `resid_q` | Kuantil residual 10% dan 90% per target |
+| `treat_zero_as_closed` | `True` |
+| `max_horizon` | `7` |
+| `sklearn_version` | Versi scikit-learn saat training (`1.9.1`) |
+| `trained_on`, `created` | Rentang data latih dan tanggal pembuatan |
 
-## 18. Memakai Model di Aplikasi
+**Versi scikit-learn:** `load_bundle()` memberi `RuntimeWarning` jika versi runtime berbeda dari versi saat training. File `.joblib` yang disertakan dilatih dengan scikit-learn **1.9.1**, sama dengan `ai-service`. Jika `ai-service` naik versi, jalankan ulang notebook dengan versi tersebut (lihat `requirements.txt`).
 
-Isi `umkm_forecast_model.joblib`:
+## 9. Keterbatasan
 
-```python
-{
-  "models": {...},            # model per target
-  "features": [...],          # daftar fitur H7 (urutan harus sama)
-  "targets": [...],           # Total_Berat_kg, Total_Transaksi, Total_Omzet_Rp
-  "resid_q": {...},           # kuantil residual 10% dan 90%
-  "treat_zero_as_closed": True
-}
+1. Data hanya ±5 bulan: pola tahunan dan hari raya belum bisa dipelajari.
+2. Belum ada fitur eksternal (promo, cuaca, tanggal merah, pelanggan langganan).
+3. Setelah pola mingguan dihilangkan, hampir tidak ada pola harian tersisa; lag/rolling belum menambah sinyal jelas untuk Ridge (lihat 7.2).
+4. Ramalan valid maksimal **7 hari ke depan**.
+5. Rentang ±80% dihitung dari residual satu bulan (September, 29 titik) dan belum dikalibrasi lebih ketat.
+6. Kinerja nyata kemungkinan lebih rendah dari angka uji September (lihat 7.5).
+7. Ketiga target memakai Ridge dengan `alpha = 5` hasil tuning target berat; `alpha` belum dituning terpisah per target.
+
+## 10. Cara Menjalankan / Melatih Ulang
+
+**Lokal / dari repo**
+```bash
+pip install -r models/forecasting/requirements.txt
+cd models/forecasting
+jupyter notebook forecasting_umkm.ipynb      # Run All
 ```
+Notebook membaca `data/forecast/*.csv` otomatis dan menulis `demand_forecast_model.joblib` serta `forecast_7_hari.csv` di folder yang sama.
 
-Fungsi `build_features()` dan `forecast_next_days()` **tidak ikut tersimpan** di file joblib; salin keduanya dari notebook ke kode backend (mis. FastAPI atau Flask).
+**Google Colab:** buka notebook, jalankan sel pertama, unggah ketiga CSV bila diminta, **Run all**. Dua file hasil terunduh otomatis.
 
-```python
-import joblib, pandas as pd
+> **Penting:** Colab bisa memakai scikit-learn yang lebih lama (teruji 1.6.1). Model yang dilatih dengan 1.6.1 **gagal dijalankan** di 1.9.1 (`AttributeError: 'SimpleImputer' object has no attribute '_fill_dtype'`), bukan sekadar peringatan. Jika sel pertama menampilkan peringatan versi, jalankan `pip install scikit-learn==1.9.1`, **restart runtime**, lalu Run all sebelum memakai `.joblib` untuk `ai-service`.
 
-bundle  = joblib.load("umkm_forecast_model.joblib")
-history = pd.read_csv("riwayat_harian.csv", parse_dates=["Tanggal"])
-hasil   = forecast_next_days(history, n_days=7)
-```
+**Melatih ulang berkala:** setiap 2–4 minggu saat data baru bertambah.
 
-Saran penggunaan:
-- Tampilkan hasil sebagai **rentang** (mis. "Senin: 70–100 kg"), bukan satu angka.
-- Riwayat harus **lengkap dan berurutan per hari**; hari tutup dicatat sebagai baris dengan `Total_Transaksi = 0`.
-- **Latih ulang model setiap 2–4 minggu**.
-
-## 19. Saran Pengembangan
+## 11. Saran Pengembangan
 
 | Prioritas | Perbaikan | Alasan |
 |---|---|---|
 | Tinggi | Kumpulkan data ≥ 12 bulan | Data pendek adalah batas utama kualitas |
-| Tinggi | Tambah fitur eksternal: promo, cuaca, tanggal merah dan libur sekolah, jumlah pelanggan langganan | Lonjakan harian kemungkinan berasal dari faktor ini |
+| Tinggi | Tambah fitur eksternal: promo, cuaca, tanggal merah dan libur sekolah, pelanggan langganan | Lonjakan harian kemungkinan berasal dari faktor ini |
 | Sedang | Model prediksi **mingguan** | Fluktuasi harian saling menutupi sehingga lebih stabil |
-| Sedang | Evaluasi rolling-origin di notebook | Angka performa lebih kredibel |
-| Sedang | Tambahkan MAPE, XGBoost, atau SARIMAX bila diperlukan tugas | Memenuhi ketentuan |
-| Sedang | Konfirmasi hari tutup dan outlier 17 Mei | Kualitas data memengaruhi semua tahap |
-| Rendah | Interval prediksi yang dikalibrasi lebih ketat | Setelah data bertambah |
+| Sedang | Evaluasi *rolling-origin* di notebook sebagai metrik utama | Lebih kredibel daripada satu bulan uji |
+| Sedang | Selaraskan kontrak `POST /api/v1/predict-demand` dengan kolom output di bagian 8 | Setelah `predict.py` masuk |
+| Sedang | Cek outlier 17 Mei ke pemilik | Kualitas data memengaruhi semua tahap |
+| Rendah | Kalibrasi interval prediksi (mis. dari residual CV) | Setelah data bertambah |
