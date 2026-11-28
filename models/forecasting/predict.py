@@ -1,19 +1,29 @@
-"""Skrip inferensi mandiri untuk Demand Forecasting Harian JB Laundry (A26-CS042).
-
-Bagian antara ``# ==== KODE BERSAMA`` dan ``# ==== AKHIR KODE BERSAMA`` identik
-dengan sel Feature Engineering di ``forecasting_umkm.ipynb``.
 """
+Inferensi model forecasting permintaan harian JB Laundry (A26-CS042).
 
-from __future__ import annotations
+Dipakai oleh ai-service:
 
+    from models.forecasting.predict import load_bundle, forecast_next_days
+    bundle = load_bundle()                       # demand_forecast_model.joblib
+    hasil  = forecast_next_days(riwayat_df, bundle, n_days=7)
+
+CLI (uji cepat):
+    python predict.py --history riwayat.csv --days 7
+
+KODE DI BAWAH `# ==== KODE BERSAMA` IDENTIK dengan sel Feature Engineering di
+forecasting_umkm.ipynb. Jika salah satu diubah, ubah keduanya.
+"""
 import argparse
-from pathlib import Path
 import warnings
+from pathlib import Path
 
 import joblib
 import sklearn
 
-# ==== KODE BERSAMA
+DEFAULT_MODEL_PATH = Path(__file__).resolve().parent / "demand_forecast_model.joblib"
+
+# ==== KODE BERSAMA (jangan diubah sepihak) ==================================
+
 import numpy as np
 import pandas as pd
 
@@ -109,61 +119,32 @@ def forecast_next_days(history, bundle, n_days=7, as_of=None):
         out[f"{tgt}_high"]  = np.round(np.clip(pred + hi, 0, None), 1)
     out.insert(1, "Hari", out.Tanggal.dt.day_name())
     return out
-# ==== AKHIR KODE BERSAMA
+# ==== AKHIR KODE BERSAMA ====================================================
 
 
-DEFAULT_MODEL_PATH = Path(__file__).resolve().parent / "demand_forecast_model.joblib"
-
-
-def load_bundle(path: str | Path = DEFAULT_MODEL_PATH) -> dict:
-    """Muat bundle model .joblib dan peringatkan bila versi scikit-learn berbeda."""
-    bundle_path = Path(path)
-    if not bundle_path.exists():
-        raise FileNotFoundError(f"File model tidak ditemukan: {bundle_path}")
-
-    bundle = joblib.load(bundle_path)
-    trained_ver = bundle.get("sklearn_version")
-    runtime_ver = sklearn.__version__
-    if trained_ver and trained_ver != runtime_ver:
+def load_bundle(path=DEFAULT_MODEL_PATH):
+    """Muat model + metadata. Beri peringatan jika versi scikit-learn berbeda dari saat training."""
+    bundle = joblib.load(path)
+    trained_with = bundle.get("sklearn_version")
+    if trained_with and trained_with != sklearn.__version__:
         warnings.warn(
-            f"Bundle dilatih dengan scikit-learn {trained_ver}, "
-            f"sedangkan runtime memakai {runtime_ver}.",
+            f"Model dilatih dengan scikit-learn {trained_with}, runtime memakai {sklearn.__version__}. "
+            "Samakan versi atau latih ulang lewat forecasting_umkm.ipynb.",
             RuntimeWarning,
-            stacklevel=2,
         )
     return bundle
 
 
-def _resolve_default_history() -> Path:
-    script_dir = Path(__file__).resolve().parent
-    candidates = [
-        Path.cwd() / "dataset_forecasting_daily.csv",
-        script_dir / ".." / ".." / "data" / "forecast" / "dataset_forecasting_daily.csv",
-        script_dir / ".." / "dataset_forecast" / "dataset_forecasting_daily.csv",
-        Path.cwd() / "data" / "forecast" / "dataset_forecasting_daily.csv",
-        Path.cwd() / "dataset_forecast" / "dataset_forecasting_daily.csv",
-    ]
-    for candidate in candidates:
-        resolved = candidate.resolve()
-        if resolved.exists():
-            return resolved
-    raise FileNotFoundError("File riwayat tidak ditemukan; berikan argumen --history.")
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Inferensi Demand Forecasting JB Laundry.")
-    parser.add_argument("--history", type=Path, default=None, help="Path CSV riwayat harian.")
-    parser.add_argument("--days", type=int, default=7, help="Jumlah hari ke depan (1-7).")
-    parser.add_argument("--as-of", type=str, default=None, help="Tanggal akhir riwayat (YYYY-MM-DD).")
-    parser.add_argument("--model", type=Path, default=DEFAULT_MODEL_PATH, help="Path file .joblib.")
-    args = parser.parse_args()
-
-    history_path = args.history if args.history is not None else _resolve_default_history()
-    history_df = pd.read_csv(history_path, parse_dates=["Tanggal"])
-    bundle = load_bundle(args.model)
-    result = forecast_next_days(history_df, bundle, n_days=args.days, as_of=args.as_of)
-    print(result.to_string(index=False))
+def _main():
+    ap = argparse.ArgumentParser(description="Forecast permintaan harian 1-7 hari ke depan")
+    ap.add_argument("--history", required=True, help="CSV riwayat: Tanggal, Total_Berat_kg, Total_Transaksi, Total_Omzet_Rp")
+    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--model", default=str(DEFAULT_MODEL_PATH))
+    ap.add_argument("--as-of", default=None, help="paksa riwayat berakhir di tanggal ini (YYYY-MM-DD)")
+    a = ap.parse_args()
+    hist = pd.read_csv(a.history, parse_dates=["Tanggal"])
+    print(forecast_next_days(hist, load_bundle(a.model), a.days, a.as_of).to_string(index=False))
 
 
 if __name__ == "__main__":
-    main()
+    _main()
