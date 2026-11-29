@@ -1,0 +1,9 @@
+# Samakan dengan ai-service. Versi scikit-learn WAJIB sama agar demand_forecast_model.joblib kompatibel.
+scikit-learn==1.9.1
+joblib
+numpy
+pandas
+statsmodels
+matplotlib
+seaborn
+lightgbm      # opsional; dilewati otomatis jika tidak terpasang
