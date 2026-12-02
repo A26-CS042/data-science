@@ -75,3 +75,43 @@ Berdasarkan pemeriksaan kode `backend/src/services/dashboard.service.ts` (PR #5 
    Pastikan antarmuka frontend membedakan label **"Kas Masuk (Cash In)"** (dari `cash_in.total`, dasar buku kas masuk) dan **"Total Tagihan / Omzet Order"** (dari `orders.total_billed`) agar pemilik outlet tidak bingung jika ada nota `UNPAID` atau pelunasan lintas hari.
 3. **Konsistensi Real-Time vs Tabel `daily_cash_recap`:**  
    Pendekatan query langsung ke `orders` dan `transactions` secara *real-time* disepakati oleh DS untuk MVP agar angka dasbor dan PDF selalu sinkron tanpa menunggu *batch job* ke tabel `daily_cash_recap`.
+
+---
+
+## 5. Uji Rekonsiliasi & *Golden Reference* (`dataset_transaksi_clean.csv` vs EDA)
+
+### A. Hasil Rekonsiliasi Dataset Primer (1 Mei – 29 September 2026)
+- **Konsistensi antar-dataset DS (`0` selisih):**
+  - `data/processed/dataset_transaksi_clean.csv` (`2.068` baris): total **`2.068` transaksi**, berat **`11.120,4 kg`**, omzet tagihan **`Rp112.929.100`**.
+  - `data/forecast/dataset_forecasting_daily.csv` (`152` hari): penjumlahan `Total_Transaksi` = **`2.068`**, `Total_Berat_kg` = **`11.120,4 kg`**, `Total_Omzet_Rp` = **`Rp112.929.100`** (`0` selisih).
+- **Aturan Rekonsiliasi Metode Pembayaran di PostgreSQL:**
+  - `dataset_transaksi_clean.csv` berasal dari buku kas fisik yang belum mencatat pemisahan `CASH` / `QRIS` / `BCA_TRANSFER`. Pada sistem aplikasi (tabel `transactions`), seluruh periode wajib memenuhi identitas:
+    `SUM(CASH) + SUM(QRIS) + SUM(BCA_TRANSFER) == Total Kas Masuk (cash_in.total)` dengan selisih **`0`**, dan `SUM(share_pct) == 100%` saat `cash_in.total > 0`.
+- **Peak Day Historis (Dataset Primer):**
+  - Berdasarkan omzet tertinggi: **`2026-06-14`** (`Rp1.538.000`, `26` order).
+  - Berdasarkan berat tertinggi: **`2026-06-13`** (`154,7 kg`).
+
+### B. Sampel *Golden Reference* untuk Verifikasi Backend & Frontend (Daffa & Oldy)
+
+1. **Sampel 1 Hari (`2026-09-29`):**
+   - `orders_count`: **`19`** | `total_weight_kg`: **`86,1 kg`** | `total_billed`: **`Rp877.000`** | `avg_order_value_rp`: **`Rp46.157,89`**
+   - Rincian `laundry_type`: `Reguler` = `18` order (`Rp841.000`), `Kilat` = `1` order (`Rp36.000`).
+
+2. **Sampel 1 Minggu (`2026-09-23` s/d `2026-09-29`):**
+   - `orders_count`: **`100`** | `total_weight_kg`: **`571,3 kg`** | `total_billed`: **`Rp5.293.500`** | `avg_order_value_rp`: **`Rp52.935,00`**
+   - Rincian harian:
+     - `2026-09-23`: `5` order | `26,4 kg` | `Rp234.500`
+     - `2026-09-24`: `10` order | `78,6 kg` | `Rp657.000`
+     - `2026-09-25`: `12` order | `84,2 kg` | `Rp660.000`
+     - `2026-09-26`: `17` order | `84,1 kg` | `Rp1.046.000`
+     - `2026-09-27`: `16` order | `80,8 kg` | `Rp660.000`
+     - `2026-09-28`: `21` order | `131,1 kg` | `Rp1.159.000`
+     - `2026-09-29`: `19` order | `86,1 kg` | `Rp877.000`
+   - Distribusi 1 minggu (`clothing_type`): `Biasa` = `72` (`Rp3.423.500`), `Biasa, Satuan` = `15` (`Rp1.272.000`), `Satuan` = `13` (`Rp598.000`).
+   - Distribusi 1 minggu (`laundry_type`): `Reguler` = `86` (`Rp4.591.500`), `Khusus` = `8` (`Rp298.000`), `Kilat` = `4` (`Rp200.000`), `Express` = `2` (`Rp204.000`).
+
+---
+
+## 6. Query Riwayat Harian untuk `POST /api/v1/predict-demand` (`CS042-78`)
+
+**Query `7`** pada [`docs/query_agregasi_kas_metrik.sql`](./query_agregasi_kas_metrik.sql) menghasilkan deret waktu harian kontinu (14–30 hari terakhir) berkolom tepat `Tanggal`, `Total_Berat_kg`, `Total_Transaksi`, dan `Total_Omzet_Rp` (dengan `generate_series` mengisi `0` untuk hari tutup/tanpa order) agar siap diteruskan ke `history[]` pada endpoint `POST /api/v1/predict-demand` di `ai-service`.

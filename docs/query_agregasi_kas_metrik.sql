@@ -34,13 +34,19 @@ agg_by_method AS (
       AND t.paid_at < b.end_utc
       AND o.order_status <> 'CANCELLED'
     GROUP BY t.payment_method
+),
+total_cash AS (
+    SELECT NULLIF(SUM(amount), 0) AS grand_total
+    FROM agg_by_method
 )
 SELECT
     m.payment_method,
     COALESCE(a.amount, 0)::bigint AS amount,
-    COALESCE(a.transactions, 0)::int AS transactions
+    COALESCE(a.transactions, 0)::int AS transactions,
+    ROUND(COALESCE(a.amount * 100.0 / tc.grand_total, 0)::numeric, 2) AS share_pct
 FROM methods m
 LEFT JOIN agg_by_method a ON a.payment_method = m.payment_method
+CROSS JOIN total_cash tc
 ORDER BY CASE m.payment_method
     WHEN 'CASH' THEN 1
     WHEN 'QRIS' THEN 2
@@ -299,3 +305,78 @@ SELECT
     COUNT(d.biz_date)::int AS active_days_found
 FROM sample_dates sd
 LEFT JOIN daily_orders d ON d.biz_date = sd.biz_date;
+
+
+-- -----------------------------------------------------------------------------
+-- 6. Peak Day (Hari Tersibuk dalam Rentang Tanggal)
+--    Menghasilkan hari dengan total tagihan (omzet) tertinggi, beserta jumlah
+--    order dan total berat pada hari tersebut.
+-- -----------------------------------------------------------------------------
+WITH bounds AS (
+    SELECT
+        (:from_date::date::timestamp AT TIME ZONE 'Asia/Jakarta') AT TIME ZONE 'UTC' AS start_utc,
+        ((:to_date::date + 1)::timestamp AT TIME ZONE 'Asia/Jakarta') AT TIME ZONE 'UTC' AS end_utc
+),
+daily_summary AS (
+    SELECT
+        ((o.created_at AT TIME ZONE 'UTC') AT TIME ZONE 'Asia/Jakarta')::date AS biz_date,
+        COUNT(*)::int AS orders_count,
+        ROUND(COALESCE(SUM(o.weight_kg), 0)::numeric, 2) AS total_weight_kg,
+        COALESCE(SUM(o.total_price), 0)::bigint AS total_billed
+    FROM orders o
+    CROSS JOIN bounds b
+    WHERE o.created_at >= b.start_utc
+      AND o.created_at < b.end_utc
+      AND o.order_status <> 'CANCELLED'
+    GROUP BY 1
+)
+SELECT
+    TO_CHAR(biz_date, 'YYYY-MM-DD') AS peak_date,
+    TRIM(TO_CHAR(biz_date, 'Day')) AS day_name,
+    orders_count,
+    total_weight_kg,
+    total_billed
+FROM daily_summary
+ORDER BY total_billed DESC, orders_count DESC, total_weight_kg DESC
+LIMIT 1;
+
+
+-- -----------------------------------------------------------------------------
+-- 7. Agregasi Riwayat Harian (14-30 Hari Terakhir) untuk Payload Demand Forecast
+--    Menyuplai field history[] pada POST /api/v1/predict-demand (CS042-78).
+--    Parameter :lookback_days = 14..30 (disarankan 21 atau 30), :end_date = 'YYYY-MM-DD'
+--    Catatan: Hari tanpa order tetap muncul bernilai 0 agar deret harian
+--             kontinu (model forecast menandai Total_Transaksi = 0 sebagai tutup).
+-- -----------------------------------------------------------------------------
+WITH params AS (
+    SELECT
+        (:end_date::date - (:lookback_days::int - 1))::date AS from_dt,
+        :end_date::date AS to_dt,
+        (((:end_date::date - (:lookback_days::int - 1))::timestamp AT TIME ZONE 'Asia/Jakarta') AT TIME ZONE 'UTC') AS start_utc,
+        (((:end_date::date + 1)::timestamp AT TIME ZONE 'Asia/Jakarta') AT TIME ZONE 'UTC') AS end_utc
+),
+calendar_days AS (
+    SELECT generate_series(p.from_dt, p.to_dt, INTERVAL '1 day')::date AS biz_date
+    FROM params p
+),
+daily_orders AS (
+    SELECT
+        ((o.created_at AT TIME ZONE 'UTC') AT TIME ZONE 'Asia/Jakarta')::date AS biz_date,
+        ROUND(COALESCE(SUM(o.weight_kg), 0)::numeric, 1)::float8 AS total_berat_kg,
+        COUNT(*)::int AS total_transaksi,
+        COALESCE(SUM(o.total_price), 0)::bigint::float8 AS total_omzet_rp
+    FROM orders o
+    CROSS JOIN params p
+    WHERE o.created_at >= p.start_utc
+      AND o.created_at < p.end_utc
+      AND o.order_status <> 'CANCELLED'
+    GROUP BY 1
+)
+SELECT
+    TO_CHAR(cd.biz_date, 'YYYY-MM-DD') AS "Tanggal",
+    COALESCE(d.total_berat_kg, 0.0) AS "Total_Berat_kg",
+    COALESCE(d.total_transaksi, 0) AS "Total_Transaksi",
+    COALESCE(d.total_omzet_rp, 0.0) AS "Total_Omzet_Rp"
+FROM calendar_days cd
+LEFT JOIN daily_orders d ON d.biz_date = cd.biz_date
+ORDER BY cd.biz_date ASC;
