@@ -9,6 +9,7 @@ Repositori Data Science untuk proyek **JB Laundry - POS & Rekap Kas Otomatis MVP
 - `docs/` — Dokumentasi metrik bisnis dan query SQL agregasi kas (`CS042-46`):
   - [`docs/METRIK_BISNIS_DAN_AGREGASI_KAS.md`](./docs/METRIK_BISNIS_DAN_AGREGASI_KAS.md) — Definisi resmi kas masuk (*cash basis*), omzet tagihan (*order basis*), piutang, AOV, distribusi 3-dimensi, dan hasil review backend Express (`CS042-83` / `CS042-84`).
   - [`docs/query_agregasi_kas_metrik.sql`](./docs/query_agregasi_kas_metrik.sql) — Kumpulan query PostgreSQL (`Asia/Jakarta`) sesuai skema `orders`, `transactions`, dan `services`.
+  - [`docs/PROJECT_BRIEF_A26_CS042.md`](./docs/PROJECT_BRIEF_A26_CS042.md) — Dokumen kompilasi **Project Brief Capstone Asah 2026** tim `A26-CS042` (`CS042-51` / `CS042-26`).
 - `notebooks/` — Notebook eksplorasi dan persiapan data (`Cleaning_jbLaundry.ipynb`, `EDA_JBLaundry.ipynb`).
 - `models/forecasting/` — Pengembangan dan artefak model **Demand Forecasting Harian — JB Laundry (A26-CS042)**:
   - [`models/forecasting/README.md`](./models/forecasting/README.md) — Metodologi, ablasi fitur (`CAL` vs `H7` vs `H1`), sensitivitas `TREAT_ZERO_AS_CLOSED`, seleksi model berbasis CV, hasil evaluasi (`MAE`, `RMSE`, `MAPE_%`, `WAPE_%`, `R²`), dan panduan inferensi.
