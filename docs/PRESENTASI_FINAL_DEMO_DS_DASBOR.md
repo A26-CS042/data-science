@@ -42,7 +42,7 @@
   * **Pemisahan Tegas *Cash Basis* vs *Order Basis*:**
     * **Kas Masuk / Debit (`transactions.paid_at`, WIB):** dipisah per metode bayar (**Cash**, **QRIS**, **Transfer BCA** — selalu tampil meski 0).
     * **Total Tagihan / Omzet Order (`orders.created_at`, WIB):** mengecualikan `CANCELLED` (namun mempertahankan order garansi Rp0), plus perhitungan **Piutang (`outstanding`)** dan **AOV**.
-  * **Konsistensi Recharts & PDF:** Tren `day` / `week` (mulai Senin) / `month` di-*zero-fill* agar grafik tidak bolong, dan laporan cetak PDF A4 memakai baris transaksi yang sama tanpa mengekspos PII nomor HP.
+  * **Konsistensi Grafik Dasbor & PDF:** Tren `day` / `week` (mulai Senin) / `month` di-*zero-fill* agar grafik tidak bolong, dan laporan cetak PDF A4 memakai baris transaksi yang sama tanpa mengekspos PII nomor HP.
   * **Uji Rekonsiliasi Dataset:** `2.068` order, `11.120,4 kg`, `Rp112.929.100` (`0` selisih antara tabel transaksi bersih & seri harian).
 * **Speaker Notes:**
   > "Agar angka dasbor cocok 100% dengan buku kas fisik saat UAT, kami memisahkan kas masuk aktual berdasarkan tanggal bayar (`paid_at`) per metode Cash, QRIS, dan Transfer BCA dari total tagihan order berdasarkan tanggal nota dibuat (`created_at`). Seluruh pengelompokan tanggal memakai zona waktu Asia/Jakarta dan mengecualikan order batal."
@@ -50,7 +50,7 @@
 ### Slide 5 — Prediksi Beban Harian (Demand Forecasting) & Integrasi Aplikasi
 * **Poin Slide:**
   * **Model Produksi:** **Ridge Regression (`alpha = 5`)** paket fitur **H7** (fitur kalender, sinus/kosinus hari, efek tanggal gajian `>= 25 | <= 3`, serta lag & rolling 7/14/21 hari) pada 3 target sekaligus (`Total_Berat_kg`, `Total_Transaksi`, `Total_Omzet_Rp`) + interval ±80%.
-  * **Performa Uji (September 2026, `29` hari):** MAE berat **12,73 kg** (WAPE **16,8%**, MAPE **19,1%**), lebih akurat daripada Random Forest (`14,04 kg`) dan Gradient Boosting (`16,58 kg`).
+  * **Performa Uji (September 2026, `29` hari):** MAE berat **12,29 kg** (RMSE **18,07 kg**, WAPE **16,32%**, MAPE **19,89%**; `CV_MAE` **19,81 kg** / rentang performa realistis **~12–20 kg**), lebih akurat daripada Random Forest (`13,80 kg`) dan Gradient Boosting (`15,00 kg`).
   * **Integrasi Cloud (`CS042-78` & `CS042-89`):** Di-serve pada endpoint `POST https://jb-laundry-ai-service.onrender.com/api/v1/predict-demand` (`demand_loaded: true`, warm latency **~200–273 ms** `< SLA 2.000 ms`), lengkap dengan fallback baseline rata-rata 4 hari yang sama di Express Gateway jika server AI offline.
 * **Speaker Notes:**
   > "Untuk membantu pemilik usaha menyiapkan kapasitas mesin dan staf, model Demand Forecasting memprediksi berat cucian, jumlah transaksi, dan omzet hingga 7 hari ke depan lengkap dengan rentang ketidakpastian 80%. Model Ridge H7 ini sudah berjalan live di cloud Render dengan latensi warm di bawah 275 milidetik."
@@ -101,6 +101,6 @@ Invoke-RestMethod -Method Post -Uri "https://jb-laundry-ai-service.onrender.com/
 2. **Bagaimana perlakuan untuk hari tutup operasional dan order Rp0?**
    * Sesuai verifikasi buku kas fisik JB Laundry, terdapat **7 hari tutup** (`27 Mei` & `18–23 Juni`) dan **2 order garansi gratis (`Rp0`)**. Pada model Demand Forecasting, hari tutup (`Total_Transaksi = 0`) diubah menjadi `NaN` agar tidak menarik prediksi hari buka turun. Pada dasbor transaksi, order sah `Rp0` tetap dihitung ke jumlah order dan berat kerja, sedangkan order `CANCELLED` dikecualikan.
 3. **Mengapa memilih model linear `Ridge` untuk Demand Forecasting dibanding Random Forest atau Gradient Boosting?**
-   * Dengan cakupan data 5 bulan (`152` hari), pola yang paling kuat adalah siklus mingguan (Senin puncak, Rabu terendah). Model berbasis pohon (*Random Forest* / *Gradient Boosting*) cenderung *overfit* pada fluktuasi kecil di data latih (MAE uji `14,04 kg` dan `16,58 kg`), sedangkan `Ridge(alpha=5)` paling stabil di *TimeSeriesSplit CV* dan meraih MAE uji terbaik (`12,73 kg`, WAPE `16,8%`).
+   * Dengan cakupan data 5 bulan (`152` hari), pola yang paling kuat adalah siklus mingguan (Senin puncak, Rabu terendah). Model berbasis pohon (*Random Forest* / *Gradient Boosting*) cenderung *overfit* pada fluktuasi kecil di data latih (MAE uji `13,80 kg` dan `15,00 kg`), sedangkan `Ridge(alpha=5)` paling stabil di *TimeSeriesSplit CV* (`CV_MAE 19,81 kg`, rentang performa `~12–20 kg`) dan meraih MAE uji terbaik (`12,29 kg`, WAPE `16,32%`, MAPE `19,89%`).
 4. **Apa yang terjadi jika layanan Render AI/DS sedang *sleep* atau offline saat kasir membuka dasbor?**
    * Backend Express memanggil FastAPI dengan timeout `2000 ms`. Jika FastAPI tidak merespons atau mengembalikan `HTTP 503`, Express otomatis mengaktifkan **baseline fallback** rata-rata 4 hari yang sama pada minggu-minggu sebelumnya dari database PostgreSQL (`is_fallback: true`, `source: "BASELINE"`), sehingga dasbor tetap tampil tanpa error.
